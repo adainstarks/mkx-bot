@@ -6,7 +6,7 @@ The main project in this repo is adain's Hellfire Scorpion bot ([../README.md](.
 
 | Page | What it covers | How it ended |
 |---|---|---|
-| [SMOKE.md](SMOKE.md) | Triborg (Smoke). Hand-written fight loop, combo routes timed in Practice, a score table per opponent. 4 to 9 December. | Good against the CPU (70% of knockouts against the Very Hard mirror, 53% of the damage across the cast). Online it blocked and never attacked. |
+| [SMOKE.md](SMOKE.md) | Triborg (Smoke). A systematic rule-based AI that ran off a table: fixed priorities, combo routes timed in Practice, a score table per opponent. 4 to 9 December. | Good against the CPU (70% of knockouts against the Very Hard mirror, 53% of the damage across the cast). Online it blocked and never attacked. |
 | [TREMOR_PPO_GRU.md](TREMOR_PPO_GRU.md) | Tremor (Crystalline). Recurrent PPO with a GRU, my own learner. 10 to 13 December. | 58% of the damage against the level 19 CPU, 2-28 online. The network ignored its inputs and played one list of moves everywhere. |
 | [TREMOR_NOW.md](TREMOR_NOW.md) | Tremor on adain's code, learning with Double DQN, trained on game copies on a GPU cluster with a brain gate. 13 December to now. | Still running. 43.9% of rounds against level 19 after the first cluster night, up from 31.5%. Still under even. |
 
