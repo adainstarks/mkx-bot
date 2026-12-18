@@ -13,6 +13,9 @@ How it got there: [docs/HISTORY.md](docs/HISTORY.md).
 For fun. Online it plays only in private matches, with everyone told it is a
 bot, never in ranked or public matches.
 
+Gus's attempts (a Smoke rules bot, Tremor with PPO and a GRU, and Tremor on this repo's
+learner code), and what went wrong with them, are written up in [gus/](gus/README.md).
+
 ## How it works
 
 The full map, module by module (the loop, reflexes, masks, features, learner,
