@@ -117,6 +117,8 @@ Stop any of the scripts with Ctrl+C or by creating an empty file here:
     ops/         scripts that start, hold and stop the copies and the online sessions
     hamilton/    cluster jobs: the learner, Ghidra, the game under Proton
     docs/        ARCHITECTURE.md (start here), HISTORY.md, MEMORY_MAP.md, ...
+    gus/         Gus's side: write-ups of the Smoke rules bot, Tremor with PPO and a GRU,
+                 and Tremor on this stack (what failed, why, where it stands)
     data/moves/  the move tables the bot reads
     weights/     the final networks
     data/runs/   the bot's recordings (not in git)
