@@ -17,7 +17,7 @@ Each time it was free to act, it went down a priority list:
 
 The punish and neutral choices came from a score table, one per opponent. Each committed choice was scored as damage dealt minus damage taken (in % of a life bar) by the time the fight returned to neutral, with a moving average over about 30 tries. Picks were a softmax over those scores with a bonus for options tried less often, and a little uniform randomness that shrank over time. Version 3 added vortex openers, plus-on-block strings, Trident starters, an EX route swap at 3 bars, and restand loops.
 
-On 7 December, Smoke's routes were also put on top of adain's Double DQN learner for one day. That version is covered at the end.
+On 7 December, Smoke's routes were also put on top of adain's learner code (Double DQN) for one day. That version is covered at the end.
 
 ## What worked
 
@@ -61,9 +61,9 @@ The trace showed why. Its neutral menu depended on distance, with the scores it 
 
 The CPU always walked into range. People poke from 100 to 175 and sit outside 150, so the bot crouch-blocked, and what it did throw got hurt. In one Reptile match, about 60 of the 118 damage it took came from its own 1,1,1, thrown at 130 to 150 and interrupted three times. The fix would have been approach tools and a safe poke for the 150 to 200 range, which it did not have.
 
-### Smoke on adain's Double DQN (7 December)
+### Smoke on Double DQN (7 December)
 
-For one day the Smoke routes ran as macros on adain's Double DQN learner: 168 inputs, 61 macros, reward of damage dealt minus taken plus a bonus once a combo passed 40%, against the CPU Hellfire Scorpion. In 49 minutes of evaluation with no exploration it dealt 1.17 life bars a minute and took 0.80, net positive in 39 of 47 windows. With exploration on it was net positive in only 6 of 48, and the curve was flat across the run.
+For one day the Smoke routes ran as macros on adain's learner code, which runs Double DQN: 168 inputs, 61 macros, reward of damage dealt minus taken plus a bonus once a combo passed 40%, against the CPU Hellfire Scorpion. In 49 minutes of evaluation with no exploration it dealt 1.17 life bars a minute and took 0.80, net positive in 39 of 47 windows. With exploration on it was net positive in only 6 of 48, and the curve was flat across the run.
 
 It was never measured against bot v3 on the same opponent and CPU level, and it never counted round or match wins, so it is not a verdict either way. One macro was 18% of its picks and 52% of its damage, the same one-string pattern again.
 

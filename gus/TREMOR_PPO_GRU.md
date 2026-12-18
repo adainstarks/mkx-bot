@@ -10,7 +10,7 @@ After the Smoke bot, I made a rule for myself: pick the character and the learni
 
 I picked Tremor because he has a lot to work with. Crystalline was the variation because his Krystal is an object the bot can see in its inputs, and it adds 33 moves to Tremor's list (Metallic adds 21).
 
-For the method, I went with a second opinion's recommendation of recurrent PPO with a self-play league instead of running a PPO vs DQN pilot first. The reasons written into the model file at the time were that the GRU would be "the memory of the match", that a policy that samples its moves keeps 50/50 guesses mixed, and that the whole network stays under a million weights. adain's Double DQN was supposed to come in later as a baseline. In hindsight, skipping that pilot cost us about three days.
+For the method, I went with a second opinion's recommendation of recurrent PPO with a self-play league instead of running a PPO vs DQN pilot first. The reasons written into the model file at the time were that the GRU would be "the memory of the match", that a policy that samples its moves keeps 50/50 guesses mixed, and that the whole network stays under a million weights. adain's Double DQN bot was supposed to come in later as a baseline. In hindsight, skipping that pilot cost us about three days.
 
 ## Setup
 
@@ -91,7 +91,7 @@ PolicyNet2 kept the GRU but changed everything around it: normalized inputs, Lay
 
 ## Why we stopped PPO
 
-PPO is on-policy: each fight is used for one update and then thrown away. With one game copy at 8 to 12 times speed, that meant about 400,000 decisions and 203 updates for the whole of run B3. adain's Hellfire Scorpion net (h6m) at the same point had learned from a ring of about 2 million kept decisions with about 9 million updates, plus recorded human play (my own Hellfire games), several game copies, and a GPU cluster. Double DQN reuses every fight hundreds of times, and when the game is the slow part, that matters more than anything else in the setup. On 13 December I switched Tremor to adain's method. That work is in [TREMOR_NOW.md](TREMOR_NOW.md).
+PPO is on-policy: each fight is used for one update and then thrown away. With one game copy at 8 to 12 times speed, that meant about 400,000 decisions and 203 updates for the whole of run B3. adain's Hellfire Scorpion net (h6m) at the same point had learned from a ring of about 2 million kept decisions with about 9 million updates, plus recorded human play (my own Hellfire games), several game copies, and a GPU cluster. Double DQN reuses every fight hundreds of times, and when the game is the slow part, that matters more than anything else in the setup. On 13 December I switched Tremor to Double DQN, using adain's learner code. That work is in [TREMOR_NOW.md](TREMOR_NOW.md).
 
 ## The reaction check
 
