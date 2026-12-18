@@ -1,0 +1,65 @@
+<!-- Mortal Kombat X/Quan Chi | revision 2026-01-01T11:00:34Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Quan Chi
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Originally a Netherrealm demon, Quan Chi evolved into one of the most powerful sorcerers in the realms. He serves the High Lord Shinnok, who was imprisoned in the Netherrealm by his fellow Elder Gods. Twenty-five years ago, Quan Chi helped Shinnok escape his hellish prison. Together they waged war on an Earthrealm weakened by its conflict with Outworld. When Shinnok was defeated, Quan Chi was driven underground. He continues to manipulate events from parts unknown.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Summoner====
+Gains the ability to summon a Netherrealm Bat to attack
+
+
+
+====Sorcerer====
+Gains magical fields that augment self or cripple opponent
+
+
+
+====Warlock====
+Gains ability to summon portals to attack from all angles
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

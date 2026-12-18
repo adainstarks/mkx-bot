@@ -1,0 +1,173 @@
+{
+ "about": "frames from a throw's first seen hash to its arrival >= gap/speed + offset (tools/proj_arrival.py; per move: p5 - 1, capped; default: the rest); 12-06 20:00: fighters it lacked added from the 12-06 worstmm runs (scratchpad arrival_new.py); 12-08: char_shinnok_a|SH_RapidBlastMB from 95 online runs since 12-05 09:02 (21 contacts, all 6 frames after its first seen hash at gaps 342-434; the CPU never throws it; the dodge had teleported into it and been hit first every time)",
+ "speed": 22.0,
+ "default": -3.0,
+ "throws": 8027,
+ "offsets": {
+  "char_aztec_a|AZ_SwordTossEX_TRAIT2": 6.1,
+  "char_aztec_a|AZ_SwordToss_TRAIT2": 20.0,
+  "char_ermac_a|ER_SoulBallEX_TRAIT2": 1.6,
+  "char_ermac_a|ER_SoulBall_TRAIT2": -0.4,
+  "char_ermac_a|pFuncBurstShot": -2.1,
+  "char_ermac_a|pFuncBurstShotEX": 2.9,
+  "char_goro_a|GO_FistBall": 1.0,
+  "char_goro_a|GO_FistBallEX": 5.7,
+  "char_jason_a|JV_MacheteLbowEX_TRAIT1": 2.2,
+  "char_jason_a|JV_MacheteLbow_TRAIT1": 3.0,
+  "char_jason_a|JV_MacheteThrowEX_TRAIT1": 4.5,
+  "char_jason_a|JV_MacheteThrow_TRAIT1": 6.4,
+  "char_johnnycage_a|pFuncHighProjectile": 7.4,
+  "char_johnnycage_a|pFuncHighProjectileEX": 8.6,
+  "char_johnnycage_a|pFuncLowProjectile": 7.9,
+  "char_johnnycage_a|pFuncLowProjectileEX": 7.1,
+  "char_kitana_a|KT_FanToss": 3.7,
+  "char_kitana_a|KT_FanTossEX": 1.8,
+  "char_kitana_a|KT_VortexProjectileEX_TRAIT1": 3.5,
+  "char_kitana_a|KT_VortexProjectile_TRAIT1": 4.8,
+  "char_ladybug_a|LB_BugShotEX_TRAIT1": 1.2,
+  "char_ladybug_a|LB_BugShot_TRAIT1": 8.8,
+  "char_liukang_a|pFuncDragonFireLow": -0.2,
+  "char_liukang_b|pFuncDragonFireLow": 0.4,
+  "char_nomad_a|pFuncCoinToss": 17.1,
+  "char_nomad_a|pFuncCoinTossEX": 14.7,
+  "char_nomad_a|pFuncGrenade": 12.8,
+  "char_nomad_a|pFuncGrenadeEX": 4.8,
+  "char_predator_a|PR_PlasmaShotEX_TRAIT3": 0.2,
+  "char_predator_a|PR_PlasmaShotLowEX_TRAIT3": -1.9,
+  "char_predator_a|PR_PlasmaShotLow_TRAIT3": 0.9,
+  "char_predator_a|PR_PlasmaShotUpEX_TRAIT3": 20.0,
+  "char_predator_a|pFuncPlasmaAimShot": 4.6,
+  "char_quanchi_a|QC_AirSkull": 3.0,
+  "char_quanchi_a|QC_GroundBlast": -4.3,
+  "char_quanchi_a|QC_SkullDrop": 4.7,
+  "char_quanchi_a|QC_SkullDropAirEX": 0.2,
+  "char_quanchi_a|QC_SkullDropEX": 0.7,
+  "char_quanchi_a|QC_SkullThrow": 4.2,
+  "char_quanchi_a|QC_SkullThrowEX": 7.4,
+  "char_reptile_a|pFuncAcidspit": 2.7,
+  "char_reptile_a|pFuncForceBallFast": 20.0,
+  "char_reptile_a|pFuncForceBallFastEX": 12.5,
+  "char_reptile_a|pFuncForceBallSlow": 20.0,
+  "char_scorpion_a|SC_FireballEX_TRAIT2": 16.0,
+  "char_scorpion_a|SC_Fireball_TRAIT2": 16.2,
+  "char_shinnok_a|SH_RapidBlast": 0.9,
+  "char_shinnok_a|SH_RapidBlastEX": -4.5,
+  "char_shinnok_a|SH_RapidBlastMB": -14.7,
+  "char_shinnok_a|pFuncAmuletProjectile": 2.2,
+  "char_sonya_a|pFuncProjectile": 3.7,
+  "char_sonya_a|pFuncProjectileEX": 4.8,
+  "char_subzero_a|SZ_CloneToss_TRAIT3": 14.4,
+  "char_subzero_a|SZ_Iceball": 15.1,
+  "char_subzero_a|SZ_IceballEX": 5.3,
+  "char_subzero_a|SZ_Iceblast": 2.5,
+  "char_tremor_a|TR_StoneCutter": 19.5,
+  "char_tremor_a|TR_StoneCutterEX": 19.6,
+  "char_triborg_a|TB_IceBallEX_NoTRAIT": -2.2,
+  "char_triborg_a|TB_IceBall_NoTRAIT": 12.1,
+  "char_triborg_a|TB_IceBombClose_NoTRAIT": 20.0,
+  "char_triborg_a|TB_IceBombFar_NoTRAIT": 20.0,
+  "char_triborg_a|TB_IceBomb_NoTRAIT": 20.0,
+  "char_triborg_a|TB_MissileEX_TRAIT1": 5.3,
+  "char_triborg_a|TB_Missile_TRAIT1": 7.7,
+  "char_triborg_a|TB_SmokeBombEX_TRAIT3": 7.0,
+  "char_triborg_a|TB_SmokeBomb_TRAIT3": 15.2,
+  "char_triborg_a|TB_SpearEX_TRAIT3": -0.9,
+  "char_triborg_a|TB_Spear_TRAIT3": 4.9,
+  "char_triborg_a|TB_UpMissile_TRAIT1": 20.0
+ },
+ "hinge_about": "Every projectile flies at a constant speed: frames from the first seen hash until it can reach a bot `gap` away = spawn + max(0, gap - reach) / speed; fitted on the 12-06 worstmm runs (scratchpad proj_hinge.py: lower envelope of contact frame vs gap at contact, spawn lowered by the 2nd percentile of the misses and 1 frame); moves without an entry use gap / speed + offset",
+ "hinge": {
+  "char_aztec_a|AZ_SwordTossEX_TRAIT2": {
+   "spawn": 19.9,
+   "reach": 270,
+   "speed": 17.7
+  },
+  "char_ermac_a|ER_SoulBallEX_TRAIT2": {
+   "spawn": 15.0,
+   "reach": 200,
+   "speed": 16.7
+  },
+  "char_ermac_a|ER_SoulBall_TRAIT2": {
+   "spawn": 14.8,
+   "reach": 200,
+   "speed": 16.2
+  },
+  "char_goro_a|GO_FistBall": {
+   "spawn": 13.6,
+   "reach": 210,
+   "speed": 15.4
+  },
+  "char_goro_a|GO_FistBallEX": {
+   "spawn": 18.0,
+   "reach": 230,
+   "speed": 14.8
+  },
+  "char_kitana_a|KT_FanToss": {
+   "spawn": 16.3,
+   "reach": 220,
+   "speed": 17.2
+  },
+  "char_kitana_a|KT_FanTossEX": {
+   "spawn": 16.3,
+   "reach": 240,
+   "speed": 14.4
+  },
+  "char_kitana_a|KT_VortexProjectileEX_TRAIT1": {
+   "spawn": 14.5,
+   "reach": 190,
+   "speed": 13.6
+  },
+  "char_liukang_a|LK_DragonFireEX_TRAIT2": {
+   "spawn": 12.7,
+   "reach": 200,
+   "speed": 17.9
+  },
+  "char_liukang_a|pFuncDragonFireLow": {
+   "spawn": 10.0,
+   "reach": 220,
+   "speed": 14.1
+  },
+  "char_predator_a|PR_PlasmaShotEX_TRAIT3": {
+   "spawn": 8.8,
+   "reach": 160,
+   "speed": 19.7
+  },
+  "char_predator_a|PR_PlasmaShotUpEX_TRAIT3": {
+   "spawn": 54.4,
+   "reach": 130,
+   "speed": 33.3
+  },
+  "char_predator_a|pFuncPlasmaAimShot": {
+   "spawn": 15.7,
+   "reach": 150,
+   "speed": 21.5
+  },
+  "char_sonya_a|pFuncProjectile": {
+   "spawn": 17.7,
+   "reach": 170,
+   "speed": 18.9
+  },
+  "char_sonya_a|pFuncProjectileEX": {
+   "spawn": 16.7,
+   "reach": 160,
+   "speed": 19.1
+  },
+  "char_triborg_a|TB_SpearEX_TRAIT3": {
+   "spawn": 10.7,
+   "reach": 90,
+   "speed": 28.5
+  },
+  "char_triborg_a|TB_Spear_TRAIT3": {
+   "spawn": 18.0,
+   "reach": 170,
+   "speed": 27.7
+  }
+ },
+ "guard_until_about": "From the disc's measured flight: frames after a throw's first seen hash by which it has reached the bot, the latest clean contact measured (scratchpad disc_clean.py: the recorded runs' throws where Predator did nothing else before the contact, 91 PR_DiscThrow at gaps 150-650, plus a Practice lab with P2 Predator Hish-Qu-Ten on the second pad: contact 67-80 frames at every gap; stand and crouch block both stop it, a blocked disc opens with one 0x46 frame). flight() had ended the guard at 41-64 frames for gaps under 450. With train.py --proj-guard-until on the guard lasts at least this + MARGIN frames (projectiles.guard_frames).",
+ "guard_until": {
+  "char_predator_a|PR_DiscThrow": 80,
+  "char_predator_a|PR_DiscThrowEX": 80,
+  "char_predator_a|pFuncDiscThrowAir": 77,
+  "char_predator_a|pFuncDiscThrowAirEX": 79
+ }
+}

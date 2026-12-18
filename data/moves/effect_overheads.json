@@ -1,0 +1,50 @@
+{
+ "_meta": {
+  "built": "2026-12-16 10:1x UTC by hand from tools/analysis effect_window.py (Hamilton)",
+  "rule": "moves whose hit comes from an object they leave behind and lands with no height label: stand from the move's first frame to 'until' frames (latest contact seen + 4)",
+  "source": "Hamilton runs (online all, tormentor all, A/B copies all, newest 6000 learner copies), contacts on a guarding bot by frames from his move's first frame",
+  "note_1216_1040": "Shinnok's Skeletal Smash out again: on the tormentor it hit the standing guard 8 of 8 (and the crouching one 5 of 5 before): it cannot be blocked, so standing does not help."
+ },
+ "char_johnnycage_a": {
+  "27cd3b53": {
+   "key": "pFuncMimic1RisingElbowEX",
+   "until": 58,
+   "seen": "20-24 his elbow: crouch blocked 13; 50-54 the shadow: crouch hit 24, stand blocked 1"
+  },
+  "245cdd62": {
+   "key": "pFuncMimic2RisingElbowEX",
+   "until": 58,
+   "seen": "20-24 his elbow: crouch blocked 5; 50-54 the shadow: crouch hit 3, stand blocked 2"
+  }
+ },
+ "char_tremor_a": {
+  "2fb30d80": {
+   "key": "pFuncRockShower",
+   "until": 78,
+   "seen": "65-74: crouch hit 3, stand blocked 11"
+  },
+  "7b0afffb": {
+   "key": "TR_RockShower",
+   "until": 78,
+   "seen": "the table key's hash of the same move"
+  },
+  "44dff647": {
+   "key": "pFuncRockShowerEX",
+   "until": 78,
+   "seen": "70-74: crouch hit 12, stand blocked 3"
+  },
+  "3a770534": {
+   "key": "TR_RockShowerEX",
+   "until": 78,
+   "seen": "the table key's hash of the same move"
+  }
+ },
+ "char_goro_a": {
+  "e09f5f24": {
+   "func": "attack3",
+   "key": "GO_ATTACK3",
+   "until": 20,
+   "why": "12-16: Goro's standing 3 is a high (the crouching guard ducks it) and his 3,d+3 ender (GO_ATTACK3_3DOWN, overhead) shows its hash only 2-3 frames before it lands, 12-17 frames after the 3 starts: online the 3 led into it 9 of 11 times and every ender that connected hit the bot (8 of 8; tormentor: crouch guard hit 11, blocked 6). The guard stands through the 3 (a high, blocked standing) and the ender. The other hash read on Goro's 3 frames (0xe09f5f23) never led into the ender (14 online, 216 copies): left out."
+  }
+ }
+}

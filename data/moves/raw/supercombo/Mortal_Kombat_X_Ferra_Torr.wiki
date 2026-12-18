@@ -1,0 +1,1356 @@
+<!-- Mortal Kombat X/Ferra Torr | revision 2026-01-01T10:56:30Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Ferra-Torr
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+[[File:Ferra-Torr Loadscreen Render.png.png|500px|frameless|border]]
+
+==Biography==
+
+The dual being known as Ferra/Torr is mysterious even to their closest allies. It's rumored that Torr and Ferra were Outworld citizens, captured and permanently tethered to each other by the evil sorcerer Shang Tsung in the bowels of his Flesh Pits. They're more likely members of a forgotten symbiotic race, in which the "rider" bonds with a "mount." The rider, Ferra, serves as the de facto brains of the duo, while the hulking Torr is the muscle. It's possible they communicate with each other telepathically, or that Ferra can actually understand the booming grunts that are Torr's usual vocalizations. Found roaming the Tarkatan Wastes by Imperial troops, Ferra/Torr was trained/coerced into serving as Kotal Kahn's personal bodyguard.
+
+==Varationless==
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Straight Fist
+| 1
+| High
+| 2.00%
+| 0.40%
+| 9
+| 3
+| 15
+| 1
+| 29
+| 19
+|-
+| Cross Strike
+| B+1
+| Mid
+| 3.00%
+| 0.60%
+| 10
+| 3
+| 21
+| -6
+| 29
+| 17
+|-
+| Ferra Jab
+| D+1
+| Mid
+| 2.00%
+| 0.40%
+| 10
+| 4
+| 8
+| -1
+| 19
+| 20
+|-
+| Fierce Hook
+| 2
+| High
+| 3.00%
+| 0.60%
+| 8
+| 3
+| 28
+| -8
+| 23
+| 17
+|-
+| Ferra Smash
+| B+2
+| Overhead
+| 3.00%
+| 0.60%
+| 18
+| 5
+| 28
+| -5
+| 3
+| 26
+|-
+| Kaber Toss
+| F+2
+| Low
+| 8.65%
+| 0.40%
+| 15
+| 2
+| 36
+| -7
+| 47
+| 20
+|-
+| Goliath Punch
+| D+2
+| High
+| 14.00%
+| 2.80%
+| 19
+| 8
+| 24
+| 4
+| 34
+| 0
+|-
+| Side Kick
+| 3
+| High
+| 7.00%
+| 1.40%
+| 15
+| 6
+| 25
+| -3
+| 20
+| 28
+|-
+| Giant Stomp
+| B+3
+| Low
+| 5.00%
+| 1.00%
+| 20
+| 3
+| 38
+| -9
+| 12
+| 30
+|-
+| Crushing Knee
+| F+3
+| Mid
+| 5.00%
+| 1.00%
+| 15
+| 5
+| 17
+| -3
+| 29
+| 34
+|-
+| Knee Breaker
+| D+3
+| Low
+| 2.00%
+| 0.40%
+| 7
+| 4
+| 11
+| -2
+| 14
+| 14
+|-
+| Turnaround Boot
+| 4
+| High
+| 7.00%
+| 1.40%
+| 11
+| 5
+| 30
+| 2
+| 16
+| 21
+|-
+| Ferra Trip
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 21
+| 2
+| 20
+| -9
+| 28
+| 0
+|-
+| Rising Leg
+| F+4
+| Mid
+| 9.00%
+| 1.80%
+| 17
+| 8
+| 25
+| -6
+| 35
+| 0
+|-
+| Straight Pain
+| D+4
+| Low
+| 3.00%
+| 0.60%
+| 13
+| 4
+| 13
+| 1
+| 25
+| 20
+|-
+| Jump Front Punch
+| J+1
+| Overhead
+| 5.00%
+| 1.00%
+| 7
+| 7
+| 27
+| 2
+| 13
+| 0
+|-
+| Jump Back Punch
+| J+2
+| Overhead
+| 5.00%
+| 1.00%
+| 10
+| 12
+| 27
+| 2
+| 24
+| 0
+|-
+| Jump Front Kick
+| J+3
+| Overhead
+| 7.00%
+| 1.40%
+| 9
+| 12
+| 37
+| -3
+| 50
+| 0
+|-
+| Jump Back Kick
+| J+4
+| Overhead
+| 7.00%
+| 1.40%
+| 9
+| 5
+| 27
+| -3
+| 50
+| 0
+|-
+| Jump Up Punch
+| NJP
+| Overhead
+| 7.00%
+| 1.40%
+| 16
+| 9
+| 29
+| 10
+| 49
+| 0
+|-
+| Jump Up Kick
+| NJK
+| Overhead
+| 7.00%
+| 1.40%
+| 9
+| 7
+| 29
+| 7
+| 33
+| 0
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 12
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Throw (Away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 12
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Double Punch
+| 11
+| Mid
+| 2.00%
+| 0.40%
+| 11
+| 7
+| 11
+| -1
+| 40
+| 21
+|-
+| Mammoth
+| 111
+| Overhead
+| 5.00%
+| 1.00%
+| 15
+| 5
+| 23
+| -6
+| 35
+| 0
+|-
+| Montainous
+| 11~2+4
+| Mid
+| 7.00%
+| 1.40%
+| 22
+| 5
+| 31
+| -10
+| 39
+| 0
+|-
+| Play Thing
+| B+12
+| Mid
+| 2.00%
+| 0.40%
+| 9
+| 3
+| 22
+| 0
+| 30
+| 16
+|- 
+| Torr Apart
+| B+121
+| Mid
+| 3.00%
+| 0.60%
+| 21
+| 3
+| 19
+| -3
+| 24
+| 27
+|-
+| Unstoppable Force
+| B+1212
+| Overhead
+| 5.00%
+| 1.00%
+| 20
+| 4
+| 38
+| -6
+| 19
+| 0
+|-
+| Big Hurt
+| 2~F+4
+| Mid
+| 7.00%
+| 1.40%
+| 15
+| 6
+| 35
+| -5
+| 15
+| 30
+|-
+| Tremendous
+| 2~B+4
+| Low
+| 7.00%
+| 1.40%
+| 12
+| 8
+| 32
+| -11
+| -2
+| 0
+|-
+| Team Work
+| B+23
+| Mid
+| 3.00%
+| 0.60%
+| 23
+| 4
+| 30
+| -11
+| 32
+| 27
+|-
+| Two Of A Kind
+| B+23~2+4
+| Mid
+| 5.00%
+| 1.00%
+| 16
+| 10
+| 2
+| -1
+| 75
+| 0
+|-
+| Torrific
+| F+32
+| Mid
+| 7.00%
+| 1.40%
+| 16
+| 5
+| 25
+| -3
+| 41
+| 0
+|-
+| One For The Team
+| B+3~2+4
+| Overhead
+| 9.00%
+| 1.80%
+| 21
+| 8
+| 50
+| -21
+| 1
+| 0
+|-
+| Aerial Dash
+| 4~2+4
+| Mid
+| 5.00%
+| 1.00%
+| 10
+| 12
+| 19
+| 2
+| 33
+| 0
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Deep Stab
+| DBF+1
+| Throw
+| 14.00%
+| 14.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| No
+|-
+| Grab 'n' Stab
+| DBF+1+BL
+| Throw
+| 18.00%
+| 18.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| Yes
+|-
+| Away Gut 'n' Stab
+| DBF+1+BL~B
+| Throw
+| 18.00%
+| 18.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| Yes
+|-
+| Bowl Girl
+| BF+2
+| Low, OTG
+| 9.00%
+| 2.13%
+| 16
+| 20
+| 24
+| -7
+| 6
+| 0
+| No
+|-
+| Little One Slide
+| BF+2+BL
+| Low, OTG
+| 9.00%
+| 2.13%
+| 16
+| 20
+| 10
+| -12
+| 44
+| 0
+| No
+|-
+| Ferra Toss
+| DB+2
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 22
+| 16
+| -1
+| 6
+| 0
+| No
+|-
+| Ferra Throw
+| DB+2+BL
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 18
+| 6
+| -14
+| 42
+| 0
+| No
+|-
+| Close Ferra Toss
+| DB+2~B
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 22
+| 16
+| -1
+| 6
+| 0
+| No
+|-
+| Close Ferra Throw
+| DB+2+BL~B
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 18
+| 6
+| -14
+| 42
+| 0
+| No
+|-
+| Far Ferra Toss
+| DB+2~F
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 22
+| 16
+| -1
+| 6
+| 0
+| No
+|-
+| Far Ferra Throw
+| DB+2+BL~F
+| Overhead
+| 10.00%
+| 2.25%
+| 13
+| 18
+| 6
+| -14
+| 42
+| 0
+| No
+|-
+| Tuck 'n' Charge
+| BF+3
+| Overhead, OTG
+| 9.30%
+| 3.26%
+| 15
+| 52
+| 44
+| -8
+| 3
+| 53
+| No
+|-
+| *Enhance
+| Tuck 'n' Charge~BL
+| N/A
+| 8.00%
+| 0.00%
+| 1
+| 0
+| 104
+| N/A
+| 0
+| 0
+| No
+|- 
+| Tuck 'n' Trample
+| BF+3+BL
+| Overhead, OTG
+| 13.10%
+| 3.26%
+| 15
+| 52
+| 44
+| -8
+| 3
+| 53
+| Yes
+|-
+| *Enhance
+| Tuck 'n' Trample~BL
+| N/A
+| 8.00%
+| 0.00%
+| 1
+| 0
+| 104
+| N/A
+| 0
+| 0
+| No
+|-
+| Bone Crusher
+| SS+BL
+| Overhead, OTG
+| 5.75%
+| 5.50%
+| 21
+| 34
+| 24
+| 6
+| 0
+| 0
+| Yes
+|- 
+|}
+
+==Lackey==
+An enhanced Torr fights solo as Ferra watches from the sidelines. Torr gets new animations for  a few of his attacks, some normals that used Ferra have lost some range as well
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Crouching Jab
+| D+1
+| Mid
+| 2.00%
+| 0.40%
+| 6
+| 6
+| 13
+| -6
+| 10
+| 17
+|-
+| Giant Fist
+| B+2
+| Overhead
+| 3.00%
+| 0.60%
+| 23
+| 1
+| 31
+| -4
+| 4
+| 26
+|-
+| Jumbo Sweep
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 12
+| 4
+| 26
+| -7
+| 20
+| 0
+|-
+| Jump Up Punch
+| NJP
+| Overhead
+| 7.00%
+| 1.40%
+| 16
+| 9
+| 29
+| 10
+| 49
+| 0
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 12
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Throw (Away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 12
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Enormous Swing
+| 11~2+4
+| Mid
+| 7.00%
+| 1.40%
+| 21
+| 5
+| 36
+| -4
+| 34
+| 0
+|-
+| Massive Attack
+| B+23
+| Mid
+| 3.00%
+| 0.60%
+| 24
+| 3
+| 27
+| -2
+| 38
+| 27
+|-
+| On The Ball
+| B+23~2+4
+| Mid
+| 5.00%
+| 1.00%
+| 24
+| 9
+| 37
+| -10
+| 58
+| 0
+|-
+| Step Aside
+| B+3~2+4
+| Overhead
+| 9.00%
+| 1.80%
+| 21
+| 5
+| 37
+| -5
+| 11
+| 0
+|-
+| Goliath Peak
+| 4~2+4
+| Mid
+| 5.00%
+| 1.00%
+| 23
+| 7
+| 32
+| -2
+| 36
+| 0
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Torr Charge
+| BF+3
+| Mid, OTG
+| 10.00%
+| 2.25%
+| 30
+| 33
+| 53
+| -9
+| 45
+| 42
+| Yes
+|-
+| *Enhance
+| Torr Charge~BL
+| N/A
+| 10.00%
+| 10.00%
+| 1
+| 0
+| 88
+| N/A
+| 0
+| 0
+| No
+|-
+| Charge 'n' Smash
+| BF+3+BL
+| Mid, OTG
+| 13.00%
+| 2.63%
+| 30
+| 33
+| 53
+| -9
+| 45
+| 42
+| Yes
+|-
+| *Enhance
+| Charge 'n' Smash~BL
+| N/A
+| 10.00%
+| 10.00%
+| 1
+| 0
+| 88
+| N/A
+| 0
+| 0
+| No
+|-
+| Back Breaker
+| DBF+1
+| Throw
+| 14.00%
+| 14.00%
+| 11
+| 5
+| 40
+| N/A
+| 8
+| 0
+| No
+|-
+| Colossal Crush
+| DBF+1+BL
+| Throw
+| 19.00%
+| 19.00%
+| 11
+| 5
+| 40
+| N/A
+| 5
+| 0
+| Yes
+|-
+| Away Colossal Crush
+| DBF+1+BL~B
+| Throw
+| 19.00%
+| 19.00%
+| 11
+| 5
+| 40
+| N/A
+| 5
+| 0
+| Yes
+|-
+| Boulder Roll
+| BF+2
+| Mid
+| 9.00%
+| 2.13%
+| 9
+| 16
+| 19
+| -10
+| 17
+| 0
+| No
+|-
+| Double Boulder Roll
+| BF+2+BL
+| Mid
+| 14.55%
+| 3.88%
+| 9
+| 38
+| 16
+| -6
+| 17
+| 0
+| Yes
+|-
+| Torr Up
+| DB+2
+| Mid
+| 10.00%
+| 2.25%
+| 12
+| 5
+| 42
+| -10
+| 24
+| 0
+| No
+|-
+| Torr Smash
+| DB+2+BL
+| Mid
+| 11.85%
+| 3.51%
+| 12
+| 5
+| 28
+| -7
+| 55
+| 0
+| No
+|-
+|}
+
+==Ruthless==
+Gains the Pain And Gain ability to increase Torr's damage and a new DBF+1 animation
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Deep Stab
+| DBF+1
+| Throw
+| 14.00%
+| 14.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| No
+|-
+| Grab 'n' Stab
+| DBF+1+BL
+| Throw
+| 18.00%
+| 18.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| Yes
+|-
+| Away Grab 'n' Stab
+| DBF+1+BL~B
+| Throw
+| 18.00%
+| 18.00%
+| 11
+| 5
+| 45
+| N/A
+| 9
+| 0
+| Yes
+|-
+| Pain And Gain
+| DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 51
+| N/A
+| N/A
+| 0
+| Yes
+|-
+| *Cancel
+| Dash during Pain And Gain
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+| No
+|-
+|}
+
+==Vicious==
+Gains the Boss Toss, Gut Ripper, and Little Kutter. Little Kutter allows you to press 1/2 numerous times within it's followups which give it variable damage
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Little Kutter
+| DBF+1
+| Throw
+| 6.00%
+| 6.00%
+| 20
+| 5
+| 37
+| N/A
+| 18
+| 0
+| No
+|-
+| *Stab
+| Little Kutter~111/222
+| N/A
+| 2.00-6.00%
+| 2.00-6.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+| No
+|- 
+| Gut Ripper
+| DBF+1+BL
+| Throw
+| 9.00%
+| 9.00%
+| 14
+| 3
+| 37
+| N/A
+| 18
+| 0
+| Yes
+|-
+| *Shank
+| Gut Ripper~11111/22222
+| N/A
+| 2.00-10.00%
+| 2.00-10.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+| No
+|-
+| Boss Toss
+| BF+4
+| Mid
+| 15.65%
+| 2.13%
+| 15
+| 15
+| 26
+| -5
+| 9
+| 0
+| No
+|- 
+| Boss Launch
+| BF+4+BL
+| Mid
+| 19.55%
+| 2.38%
+| 15
+| 15
+| 21
+| 0
+| 9
+| 0
+| No
+|- 
+|}
+
+==Finishing Moves==
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+| style="font-weight: bold;" | Easy Input
+! style="font-weight: bold;" | Available Variations
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Requirements
+|-
+| Better Than One (Close)
+| FBFB+3
+| BL+Hold 1
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Play Time (Mid)
+| DBFBB
+| BL+Hold 2
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Stage Fatality (Close)
+| BFB+4
+| None
+| All
+| Fatality
+| Winning (depends on the stage)
+|-
+| Trample
+| BF+3
+| None
+| All
+| Brutality
+| Must run 3 times during the match. Final hit must be: BF+3 (Tuck 'n' Charge/Torr Charge). Must Hold Foward during final hit
+|-
+| Play Thing
+| F+2
+| None
+| All
+| Brutality
+| Final hit must be: Kaber Toss (F+2). Must perform a two hit combo with Kaber Toss (F+2) as the final hit
+|-
+| Step On Down
+| B+3~2+4
+| None
+| Lackey
+| Brutality
+| Torr must have <35% health remaining. Final hit must be: Step Aside (B+3~2+4)
+|-
+| Steam Roll
+| BF+2+BL
+| None
+| Lackey
+| Brutality
+| Torr must perform three Boulder Rolls (BF+2) during the match. Final hit must be: Double Bolder Roll (BF+2+BL)
+|-
+| Stabby Stab
+| DBF+1+BL
+| None
+| Ruthless
+| Brutality
+| Ferra/Torr must be buffed from Pain And Gain (DD+1). Final hit must be: Grab 'n' Stab (DBF+1+BL)
+|-
+| Twisted
+| DBF+1+BL
+| None
+| Vicious
+| Brutality
+| Must use three stage interactions. Final hit must be: Gut Ripper~Shank. Must press 1/2 five times during final hit
+|-
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

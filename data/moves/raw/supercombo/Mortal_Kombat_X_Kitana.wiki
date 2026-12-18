@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Kitana | revision 2026-01-01T10:58:46Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Kitana
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+==Biography==
+
+
+
+==Move List==
+
+
+
+===Basic===
+A princess of the realm of Edenia, Kitana was raised as the daughter of Shao Kahn after the Outworld emperor conquered Edenia and forced Kitana's mother, Sindel, to become his queen. Kitana was one of Shao Kahn's top assassins, but was never as bloodthirsty as he preferred. When Kitana learned that Shao Kahn was creating evil clones from her DNA in order to replace her, Kitana rebelled. She fought on the side of Earthrealm against Outworld's invasion and died defending it. Her soul was collected by Quan Chi, who created an evil "revenant" version of Kitana. She now serves Quan Chi and the Netherrealm.
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Mournful====
+Gains unique Special Attacks utilizing Jade's Glaive and Staff
+
+
+
+====Royal Storm====
+Gains Fan-Nado, Bounce Back, and Square Boost
+
+
+
+====Assassin====
+Gains Assassin Strike, Princess Parry, and Sharpen
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

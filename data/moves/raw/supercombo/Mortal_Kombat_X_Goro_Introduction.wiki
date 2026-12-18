@@ -1,0 +1,10 @@
+<!-- Mortal Kombat X/Goro/Introduction | revision 2025-12-23T00:03:51Z -->
+== Introduction ==
+
+''"Prince Goro leads the Shokan, a four-armed race of half-dragons subjugated ages ago by Shao Kahn. Goro was the Mortal Kombat champion nine tournaments in a row. Until he was defeated by Liu Kang in the tenth, ending Outworld's hopes of assimilating Earthrealm. The Shokan served the Outworld throne until Shao Kahn's death. They refused to take sides in the resulting civil war and were thus outcast. Few believe, however, that they have seen the last of Goro."''
+
+Goro is the game's largest character, and as such he sports some of the largest normals around, which he will utilize to play a strong neutral game before running a freight train's worth of rushdown pressure upon his opponent
+
+While the endgoal of his gameplan will always be to put the opponent into a vortex, ''how'' he achieves said endgoal changes a lot between variations, with the use of multiple different [https://glossary.infil.net/?t=Party%20Starter Party Starters]. Tigrar Fury will have him sit back and zone the opponent until he gets the chance to land his EX Low Projectile for a combo, Kuatan Warrior prefers to harass the opponent at mid-range with his Chest Charge & create Restand setups with EX Ground Pound, and Dragon Fangs lets him capitalize on any opening with new specials that give a good amount of advantage on hit or block
+
+His defense is also among the best in the game, as he sports 3 powerful Armoured Reversals without accounting for variations, a litany of plus frames on his normals & strings and pokes that lead into tick throws on block. So it is recommended for newcomers that they learn this aspect of his playstyle first before going ham on offense, as his main weakness is his poor damage output

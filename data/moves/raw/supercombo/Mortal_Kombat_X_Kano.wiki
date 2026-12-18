@@ -1,0 +1,63 @@
+<!-- Mortal Kombat X/Kano | revision 2026-01-01T10:58:13Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Kano
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Kano is a member of the Black Dragon, a group of international arms dealers. Sonya, Jax and the Special Forces have been trying to shut them down for decades. Though he's from Earthrealm (Australia), Kano usually sides with his home realm's enemies. In the past he provided high tech weapons for Shao Kahn's Outworld armies, and later to Shinnok and Quan Chi of the Netherrealm. After Shinnok's defeat, Kano returned to Outworld, keeping a low profile but making a tidy profit running guns from Earth to fuel local Outworld skirmishes. When Mileena was removed as Outworld's emperor and retaliated with civil war, Kano seized the opportunity. He now serves Kotal Kahn as technical advisor and weapons supplier-- while secretly aiding Mileena's rebels in the same capacity.
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Commando====
+Gains the Choke Grab, Power Slam, and High/Low Parry
+
+
+
+====Cutthroat====
+Gains damaging Knife attacks and Power Up move
+
+
+
+====Cybernetic====
+Gains multiple Eye Laser and grenade attacks
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

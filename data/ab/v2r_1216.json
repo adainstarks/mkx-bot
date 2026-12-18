@@ -1,0 +1,29 @@
+{
+ "name": "v2r_1216",
+ "about": "Both arms play the memory net v2r (one copy frozen when the takeover starts) with the throw guard on (--throw-guard on in the launcher: no new attack press of a free bot into his throw's start-up; online 12-04..12-16 none of 154 such presses stuffed a throw, and an attack registered within 10 frames before a grab lost the escape 16 of 18 times). Hidden factor, dealt per match and judged on the online outcomes after the session: the escape press one frame earlier (esc2: --escape-at 2, the bot's held frame 2; the 12-02 copy test's earliest) or as before (base: held frame 3). The poke rule is out (Hamilton 12-16, against the Bo' Rai Cho exploiter, 22 runs an arm: off +0.165 a minute, on -0.013). 12-17 (6 AM his time): the FBC read crossed over both arms (fr: --fbc-read on, off / on in shuffled pairs inside each arm): when he holds block as the bot sees him once the FBC run-in has closed, the finisher is the throw 3 times in 4. He approved it online from a session start (12-17). The copies cannot judge it: the level-19 CPU escaped 88% of its throws (7 of 135 landed on a blocking CPU; net -0.044 +- 0.028 a minute, the read better on 42 of 99 opponents), where online the FBC finisher's throw on a blocker landed 8 of 8 (12-03..12-16). Judged on people by tools/analysis/fbc_read_ab.py (its rule is in the file). 12-18 (12:5x AM his time), the project's wrap-up (\"Get the latest weights for everything frozen and locked in place\"): both arms play the final frozen v2r, weights/hellfire_v2r/final_1218.npz (read-only; the habit version, 279 inputs: on the copies it ended +1.263 net a minute against its start net's +1.227 over 99 opponents, 01:30-06:30 UTC). No snapshot is taken (the file is not a latest.npz).",
+ "arms": [
+  {
+   "arm": "base",
+   "args": [
+    "--weights",
+    "weights/hellfire_v2r/final_1218.npz"
+   ]
+  },
+  {
+   "arm": "esc2",
+   "args": [
+    "--weights",
+    "weights/hellfire_v2r/final_1218.npz",
+    "--escape-at",
+    "2"
+   ]
+  }
+ ],
+ "cross": {
+  "name": "fr",
+  "args": [
+   "--fbc-read",
+   "on"
+  ]
+ }
+}

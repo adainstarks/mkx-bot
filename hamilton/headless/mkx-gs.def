@@ -1,0 +1,20 @@
+Bootstrap: docker
+From: archlinux:latest
+
+%post
+    set -e
+    # pacman inside an unprivileged (fakeroot) build: no download sandbox, no free-space check
+    sed -i 's/^CheckSpace/#CheckSpace/' /etc/pacman.conf
+    grep -q '^DisableSandbox' /etc/pacman.conf || sed -i '/^\[options\]/a DisableSandbox' /etc/pacman.conf
+    grep -q '^\[multilib\]' /etc/pacman.conf || printf '\n[multilib]\nInclude = /etc/pacman.d/mirrorlist\n' >> /etc/pacman.conf
+    pacman-key --init
+    pacman-key --populate archlinux
+    pacman -Syu --noconfirm
+    pacman -S --noconfirm --needed gamescope xorg-xwayland xorg-xkbcomp xkeyboard-config xorg-server-xvfb \
+        xorg-xdpyinfo xorg-xwininfo xdotool imagemagick vulkan-tools vulkan-icd-loader lib32-vulkan-icd-loader \
+        mesa lib32-mesa vulkan-swrast lib32-vulkan-swrast libglvnd wine python python-numpy procps-ng psmisc which file
+    pacman -Q gamescope wine mesa xorg-xwayland
+    pacman -Scc --noconfirm
+
+%environment
+    export LC_ALL=C.UTF-8

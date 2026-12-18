@@ -1,0 +1,63 @@
+<!-- Mortal Kombat X/Raiden | revision 2026-01-01T11:00:45Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Raiden
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Raiden, God of Thunder, is the Protector of Earthrealm. He and the Elder Gods defeated Shinnok millennia ago when the latter sought dominion over the realms. More recently, Raiden thwarted Outworld's attempts to merge Earthrealm, first through the Mortal Kombat tournaments, then via invasion. Victory came at great cost, however, as many of Raiden's closest allies were killed in the battle. Raiden's strength was further tested when an escaped Shinnok led a Netherrealm assault on an Earthrealm weakened by war. Ultimately, Raiden imprisoned Shinnok again--this time in Shinnok's own Amulet. But rumors have reached Raiden that the Amulet, thought to be secured in an Earthrealm vault for decades, might have been stolen.
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Master of Storms====
+Gains the ability to place Static Traps
+
+
+
+====Thunder God====
+Gains additional hits to electrical attacks and Enhanced Lightning
+
+
+
+====Displacer====
+Gains the use of Teleport and Sparkport
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

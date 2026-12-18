@@ -1,0 +1,111 @@
+<!-- Mortal Kombat X | revision 2023-07-10T04:13:10Z -->
+{{MKXHeader}}
+
+== '''Introduction''' ==
+Mortal Kombat X is the sequel to [[Mortal Kombat 9]] and prequel to [[Mortal Kombat 11]], all made by Netherrealm Studios
+
+This wiki is still under constant developement. You can help build it by joining the Supercombo Discord server, registering as a wiki editor and then adding missing info to this wiki
+
+See the "Systems FAQ" further down and our [[Mortal Kombat X/Starter's Guide|Starter's Guide]] for general info about the game, if you're completely new to MKX, make sure to check out the [[Mortal Kombat X/Basics|"Basics"]], [[Mortal_Kombat_X/Offense|"Offense"]] and [[Mortal_Kombat_X/Defense|"Defense"]] sections of the "Systems FAQ"
+
+If you are on mobile, it is recommended you navigate this wiki in Desktop Mode
+
+After a visual update to the website, the wikitables used in this wiki have become too big to view normally, it is recommended to zoom out to 80% if you're on pc, if you're on your phone you will need to scroll sideways to see wikitables collumns that are partially faded out, the editor working on this wiki is looking for ways to mitigate this issue
+
+==Kharacters==
+{| 
+|-
+| 
+* [[Mortal Kombat X/Alien|Alien]]
+* [[Mortal Kombat X/Bo' Rai Cho|Bo' Rai Cho]]
+* [[Mortal Kombat X/Cassie Cage|Cassie Cage]]
+* [[Mortal Kombat X/D'Vorah|D'Vorah]]
+* [[Mortal Kombat X/Ermac|Ermac]]
+* [[Mortal Kombat X/Erron Black|Erron Black]]
+* [[Mortal Kombat X/Ferra Torr|Ferra/Torr]]
+* [[Mortal Kombat X/Goro|Goro]]
+* [[Mortal Kombat X/Jacqui Briggs|Jacqui Briggs]]
+* [[Mortal Kombat X/Jason|Jason]]
+* [[Mortal Kombat X/Jax|Jax]]
+* [[Mortal Kombat X/Johnny Cage|Johnny Cage]]
+* [[Mortal Kombat X/Kano|Kano]]
+* [[Mortal Kombat X/Kenshi|Kenshi]]
+* [[Mortal Kombat X/Kitana|Kitana]]
+* [[Mortal Kombat X/Kotal Kahn|Kotal Kahn]]
+* [[Mortal Kombat X/Kung Lao|Kung Lao]]
+* [[Mortal Kombat X/Kung Jin|Kung Jin]]
+* [[Mortal Kombat X/Leatherface|Leatherface]]
+* [[Mortal Kombat X/Liu Kang|Liu Kang]]
+* [[Mortal Kombat X/Mileena|Mileena]]
+* [[Mortal Kombat X/Predator|Predator]]
+* [[Mortal Kombat X/Quan Chi|Quan Chi]]
+* [[Mortal Kombat X/Raiden|Raiden]]
+* [[Mortal Kombat X/Reptile|Reptile]]
+* [[Mortal Kombat X/Scorpion|Scorpion]]
+* [[Mortal Kombat X/Shinnok|Shinnok]]
+* [[Mortal Kombat X/Sonya Blade|Sonya Blade]]
+* [[Mortal Kombat X/Sub-Zero|Sub-Zero]]
+* [[Mortal Kombat X/Takeda|Takeda]]
+* [[Mortal Kombat X/Tanya|Tanya]]
+* [[Mortal Kombat X/Tremor|Tremor]]
+* [[Mortal Kombat X/Triborg|Triborg]]
+| 
+{{MKXCharacterSelect}}
+|}
+
+== '''Systems FAQ''' ==
+{| style="min-width:50%"
+|- style="vertical-align:top;"
+|
+=== Basics ===
+* [[Mortal Kombat X/Basics#HUD|HUD]]
+* [[Mortal Kombat X/Basics#Glossary|Glossary]]
+
+=== Movement/Canceling ===
+* [[Mortal Kombat X/Movement-Canceling#Walking|Walking]]
+* [[Mortal Kombat X/Movement-Canceling#Crouching|Crouching]]
+* [[Mortal Kombat X/Movement-Canceling#Jumping|Jumping]]
+* [[Mortal Kombat X/Movement-Canceling#Dashing|Dashing]]
+* [[Mortal Kombat X/Movement-Canceling#Running|Running]]
+* [[Mortal Kombat X/Movement-Canceling#Canceling|Canceling]]
+|
+
+=== Offense ===
+* [[Mortal Kombat X/Offense#Normal Moves|Normal Moves]]
+* [[Mortal Kombat X/Offense#Universal Normal Moves|Universal Normal Moves]]
+* [[Mortal Kombat X/Offense#Throws|Throws]]
+* [[Mortal Kombat X/Offense#Special Moves|Special Moves]]
+* [[Mortal Kombat X/Offense#Enhanced Special Moves|Enhanced Special Moves]]
+* [[Mortal Kombat X/Offense#Xray|X-Rays]]
+* [[Mortal Kombat X/Offense#Strings/Kombo Moves|Strings/Kombo Moves]]
+* [[Mortal Kombat X/Offense#Stage Moves/Interactables|Stage Moves/Interactables]]
+
+=== Attack Attributes ===
+* [[Mortal Kombat X/Attack Attributes#Hit Levels|Hit Levels]]
+* [[Mortal Kombat X/Attack Attributes#Chip Damage|Chip Damage]]
+* [[Mortal Kombat X/Attack Attributes#X-Ray Meter Gain|X-Ray Meter Gain]]
+* [[Mortal Kombat X/Attack Attributes#Damage Scaling|Damage Scaling]]
+* [[Mortal Kombat X/Attack Attributes#Float Scaling|Float Scaling]]
+|
+
+=== Defense ===
+* [[Mortal Kombat X/Defense#Blocking|Blocking]]
+* [[Mortal Kombat X/Defense#Throw Escape|Throw Escapes]]
+* [[Mortal Kombat X/Defense#Breakers|Breakers]]
+* [[Mortal Kombat X/Defense#Wakeup Special Move|Wakeup Specials]]
+* [[Mortal Kombat X/Defense#Roll Recovery|Roll Recovery]]
+* [[Mortal Kombat X/Defense#Delayed Wakeup|Delayed Wakeup]]
+* [[Mortal Kombat X/Defense#Stage Moves/Interactables|Stage Moves/Interactables]]
+
+=== Misc ===
+* [[Mortal Kombat X/Fatalities|Fatalities]]
+* [[Mortal Kombat X/Stages|Stages]]
+* [[Mortal Kombat X/Game Modes|Game Modes]]
+* [[Mortal Kombat X/Tier List|Tier List]]
+|}
+
+=='''Wiki Directory'''==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

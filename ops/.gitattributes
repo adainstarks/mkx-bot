@@ -1,0 +1,4 @@
+# bash reads these: keep Unix line ends in every checkout (core.autocrlf would add \r, and $(cat common_args.txt)
+# would hand train.py "on\r" as the last value)
+*.sh text eol=lf
+*.txt text eol=lf

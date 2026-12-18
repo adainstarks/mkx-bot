@@ -1,0 +1,4139 @@
+{
+ "_meta": {
+  "built": "2026-12-16 09:07",
+  "keys": "filled from the move data's hash files (key, else the function name)",
+  "moves_seen": 4307038,
+  "online_runs": 525,
+  "rule": "overhead label seen in 2+ uses, never a low",
+  "runs": 22165,
+  "sources": "/projects/was4g/mkx/data/runs_gtest,/projects/was4g/mkx/data/runs_xcheck,/projects/was4g/mkx/data/runs"
+ },
+ "char_alien_a": {
+  "0x04603a02": {
+   "first_overhead": 0.0,
+   "key": "AL_TailFlip",
+   "n": 125,
+   "n_overhead": 125
+  },
+  "0x0b066762": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4BlockAlien",
+   "n": 59,
+   "n_overhead": 59
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "AL_ATTACK2AWAY",
+   "n": 223,
+   "n_overhead": 223
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "AL_ATTACK4TOWARDS",
+   "n": 128,
+   "n_overhead": 128
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 24,
+   "n_overhead": 9
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 577,
+   "n_overhead": 300
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 1479,
+   "n_overhead": 36
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 193,
+   "n_overhead": 24
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 164,
+   "n_overhead": 164
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 197,
+   "n_overhead": 193
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 902,
+   "n_overhead": 902
+  },
+  "0x8a8d9cbd": {
+   "first_overhead": 0.0,
+   "key": "AL_AirTailFlipEX",
+   "n": 35,
+   "n_overhead": 35
+  },
+  "0x9158fa59": {
+   "first_overhead": 0.0,
+   "key": "AL_ATTACK3TOWARDS_4",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 84,
+   "n_overhead": 77
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 2209,
+   "n_overhead": 164
+  },
+  "0xa4211e81": {
+   "first_overhead": 0.0,
+   "key": "AL_TailFlipEX",
+   "n": 787,
+   "n_overhead": 787
+  },
+  "0xb265082c": {
+   "first_overhead": 27.0,
+   "key": "AL_TarkatanSpinEX",
+   "n": 1004,
+   "n_overhead": 927
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 72,
+   "n_overhead": 54
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 149,
+   "n_overhead": 74
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 944,
+   "n_overhead": 690
+  },
+  "0xf82db6d6": {
+   "first_overhead": 0.0,
+   "key": "AL_AirTailFlip",
+   "n": 83,
+   "n_overhead": 83
+  }
+ },
+ "char_aztec_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 3,
+   "n_overhead": 2
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 12,
+   "n_overhead": 10
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 18,
+   "n_overhead": 18
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "AZ_ATTACK2AWAY",
+   "n": 106,
+   "n_overhead": 106
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 89,
+   "n_overhead": 84
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x2edb42dc": {
+   "first_overhead": 0.0,
+   "key": "AZ_ATTACK1AWAY_2_2",
+   "n": 192,
+   "n_overhead": 192
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 35,
+   "n_overhead": 30
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 14,
+   "n_overhead": 14
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 19,
+   "n_overhead": 18
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 88,
+   "n_overhead": 87
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 498,
+   "n_overhead": 493
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 12,
+   "n_overhead": 11
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 542,
+   "n_overhead": 539
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 13,
+   "n_overhead": 11
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 125,
+   "n_overhead": 109
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 158,
+   "n_overhead": 158
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 227,
+   "n_overhead": 221
+  },
+  "0xf72b5637": {
+   "first_overhead": 0.0,
+   "key": "AZ_OverheadSwordEX_TRAIT2",
+   "n": 179,
+   "n_overhead": 179
+  }
+ },
+ "char_boraichodlc_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 36,
+   "n_overhead": 5
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 80,
+   "n_overhead": 11
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "BO_ATTACK4TOWARDS",
+   "n": 151,
+   "n_overhead": 151
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 112,
+   "n_overhead": 112
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 46,
+   "n_overhead": 5
+  },
+  "0x2cd44ad5": {
+   "first_overhead": 0.0,
+   "key": "BO_ATTACK1TOWARDS_1_2_TRAIT3",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 5005,
+   "n_overhead": 498
+  },
+  "0x38ac4439": {
+   "first_overhead": 0.0,
+   "key": "BO_ATTACK3_4_1",
+   "n": 151,
+   "n_overhead": 151
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 1083,
+   "n_overhead": 59
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 406,
+   "n_overhead": 297
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 1586,
+   "n_overhead": 356
+  },
+  "0x7cc75fd6": {
+   "first_overhead": 0.0,
+   "key": "BO_TumbleKicksEX",
+   "n": 15329,
+   "n_overhead": 15329
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 1509,
+   "n_overhead": 1369
+  },
+  "0x9158fa59": {
+   "first_overhead": 0.0,
+   "key": "BO_ATTACK3TOWARDS_4",
+   "n": 87,
+   "n_overhead": 87
+  },
+  "0x959795a5": {
+   "first_overhead": 0.0,
+   "key": "BO_TumbleKicks",
+   "n": 3004,
+   "n_overhead": 3004
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 2182,
+   "n_overhead": 209
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 0.0,
+   "key": "BO_ATTACK3TOWARDS",
+   "n": 846,
+   "n_overhead": 846
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 2089,
+   "n_overhead": 490
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 6116,
+   "n_overhead": 339
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 12001,
+   "n_overhead": 858
+  }
+ },
+ "char_cagejr_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 4,
+   "n_overhead": 2
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 20,
+   "n_overhead": 7
+  },
+  "0x095cb1c9": {
+   "first_overhead": 19.0,
+   "key": "CJ_ATTACK2AWAY_1_2_2N4DOWN",
+   "n": 22,
+   "n_overhead": 6
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 24,
+   "n_overhead": 4
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 17,
+   "n_overhead": 7
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 110,
+   "n_overhead": 104
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 30,
+   "n_overhead": 5
+  },
+  "0x4428c48f": {
+   "first_overhead": 0.0,
+   "key": "CJ_LowTakedownEX_TRAIT2",
+   "n": 178,
+   "n_overhead": 178
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 37,
+   "n_overhead": 14
+  },
+  "0x69910c3c": {
+   "first_overhead": 0.0,
+   "key": "HitLowTakedownEX",
+   "n": 94,
+   "n_overhead": 94
+  },
+  "0x75e4acf8": {
+   "first_overhead": 0.0,
+   "key": "CJ_LowTakedown_TRAIT2",
+   "n": 412,
+   "n_overhead": 412
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 77,
+   "n_overhead": 76
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 184,
+   "n_overhead": 154
+  },
+  "0x8e453175": {
+   "first_overhead": 13.0,
+   "key": "CJ_SUPERMOVE",
+   "n": 475,
+   "n_overhead": 475
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 10,
+   "n_overhead": 10
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 222,
+   "n_overhead": 188
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 4,
+   "n_overhead": 3
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 0.0,
+   "key": "CJ_ATTACK3TOWARDS",
+   "n": 296,
+   "n_overhead": 296
+  },
+  "0xb8da8db3": {
+   "first_overhead": 0.0,
+   "key": "HitLowTakedown",
+   "n": 333,
+   "n_overhead": 333
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 64,
+   "n_overhead": 39
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 106,
+   "n_overhead": 99
+  },
+  "0xe85d5820": {
+   "first_overhead": 0.0,
+   "key": "SupermoveHit",
+   "n": 474,
+   "n_overhead": 474
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 209,
+   "n_overhead": 202
+  }
+ },
+ "char_ermac_a": {
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "ER_ATTACK4TOWARDS",
+   "n": 825,
+   "n_overhead": 825
+  },
+  "0x21ee0981": {
+   "first_overhead": 0.0,
+   "key": "ER_ATTACK3AWAY_2",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 50,
+   "n_overhead": 36
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 5,
+   "n_overhead": 4
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 5,
+   "n_overhead": 4
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x7eab7359": {
+   "first_overhead": 0.0,
+   "key": "ER_HoverFlyGroundPound_TRAIT3",
+   "n": 578,
+   "n_overhead": 6
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 8,
+   "n_overhead": 6
+  },
+  "0x9158fa59": {
+   "first_overhead": 0.0,
+   "key": "ER_ATTACK3TOWARDS_4",
+   "n": 22,
+   "n_overhead": 22
+  },
+  "0x98f3a127": {
+   "first_overhead": 0.0,
+   "key": "pFuncBurstShotAir",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 45,
+   "n_overhead": 16
+  },
+  "0x9fb08f93": {
+   "first_overhead": 0.0,
+   "key": "pFuncFlightHoverFly_Attack4",
+   "n": 41,
+   "n_overhead": 41
+  },
+  "0xac27a937": {
+   "first_overhead": 0.0,
+   "key": "ER_ATTACK1AWAY_2DOWN",
+   "n": 8,
+   "n_overhead": 8
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 61,
+   "n_overhead": 8
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 10,
+   "n_overhead": 10
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 113,
+   "n_overhead": 108
+  }
+ },
+ "char_goro_a": {
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 6,
+   "n_overhead": 2
+  },
+  "0x105c6a5e": {
+   "first_overhead": 36.0,
+   "key": "GO_BladeSpinEX_TRAIT2",
+   "n": 30,
+   "n_overhead": 27
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "GO_ATTACK4TOWARDS",
+   "n": 1830,
+   "n_overhead": 1830
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 23,
+   "n_overhead": 21
+  },
+  "0x62fc3c12": {
+   "first_overhead": 0.0,
+   "key": "GO_ATTACK3_3DOWN",
+   "n": 8,
+   "n_overhead": 8
+  },
+  "0x71ffdc11": {
+   "first_overhead": 0.0,
+   "key": "GO_ATTACK2_1",
+   "n": 70,
+   "n_overhead": 70
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 15,
+   "n_overhead": 13
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 214,
+   "n_overhead": 208
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 18,
+   "n_overhead": 18
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 212,
+   "n_overhead": 208
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 38,
+   "n_overhead": 13
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 71,
+   "n_overhead": 65
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 208,
+   "n_overhead": 202
+  }
+ },
+ "char_jason_a": {
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 101,
+   "n_overhead": 82
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 98,
+   "n_overhead": 97
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 417,
+   "n_overhead": 145
+  },
+  "0x5ad310ba": {
+   "first_overhead": 7.0,
+   "key": "JV_ATTACK3AWAY_1DOWN",
+   "n": 9,
+   "n_overhead": 9
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 55,
+   "n_overhead": 53
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 961,
+   "n_overhead": 378
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "JV_ATTACK2TOWARDS",
+   "n": 99,
+   "n_overhead": 66
+  },
+  "0x8f27c0b6": {
+   "first_overhead": 0.0,
+   "key": "JV_ATTACK4TOWARDS_2_TRAIT1",
+   "n": 158,
+   "n_overhead": 158
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 159,
+   "n_overhead": 158
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 0.0,
+   "key": "JV_ATTACK3TOWARDS",
+   "n": 190,
+   "n_overhead": 190
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 58,
+   "n_overhead": 40
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 47,
+   "n_overhead": 45
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 58,
+   "n_overhead": 42
+  }
+ },
+ "char_jax_a": {
+  "0x06a0cfdf": {
+   "first_overhead": 0.0,
+   "key": "hit_attack2towards_1_2_2n4down",
+   "n": 23,
+   "n_overhead": 23
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x07f801b0": {
+   "first_overhead": 0.0,
+   "key": "JX_ATTACK2_3_2",
+   "n": 7,
+   "n_overhead": 7
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "JX_ATTACK2AWAY",
+   "n": 142,
+   "n_overhead": 142
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 27,
+   "n_overhead": 25
+  },
+  "0x37cb0fff": {
+   "first_overhead": 8.0,
+   "key": "JX_DashPunch",
+   "n": 2208,
+   "n_overhead": 842
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 35,
+   "n_overhead": 32
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 23,
+   "n_overhead": 21
+  },
+  "0x4c8350d0": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveHit",
+   "n": 150,
+   "n_overhead": 150
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 13,
+   "n_overhead": 12
+  },
+  "0x5ce6a8a0": {
+   "first_overhead": 8.0,
+   "key": "JX_DashPunchEX",
+   "n": 1762,
+   "n_overhead": 1181
+  },
+  "0x5de04726": {
+   "first_overhead": 0.0,
+   "key": "JX_ATTACK1_1_1",
+   "n": 40,
+   "n_overhead": 40
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 151,
+   "n_overhead": 151
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 246,
+   "n_overhead": 242
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "JX_SUPERMOVE",
+   "n": 305,
+   "n_overhead": 305
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 304,
+   "n_overhead": 297
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 105,
+   "n_overhead": 102
+  },
+  "0xc27a8c99": {
+   "first_overhead": 0.0,
+   "key": "hit_attack2away",
+   "n": 90,
+   "n_overhead": 90
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 41,
+   "n_overhead": 41
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 171,
+   "n_overhead": 171
+  },
+  "0xe9121fa5": {
+   "first_overhead": 0.0,
+   "key": "JX_ATTACK2TOWARDS_1_2_2N4DOWN",
+   "n": 24,
+   "n_overhead": 24
+  },
+  "0xec354b87": {
+   "first_overhead": 0.0,
+   "key": "JX_ATTACK3_4TOWARDS",
+   "n": 13,
+   "n_overhead": 13
+  }
+ },
+ "char_jaxjr_a": {
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 12,
+   "n_overhead": 11
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "JJ_ATTACK2AWAY",
+   "n": 471,
+   "n_overhead": 471
+  },
+  "0x1da1e456": {
+   "first_overhead": 0.0,
+   "key": "JJ_ATTACK2TOWARDS_2UP_2N4",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 61,
+   "n_overhead": 57
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 8,
+   "n_overhead": 7
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 28,
+   "n_overhead": 23
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 14,
+   "n_overhead": 13
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 262,
+   "n_overhead": 261
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 42,
+   "n_overhead": 40
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 168,
+   "n_overhead": 164
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 33,
+   "n_overhead": 26
+  }
+ },
+ "char_johnnycage_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 319,
+   "n_overhead": 105
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 261,
+   "n_overhead": 100
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "JC_ATTACK2AWAY",
+   "n": 210,
+   "n_overhead": 7
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 8,
+   "n_overhead": 4
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 209,
+   "n_overhead": 125
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 83,
+   "n_overhead": 66
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x4c8350d0": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveHit",
+   "n": 196,
+   "n_overhead": 196
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 1783,
+   "n_overhead": 299
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 258,
+   "n_overhead": 253
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 3373,
+   "n_overhead": 1546
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "JC_ATTACK2TOWARDS",
+   "n": 7840,
+   "n_overhead": 7838
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "JC_Supermove",
+   "n": 297,
+   "n_overhead": 297
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 43,
+   "n_overhead": 43
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 290,
+   "n_overhead": 265
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 182,
+   "n_overhead": 94
+  },
+  "0xcd3ac41d": {
+   "first_overhead": 0.0,
+   "key": "JC_ATTACK3AWAY_4_3",
+   "n": 7,
+   "n_overhead": 7
+  },
+  "0xce67dadf": {
+   "first_overhead": 22.0,
+   "key": "pFuncRisingElbowEX",
+   "n": 56,
+   "n_overhead": 56
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 80,
+   "n_overhead": 74
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 284,
+   "n_overhead": 261
+  }
+ },
+ "char_kano_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 82,
+   "n_overhead": 68
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 180,
+   "n_overhead": 143
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 54,
+   "n_overhead": 54
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 259,
+   "n_overhead": 228
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 102,
+   "n_overhead": 89
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 553,
+   "n_overhead": 229
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 46,
+   "n_overhead": 8
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 4,
+   "n_overhead": 3
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 71,
+   "n_overhead": 2
+  },
+  "0x5247982c": {
+   "first_overhead": 0.0,
+   "key": "KanoBallAirBlock",
+   "n": 134,
+   "n_overhead": 134
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 285,
+   "n_overhead": 234
+  },
+  "0x7e7d4bd8": {
+   "first_overhead": 0.0,
+   "key": "KA_ATTACK1AWAY",
+   "n": 4719,
+   "n_overhead": 244
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 252,
+   "n_overhead": 55
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 60,
+   "n_overhead": 38
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 61,
+   "n_overhead": 13
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 301,
+   "n_overhead": 41
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 1148,
+   "n_overhead": 915
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 4,
+   "n_overhead": 2
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 58,
+   "n_overhead": 41
+  }
+ },
+ "char_kenshi_a": {
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "KN_ATTACK2AWAY",
+   "n": 11,
+   "n_overhead": 9
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 1874,
+   "n_overhead": 131
+  },
+  "0x2baf2655": {
+   "first_overhead": 0.0,
+   "key": "hitBladePushEX",
+   "n": 277,
+   "n_overhead": 277
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 124,
+   "n_overhead": 69
+  },
+  "0x422d4412": {
+   "first_overhead": 0.0,
+   "key": "pFuncSpinningTornado",
+   "n": 176,
+   "n_overhead": 176
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 66,
+   "n_overhead": 60
+  },
+  "0x61dabdf9": {
+   "first_overhead": 0.0,
+   "key": "pFuncDemonsOverhead",
+   "n": 80,
+   "n_overhead": 80
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 56,
+   "n_overhead": 55
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 605,
+   "n_overhead": 539
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "KN_ATTACK2TOWARDS",
+   "n": 200,
+   "n_overhead": 48
+  },
+  "0x96323542": {
+   "first_overhead": 0.0,
+   "key": "pFuncDemonsOverheadEX",
+   "n": 126,
+   "n_overhead": 126
+  },
+  "0x9818d5b1": {
+   "first_overhead": 0.0,
+   "key": "AirTeleportLand",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x9821defa": {
+   "first_overhead": 0.0,
+   "key": "pFuncTKSlashEX",
+   "n": 103,
+   "n_overhead": 103
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 106,
+   "n_overhead": 89
+  },
+  "0xa82515b1": {
+   "first_overhead": 0.0,
+   "key": "pFuncSpinningTornadoEX",
+   "n": 457,
+   "n_overhead": 457
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 2480,
+   "n_overhead": 300
+  },
+  "0xe22e9a41": {
+   "first_overhead": 0.0,
+   "key": "pFuncTKSlash",
+   "n": 26,
+   "n_overhead": 26
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 16,
+   "n_overhead": 15
+  }
+ },
+ "char_kenshijr_a": {
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "KJ_ATTACK2AWAY",
+   "n": 648,
+   "n_overhead": 574
+  },
+  "0x1da31606": {
+   "first_overhead": 0.0,
+   "key": "KJ_ATTACK2AWAY_1_2N4_TRAIT3",
+   "n": 16,
+   "n_overhead": 2
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 8,
+   "n_overhead": 8
+  },
+  "0x340024c2": {
+   "first_overhead": 27.0,
+   "key": "pFuncTornadoKick",
+   "n": 169,
+   "n_overhead": 163
+  },
+  "0x38171e41": {
+   "first_overhead": 27.0,
+   "key": "pFuncTornadoKickEX",
+   "n": 117,
+   "n_overhead": 114
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 159,
+   "n_overhead": 52
+  },
+  "0x38a3f577": {
+   "first_overhead": 0.0,
+   "key": "KJ_ATTACK3_3_4",
+   "n": 8,
+   "n_overhead": 8
+  },
+  "0x3dd09427": {
+   "first_overhead": 21.0,
+   "key": "KJ_ATTACK1TOWARDS_2N4",
+   "n": 54,
+   "n_overhead": 27
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 68,
+   "n_overhead": 60
+  },
+  "0x4c8350d0": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveHit",
+   "n": 37,
+   "n_overhead": 37
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 106,
+   "n_overhead": 72
+  },
+  "0x4e083beb": {
+   "first_overhead": 0.0,
+   "key": "pFuncSpearAttackAirEX",
+   "n": 85,
+   "n_overhead": 85
+  },
+  "0x55cbea0c": {
+   "first_overhead": 21.0,
+   "key": "KJ_ATTACK1TOWARDS_2_2N4",
+   "n": 468,
+   "n_overhead": 404
+  },
+  "0x567fdc73": {
+   "first_overhead": 0.0,
+   "key": "SpearAttackAirHit",
+   "n": 142,
+   "n_overhead": 142
+  },
+  "0x7766a2fc": {
+   "first_overhead": 0.0,
+   "key": "SpearAttackAirHitEX",
+   "n": 74,
+   "n_overhead": 74
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 41,
+   "n_overhead": 40
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 978,
+   "n_overhead": 396
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "KJ_Supermove",
+   "n": 229,
+   "n_overhead": 229
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 477,
+   "n_overhead": 457
+  },
+  "0xa46dbe96": {
+   "first_overhead": 15.0,
+   "key": "pFuncTornadoKickAir",
+   "n": 123,
+   "n_overhead": 123
+  },
+  "0xad352b63": {
+   "first_overhead": 37.5,
+   "key": "KJ_AirTeleportEX_TRAIT1",
+   "n": 16,
+   "n_overhead": 14
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 66,
+   "n_overhead": 61
+  },
+  "0xc403147d": {
+   "first_overhead": 15.0,
+   "key": "pFuncTornadoKickAirEX",
+   "n": 55,
+   "n_overhead": 55
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 27,
+   "n_overhead": 24
+  },
+  "0xf9b1d0cc": {
+   "first_overhead": 0.0,
+   "key": "pFuncSpearAttackAir",
+   "n": 164,
+   "n_overhead": 164
+  }
+ },
+ "char_kitana_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 22,
+   "n_overhead": 14
+  },
+  "0x060d79bd": {
+   "first_overhead": 0.0,
+   "key": "pFuncAirGlaiveTossDownEX",
+   "n": 9,
+   "n_overhead": 9
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 120,
+   "n_overhead": 10
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 9,
+   "n_overhead": 9
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 21,
+   "n_overhead": 21
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "KT_ATTACK2AWAY",
+   "n": 277,
+   "n_overhead": 277
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 54,
+   "n_overhead": 42
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 124,
+   "n_overhead": 16
+  },
+  "0x3315d965": {
+   "first_overhead": 15.0,
+   "key": "ParryPuppeteerProc",
+   "n": 1473,
+   "n_overhead": 1473
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 21,
+   "n_overhead": 17
+  },
+  "0x3cfd42cd": {
+   "first_overhead": 0.0,
+   "key": "Parry_Hit_2Player_Hit",
+   "n": 1473,
+   "n_overhead": 1473
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 99,
+   "n_overhead": 86
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x4894930b": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveAir",
+   "n": 500,
+   "n_overhead": 500
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 15,
+   "n_overhead": 2
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 647,
+   "n_overhead": 646
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 386,
+   "n_overhead": 348
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "KT_Supermove",
+   "n": 1630,
+   "n_overhead": 1630
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 20,
+   "n_overhead": 20
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 845,
+   "n_overhead": 814
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 14,
+   "n_overhead": 3
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 361,
+   "n_overhead": 143
+  },
+  "0xd1e421a0": {
+   "first_overhead": 0.0,
+   "key": "AirStopLand",
+   "n": 39,
+   "n_overhead": 23
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 378,
+   "n_overhead": 355
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 804,
+   "n_overhead": 667
+  },
+  "0xfc38125f": {
+   "first_overhead": 0.0,
+   "key": "attack2jumpbackward_2away",
+   "n": 3,
+   "n_overhead": 3
+  }
+ },
+ "char_kunglao_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 11,
+   "n_overhead": 2
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 26,
+   "n_overhead": 2
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "KL_ATTACK2AWAY",
+   "n": 389,
+   "n_overhead": 373
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 10,
+   "n_overhead": 6
+  },
+  "0x2ca72f08": {
+   "first_overhead": 0.0,
+   "key": "KL_ATTACK2AWAY_2",
+   "n": 58,
+   "n_overhead": 58
+  },
+  "0x31fafa06": {
+   "first_overhead": 0.0,
+   "key": "KL_ATTACK4_4",
+   "n": 109,
+   "n_overhead": 109
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 41,
+   "n_overhead": 19
+  },
+  "0x3ffca994": {
+   "first_overhead": 0.0,
+   "key": "pFuncTeleportStrongStrikeEarly",
+   "n": 10,
+   "n_overhead": 10
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x56fa4887": {
+   "first_overhead": 0.0,
+   "key": "pFuncTeleportStrongStrike",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 17,
+   "n_overhead": 10
+  },
+  "0x8d1c05ae": {
+   "first_overhead": 8.0,
+   "key": "KL_DiveKickEX",
+   "n": 444,
+   "n_overhead": 425
+  },
+  "0x9e30f6c8": {
+   "first_overhead": 0.0,
+   "key": "DiveKickBlock",
+   "n": 26,
+   "n_overhead": 5
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 12,
+   "n_overhead": 12
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 235,
+   "n_overhead": 11
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 60,
+   "n_overhead": 25
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 46,
+   "n_overhead": 6
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 169,
+   "n_overhead": 42
+  }
+ },
+ "char_kunglaojr_a": {
+  "0x1da31606": {
+   "first_overhead": 0.0,
+   "key": "LJ_ATTACK2AWAY_1_2N4",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x29102bcd": {
+   "first_overhead": 22.0,
+   "key": "LJ_Divekick",
+   "n": 972,
+   "n_overhead": 747
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 22,
+   "n_overhead": 6
+  },
+  "0x4c8350d0": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveHit",
+   "n": 324,
+   "n_overhead": 324
+  },
+  "0x638c9a44": {
+   "first_overhead": 0.0,
+   "key": "pFuncUpKickDropEX",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x7b56792b": {
+   "first_overhead": 0.0,
+   "key": "pFuncUpKickDrop",
+   "n": 300,
+   "n_overhead": 300
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 10,
+   "n_overhead": 8
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "LJ_ATTACK2TOWARDS",
+   "n": 571,
+   "n_overhead": 571
+  },
+  "0x8d1c05ae": {
+   "first_overhead": 21.0,
+   "key": "LJ_DivekickEX",
+   "n": 332,
+   "n_overhead": 324
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "LJ_Supermove",
+   "n": 367,
+   "n_overhead": 367
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 21.0,
+   "key": "LJ_ATTACK3TOWARDS",
+   "n": 293,
+   "n_overhead": 271
+  },
+  "0xbf9118d7": {
+   "first_overhead": 0.0,
+   "key": "pFuncCartDropEX",
+   "n": 703,
+   "n_overhead": 703
+  },
+  "0xdfb4bbf0": {
+   "first_overhead": 0.0,
+   "key": "pFuncCartDrop",
+   "n": 120,
+   "n_overhead": 120
+  },
+  "0xeec29619": {
+   "first_overhead": 0.0,
+   "key": "pFuncStaffSpinEX_Ender",
+   "n": 215,
+   "n_overhead": 215
+  }
+ },
+ "char_ladybug_a": {
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 64,
+   "n_overhead": 64
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 77,
+   "n_overhead": 72
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 5,
+   "n_overhead": 4
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 33,
+   "n_overhead": 32
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 64,
+   "n_overhead": 64
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 450,
+   "n_overhead": 449
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 215,
+   "n_overhead": 214
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 0.0,
+   "key": "LB_ATTACK3TOWARDS",
+   "n": 2236,
+   "n_overhead": 2236
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 99,
+   "n_overhead": 99
+  },
+  "0xc7f31fa6": {
+   "first_overhead": 0.0,
+   "key": "LB_ATTACK2_1_2",
+   "n": 95,
+   "n_overhead": 95
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 26,
+   "n_overhead": 25
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 78,
+   "n_overhead": 77
+  }
+ },
+ "char_leatherface_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 151,
+   "n_overhead": 3
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 282,
+   "n_overhead": 5
+  },
+  "0x06f9aea2": {
+   "first_overhead": 0.0,
+   "key": "LF_LumberjackEX",
+   "n": 221,
+   "n_overhead": 221
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "LF_ATTACK2AWAY",
+   "n": 338,
+   "n_overhead": 313
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 19,
+   "n_overhead": 17
+  },
+  "0x3201b5c5": {
+   "first_overhead": 0.0,
+   "key": "LF_ATTACK1_2",
+   "n": 558,
+   "n_overhead": 558
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 69,
+   "n_overhead": 61
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 258,
+   "n_overhead": 257
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 55,
+   "n_overhead": 53
+  },
+  "0x4e0e5ad7": {
+   "first_overhead": 0.0,
+   "key": "Hit_Lumberjack",
+   "n": 230,
+   "n_overhead": 230
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 90,
+   "n_overhead": 88
+  },
+  "0x7b10a8c1": {
+   "first_overhead": 0.0,
+   "key": "pFuncBerserkStance_NoEscapeMB",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x7e7d4bd8": {
+   "first_overhead": 0.0,
+   "key": "LF_ATTACK1AWAY",
+   "n": 85,
+   "n_overhead": 26
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 647,
+   "n_overhead": 645
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "LF_ATTACK2TOWARDS",
+   "n": 701,
+   "n_overhead": 701
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1061,
+   "n_overhead": 1055
+  },
+  "0xb1297519": {
+   "first_overhead": 0.0,
+   "key": "Hit_Lumberjack_EX",
+   "n": 94,
+   "n_overhead": 94
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 77,
+   "n_overhead": 70
+  },
+  "0xbedf9d86": {
+   "first_overhead": 0.0,
+   "key": "LF_SledgehammerEX_TRAIT2",
+   "n": 9,
+   "n_overhead": 9
+  },
+  "0xcbc741f4": {
+   "first_overhead": 0.0,
+   "key": "pFuncBerserkStance_NoEscape",
+   "n": 45,
+   "n_overhead": 45
+  },
+  "0xd0ba1f59": {
+   "first_overhead": 0.0,
+   "key": "LF_Lumberjack",
+   "n": 397,
+   "n_overhead": 397
+  },
+  "0xd352f775": {
+   "first_overhead": 0.0,
+   "key": "LF_Sledgehammer_TRAIT2",
+   "n": 23,
+   "n_overhead": 23
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 42,
+   "n_overhead": 37
+  },
+  "0xe6b7cdd0": {
+   "first_overhead": 0.0,
+   "key": "LF_ATTACK2TOWARDS_1_2DOWN",
+   "n": 492,
+   "n_overhead": 451
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 78,
+   "n_overhead": 71
+  }
+ },
+ "char_liukang_a": {
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 68,
+   "n_overhead": 32
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 25,
+   "n_overhead": 25
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "LK_ATTACK2AWAY",
+   "n": 9044,
+   "n_overhead": 9028
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 339,
+   "n_overhead": 324
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 49,
+   "n_overhead": 12
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 340,
+   "n_overhead": 332
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 86,
+   "n_overhead": 67
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 81,
+   "n_overhead": 61
+  },
+  "0x5de04724": {
+   "first_overhead": 0.0,
+   "key": "LK_ATTACK1_1_3",
+   "n": 3582,
+   "n_overhead": 3582
+  },
+  "0x71ffdc12": {
+   "first_overhead": 0.0,
+   "key": "LK_ATTACK2_2",
+   "n": 10,
+   "n_overhead": 10
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 1421,
+   "n_overhead": 1403
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 1444,
+   "n_overhead": 1415
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 20.0,
+   "key": "LK_ATTACK2TOWARDS",
+   "n": 2468,
+   "n_overhead": 10
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 6,
+   "n_overhead": 3
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 19,
+   "n_overhead": 11
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1302,
+   "n_overhead": 1264
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 15,
+   "n_overhead": 10
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 1149,
+   "n_overhead": 1122
+  },
+  "0xcd3ac41c": {
+   "first_overhead": 0.0,
+   "key": "LK_ATTACK3AWAY_4_2_TRAIT1",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 84,
+   "n_overhead": 81
+  },
+  "0xda806fef": {
+   "first_overhead": 0.0,
+   "key": "LK_BicycleKickMB",
+   "n": 475,
+   "n_overhead": 475
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 289,
+   "n_overhead": 282
+  }
+ },
+ "char_mastermale_a": {
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "MB_ATTACK2AWAY",
+   "n": 2641,
+   "n_overhead": 1156
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 68,
+   "n_overhead": 46
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 104,
+   "n_overhead": 16
+  },
+  "0x6af756d1": {
+   "first_overhead": 20.0,
+   "key": "MB_GirlTossTraitEX_TRAIT3",
+   "n": 493,
+   "n_overhead": 463
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 39,
+   "n_overhead": 7
+  },
+  "0x8e453175": {
+   "first_overhead": 0.0,
+   "key": "MB_Supermove",
+   "n": 1050,
+   "n_overhead": 1050
+  },
+  "0x9a8b2024": {
+   "first_overhead": 0.0,
+   "key": "MB_ATTACK1AWAY_2_1_2",
+   "n": 19,
+   "n_overhead": 19
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 134,
+   "n_overhead": 56
+  },
+  "0xcf76e540": {
+   "first_overhead": 0.0,
+   "key": "MB_TuckNCharge",
+   "n": 141,
+   "n_overhead": 141
+  },
+  "0xd0842a07": {
+   "first_overhead": 0.0,
+   "key": "MB_TuckNChargeEX",
+   "n": 22,
+   "n_overhead": 22
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0xe85d5820": {
+   "first_overhead": 0.0,
+   "key": "SupermoveHit",
+   "n": 263,
+   "n_overhead": 263
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 2,
+   "n_overhead": 2
+  }
+ },
+ "char_mileena_a": {
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 43,
+   "n_overhead": 43
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 120,
+   "n_overhead": 3
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 95,
+   "n_overhead": 34
+  },
+  "0x4894930b": {
+   "first_overhead": 19.0,
+   "key": "pFuncSupermoveAir",
+   "n": 123,
+   "n_overhead": 123
+  },
+  "0x4c8350d0": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveHit",
+   "n": 125,
+   "n_overhead": 125
+  },
+  "0x5b03bf60": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermoveBlock",
+   "n": 11,
+   "n_overhead": 11
+  },
+  "0x758d8b01": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermove1stHitHit",
+   "n": 136,
+   "n_overhead": 136
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 127,
+   "n_overhead": 126
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 83,
+   "n_overhead": 68
+  },
+  "0x8e453175": {
+   "first_overhead": 19.0,
+   "key": "ML_Supermove",
+   "n": 25,
+   "n_overhead": 25
+  },
+  "0x97340d77": {
+   "first_overhead": 0.0,
+   "key": "pFuncRollEX",
+   "n": 944,
+   "n_overhead": 944
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 86,
+   "n_overhead": 73
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 0.0,
+   "key": "ML_ATTACK3TOWARDS",
+   "n": 189,
+   "n_overhead": 189
+  },
+  "0xb8959cf1": {
+   "first_overhead": 0.0,
+   "key": "pFuncSupermove2ndHitHit",
+   "n": 136,
+   "n_overhead": 136
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 322,
+   "n_overhead": 122
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 87,
+   "n_overhead": 56
+  }
+ },
+ "char_nomad_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 31,
+   "n_overhead": 8
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 152,
+   "n_overhead": 7
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 27,
+   "n_overhead": 9
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "NO_ATTACK4TOWARDS",
+   "n": 279,
+   "n_overhead": 279
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 31,
+   "n_overhead": 17
+  },
+  "0x243b34d6": {
+   "first_overhead": 0.0,
+   "key": "NO_ATTACK1TOWARDS",
+   "n": 709,
+   "n_overhead": 709
+  },
+  "0x2c19e11e": {
+   "first_overhead": 19.5,
+   "key": "",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 181,
+   "n_overhead": 147
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 34,
+   "n_overhead": 34
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 225,
+   "n_overhead": 119
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 119,
+   "n_overhead": 91
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 411,
+   "n_overhead": 257
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 10,
+   "n_overhead": 9
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 44,
+   "n_overhead": 44
+  },
+  "0xa3a00008": {
+   "first_overhead": 0.0,
+   "key": "attack2jumpforward_1towards",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 184,
+   "n_overhead": 89
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 63,
+   "n_overhead": 38
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 134,
+   "n_overhead": 97
+  }
+ },
+ "char_predator_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 173,
+   "n_overhead": 14
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 283,
+   "n_overhead": 16
+  },
+  "0x1ddda3f2": {
+   "first_overhead": 0.0,
+   "key": "PR_ATTACK1_2_2",
+   "n": 595,
+   "n_overhead": 595
+  },
+  "0x1eee016a": {
+   "first_overhead": 0.0,
+   "key": "PR_OverheadClubEX_TRAIT1",
+   "n": 38,
+   "n_overhead": 38
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 95,
+   "n_overhead": 16
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 116,
+   "n_overhead": 14
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 197,
+   "n_overhead": 150
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 429,
+   "n_overhead": 365
+  },
+  "0x48f4a347": {
+   "first_overhead": 0.0,
+   "key": "PR_ATTACK2AWAY_2_2DOWN",
+   "n": 40,
+   "n_overhead": 40
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 72,
+   "n_overhead": 43
+  },
+  "0x61a5aa1f": {
+   "first_overhead": 0.0,
+   "key": "PR_Heal_TRAIT2",
+   "n": 269,
+   "n_overhead": 2
+  },
+  "0x702ff730": {
+   "first_overhead": 0.0,
+   "key": "PR_AirOverheadClubEX",
+   "n": 136,
+   "n_overhead": 136
+  },
+  "0x71fd9dbb": {
+   "first_overhead": 0.0,
+   "key": "PR_ATTACK3_2",
+   "n": 665,
+   "n_overhead": 665
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 223,
+   "n_overhead": 223
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 389,
+   "n_overhead": 316
+  },
+  "0x9e0466cc": {
+   "first_overhead": 0.0,
+   "key": "PR_ATTACK2TOWARDS_1_2",
+   "n": 60,
+   "n_overhead": 60
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 763,
+   "n_overhead": 655
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 197,
+   "n_overhead": 87
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 14,
+   "n_overhead": 5
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 58,
+   "n_overhead": 22
+  },
+  "0xf3a16f6f": {
+   "first_overhead": 0.0,
+   "key": "PR_AirOverheadClub",
+   "n": 60,
+   "n_overhead": 60
+  },
+  "0xf92568d1": {
+   "first_overhead": 0.0,
+   "key": "PR_OverheadClub_TRAIT1",
+   "n": 23,
+   "n_overhead": 23
+  }
+ },
+ "char_quanchi_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 1622,
+   "n_overhead": 223
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 1272,
+   "n_overhead": 224
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 47,
+   "n_overhead": 47
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 15,
+   "n_overhead": 14
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 21.5,
+   "key": "QC_ATTACK2AWAY",
+   "n": 792,
+   "n_overhead": 2
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "QC_ATTACK4TOWARDS",
+   "n": 3023,
+   "n_overhead": 3023
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 140,
+   "n_overhead": 139
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 244,
+   "n_overhead": 38
+  },
+  "0x290f7c25": {
+   "first_overhead": 20.0,
+   "key": "QC_SkullDropAir",
+   "n": 836,
+   "n_overhead": 157
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 235,
+   "n_overhead": 219
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 5,
+   "n_overhead": 2
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 6,
+   "n_overhead": 2
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 81,
+   "n_overhead": 73
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 353,
+   "n_overhead": 348
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 9,
+   "n_overhead": 7
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 352,
+   "n_overhead": 346
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 496,
+   "n_overhead": 434
+  },
+  "0xbd6b5e20": {
+   "first_overhead": 22.0,
+   "key": "QC_SkullDropEX",
+   "n": 400,
+   "n_overhead": 397
+  },
+  "0xd39c697f": {
+   "first_overhead": 26.0,
+   "key": "QC_SkullDrop",
+   "n": 363,
+   "n_overhead": 317
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 84,
+   "n_overhead": 44
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 232,
+   "n_overhead": 169
+  },
+  "0xe9cdea56": {
+   "first_overhead": 25.0,
+   "key": "QC_SkullDropAirEX",
+   "n": 2142,
+   "n_overhead": 1973
+  }
+ },
+ "char_raiden_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 16,
+   "n_overhead": 11
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 70,
+   "n_overhead": 40
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "RA_ATTACK2AWAY",
+   "n": 2878,
+   "n_overhead": 2878
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 175,
+   "n_overhead": 174
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 58,
+   "n_overhead": 32
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 305,
+   "n_overhead": 299
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 365,
+   "n_overhead": 324
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 9,
+   "n_overhead": 6
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 33,
+   "n_overhead": 24
+  },
+  "0x71fd9dbd": {
+   "first_overhead": 0.0,
+   "key": "RA_ATTACK3_4",
+   "n": 1344,
+   "n_overhead": 1344
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 1045,
+   "n_overhead": 1040
+  },
+  "0x7feef14b": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 5,
+   "n_overhead": 3
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 281,
+   "n_overhead": 240
+  },
+  "0x8e042ae4": {
+   "first_overhead": 31.0,
+   "key": "RA_LightningStrikeEX",
+   "n": 18238,
+   "n_overhead": 8748
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1085,
+   "n_overhead": 1034
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 389,
+   "n_overhead": 386
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 102,
+   "n_overhead": 101
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 496,
+   "n_overhead": 492
+  }
+ },
+ "char_reptile_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 242,
+   "n_overhead": 181
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 1067,
+   "n_overhead": 179
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 19,
+   "n_overhead": 12
+  },
+  "0x1160d037": {
+   "first_overhead": 0.0,
+   "key": "RP_Pounce",
+   "n": 2369,
+   "n_overhead": 2369
+  },
+  "0x17876154": {
+   "first_overhead": 0.0,
+   "key": "attack1jumpforward_2away",
+   "n": 13,
+   "n_overhead": 13
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "RP_ATTACK2AWAY",
+   "n": 5173,
+   "n_overhead": 5173
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 524,
+   "n_overhead": 455
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 841,
+   "n_overhead": 18
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 199,
+   "n_overhead": 169
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 155,
+   "n_overhead": 93
+  },
+  "0x495df928": {
+   "first_overhead": 0.0,
+   "key": "RP_PounceEX",
+   "n": 646,
+   "n_overhead": 646
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 309,
+   "n_overhead": 270
+  },
+  "0x5e119433": {
+   "first_overhead": 0.0,
+   "key": "",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x61388e04": {
+   "first_overhead": 21.0,
+   "key": "",
+   "n": 7,
+   "n_overhead": 7
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 125,
+   "n_overhead": 122
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 2380,
+   "n_overhead": 2331
+  },
+  "0x8f27c0b5": {
+   "first_overhead": 0.0,
+   "key": "RP_ATTACK4TOWARDS_1",
+   "n": 5276,
+   "n_overhead": 5276
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 20,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1475,
+   "n_overhead": 1392
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 16,
+   "n_overhead": 5
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 886,
+   "n_overhead": 760
+  },
+  "0xbd6a1ed5": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Block",
+   "n": 3,
+   "n_overhead": 2
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 174,
+   "n_overhead": 174
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 254,
+   "n_overhead": 251
+  }
+ },
+ "char_scorpion_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 547,
+   "n_overhead": 10
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 2737,
+   "n_overhead": 962
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 1835,
+   "n_overhead": 1832
+  },
+  "0x1e2c3d61": {
+   "first_overhead": 0.0,
+   "key": "SC_ATTACK4TOWARDS",
+   "n": 27462,
+   "n_overhead": 27462
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 1100,
+   "n_overhead": 444
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 2493,
+   "n_overhead": 1169
+  },
+  "0x341d9f00": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 1584,
+   "n_overhead": 1280
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 530,
+   "n_overhead": 273
+  },
+  "0x49ba6178": {
+   "first_overhead": 0.0,
+   "key": "attack1jumpforward_4towards",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x4c458d66": {
+   "first_overhead": 0.0,
+   "key": "SC_ATTACK3AWAY_2_2TOWARDS_TRAIT1",
+   "n": 24738,
+   "n_overhead": 24738
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 149,
+   "n_overhead": 65
+  },
+  "0x62f7587b": {
+   "first_overhead": 0.0,
+   "key": "attack2jumpforward_4towards",
+   "n": 13513,
+   "n_overhead": 13513
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 961,
+   "n_overhead": 916
+  },
+  "0x7feef14b": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 773,
+   "n_overhead": 702
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 275,
+   "n_overhead": 152
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "SC_ATTACK2TOWARDS_TRAIT1",
+   "n": 6862,
+   "n_overhead": 5930
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 7629,
+   "n_overhead": 7454
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 791,
+   "n_overhead": 538
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 4422,
+   "n_overhead": 3295
+  },
+  "0xc7f31fa6": {
+   "first_overhead": 0.0,
+   "key": "SC_ATTACK2_1_2_TRAIT1",
+   "n": 66,
+   "n_overhead": 66
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 14326,
+   "n_overhead": 410
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 25597,
+   "n_overhead": 10660
+  }
+ },
+ "char_shinnok_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 197,
+   "n_overhead": 34
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 38,
+   "n_overhead": 14
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x1002668a": {
+   "first_overhead": 0.0,
+   "key": "SH_ATTACK3AWAY",
+   "n": 7085,
+   "n_overhead": 7085
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 7,
+   "n_overhead": 7
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 1506,
+   "n_overhead": 558
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 37,
+   "n_overhead": 24
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 541,
+   "n_overhead": 410
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 255,
+   "n_overhead": 90
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 682,
+   "n_overhead": 562
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 1932,
+   "n_overhead": 1905
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 2634,
+   "n_overhead": 2453
+  },
+  "0x902f0413": {
+   "first_overhead": 0.0,
+   "key": "SH_ATTACK1_1_2_3",
+   "n": 85,
+   "n_overhead": 85
+  },
+  "0x9818d5b1": {
+   "first_overhead": 0.0,
+   "key": "AirTeleportLand",
+   "n": 233,
+   "n_overhead": 75
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 19,
+   "n_overhead": 12
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 6,
+   "n_overhead": 4
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 9,
+   "n_overhead": 9
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1037,
+   "n_overhead": 822
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 40,
+   "n_overhead": 34
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 2297,
+   "n_overhead": 1224
+  },
+  "0xbe451c5a": {
+   "first_overhead": 0.0,
+   "key": "SH_ATTACK4TOWARDS_1_2DOWN_TRAIT2",
+   "n": 662,
+   "n_overhead": 662
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 965,
+   "n_overhead": 21
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 1126,
+   "n_overhead": 36
+  }
+ },
+ "char_sonya_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 14,
+   "n_overhead": 4
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x37624070": {
+   "first_overhead": 0.0,
+   "key": "SO_Military_DKick_TRAIT1",
+   "n": 190,
+   "n_overhead": 190
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 21,
+   "n_overhead": 5
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 12,
+   "n_overhead": 8
+  },
+  "0x7e7d4bd8": {
+   "first_overhead": 0.0,
+   "key": "SO_ATTACK1AWAY",
+   "n": 707,
+   "n_overhead": 707
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 560,
+   "n_overhead": 73
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 795,
+   "n_overhead": 39
+  },
+  "0xb03a5c3c": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 34,
+   "n_overhead": 4
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 15,
+   "n_overhead": 4
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 228,
+   "n_overhead": 10
+  }
+ },
+ "char_subzero_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 364,
+   "n_overhead": 258
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 1071,
+   "n_overhead": 850
+  },
+  "0x0a006bf1": {
+   "first_overhead": 0.0,
+   "key": "attack2jumpforward_2away",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 43,
+   "n_overhead": 34
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 6,
+   "n_overhead": 5
+  },
+  "0x17876154": {
+   "first_overhead": 0.0,
+   "key": "attack1jumpforward_2away",
+   "n": 25,
+   "n_overhead": 25
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 0.0,
+   "key": "SZ_ATTACK2AWAY",
+   "n": 2646,
+   "n_overhead": 2646
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 692,
+   "n_overhead": 251
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 311,
+   "n_overhead": 183
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 412,
+   "n_overhead": 339
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 397,
+   "n_overhead": 256
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 44,
+   "n_overhead": 39
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 96,
+   "n_overhead": 84
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 250,
+   "n_overhead": 222
+  },
+  "0x7d237e55": {
+   "first_overhead": 0.0,
+   "key": "SZ_HammerSmash_TRAIT1",
+   "n": 144,
+   "n_overhead": 144
+  },
+  "0x7feef14b": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 16,
+   "n_overhead": 13
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 428,
+   "n_overhead": 397
+  },
+  "0x936ce666": {
+   "first_overhead": 0.0,
+   "key": "SZ_HammerSmashEX_TRAIT1",
+   "n": 22,
+   "n_overhead": 22
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 48,
+   "n_overhead": 21
+  },
+  "0x9b2a64e7": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_KICK",
+   "n": 460,
+   "n_overhead": 457
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 2156,
+   "n_overhead": 1922
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 1216,
+   "n_overhead": 602
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 73,
+   "n_overhead": 55
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 195,
+   "n_overhead": 159
+  }
+ },
+ "char_tanyadlc_a": {
+  "0x07fa402a": {
+   "first_overhead": 0.0,
+   "key": "TA_ATTACK2_4_3",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0x100d6f1a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 133,
+   "n_overhead": 133
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 23.0,
+   "key": "TA_ATTACK2AWAY_TRAIT2",
+   "n": 544,
+   "n_overhead": 111
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 17,
+   "n_overhead": 2
+  },
+  "0x21ee0981": {
+   "first_overhead": 44.0,
+   "key": "TA_ATTACK3AWAY_2_TRAIT2",
+   "n": 59,
+   "n_overhead": 46
+  },
+  "0x2e0a1920": {
+   "first_overhead": 0.0,
+   "key": "TA_OverheadFlip",
+   "n": 610,
+   "n_overhead": 610
+  },
+  "0x341d9f00": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 66,
+   "n_overhead": 55
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 8,
+   "n_overhead": 7
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 266,
+   "n_overhead": 59
+  },
+  "0x4aa6f46f": {
+   "first_overhead": 0.0,
+   "key": "TeleportLand",
+   "n": 981,
+   "n_overhead": 286
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 124,
+   "n_overhead": 67
+  },
+  "0x695d3167": {
+   "first_overhead": 0.0,
+   "key": "TA_OverheadFlipEX",
+   "n": 859,
+   "n_overhead": 859
+  },
+  "0x6d10b218": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3BlockFromTP",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 8,
+   "n_overhead": 7
+  },
+  "0x7e7d4bd8": {
+   "first_overhead": 21.0,
+   "key": "TA_ATTACK1AWAY_TRAIT1",
+   "n": 145,
+   "n_overhead": 99
+  },
+  "0x7feef14b": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 24,
+   "n_overhead": 24
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 338,
+   "n_overhead": 161
+  },
+  "0x8b9c562d": {
+   "first_overhead": 0.0,
+   "key": "TA_DiveKick",
+   "n": 1516,
+   "n_overhead": 1516
+  },
+  "0x8f27c0b6": {
+   "first_overhead": 0.0,
+   "key": "TA_ATTACK4TOWARDS_2_TRAIT2",
+   "n": 5,
+   "n_overhead": 5
+  },
+  "0x9ac4d3dd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 2,
+   "n_overhead": 2
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 424,
+   "n_overhead": 45
+  },
+  "0xb4ffe1e0": {
+   "first_overhead": 23.0,
+   "key": "TA_ATTACK3TOWARDS",
+   "n": 51,
+   "n_overhead": 40
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 37,
+   "n_overhead": 5
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 11,
+   "n_overhead": 5
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 29,
+   "n_overhead": 17
+  },
+  "0xeec95403": {
+   "first_overhead": 0.0,
+   "key": "Divekick_Block",
+   "n": 3,
+   "n_overhead": 3
+  }
+ },
+ "char_tremor_a": {
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 507,
+   "n_overhead": 4
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 965,
+   "n_overhead": 7
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 15,
+   "n_overhead": 15
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 508,
+   "n_overhead": 184
+  },
+  "0x25be8974": {
+   "first_overhead": 9.0,
+   "key": "TR_RockFist",
+   "n": 11689,
+   "n_overhead": 2479
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 481,
+   "n_overhead": 2
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 425,
+   "n_overhead": 414
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 1266,
+   "n_overhead": 1177
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 725,
+   "n_overhead": 526
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 2203,
+   "n_overhead": 2179
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 2525,
+   "n_overhead": 2305
+  },
+  "0x8c89fd2f": {
+   "first_overhead": 0.0,
+   "key": "TR_ATTACK2TOWARDS",
+   "n": 2802,
+   "n_overhead": 2802
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 4025,
+   "n_overhead": 3894
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 774,
+   "n_overhead": 385
+  },
+  "0xc7f31fa6": {
+   "first_overhead": 0.0,
+   "key": "TR_ATTACK2_1_2",
+   "n": 32,
+   "n_overhead": 32
+  },
+  "0xd09008c3": {
+   "first_overhead": 9.0,
+   "key": "TR_RockFistEX",
+   "n": 5313,
+   "n_overhead": 993
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 207,
+   "n_overhead": 70
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 511,
+   "n_overhead": 360
+  }
+ },
+ "char_triborg_a": {
+  "0x0148ef6b": {
+   "first_overhead": 34.0,
+   "key": "TB_TeleportPunchAirEX_TRAIT1",
+   "n": 6852,
+   "n_overhead": 4373
+  },
+  "0x04de4b6a": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 1172,
+   "n_overhead": 18
+  },
+  "0x06c30f70": {
+   "first_overhead": 0.0,
+   "key": "PadUpAfterLand",
+   "n": 1822,
+   "n_overhead": 25
+  },
+  "0x0b3d32c2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Block",
+   "n": 42,
+   "n_overhead": 34
+  },
+  "0x1b3c6b5b": {
+   "first_overhead": 8.0,
+   "key": "TB_ATTACK2AWAY_TRAIT1",
+   "n": 3073,
+   "n_overhead": 342
+  },
+  "0x203bb5a2": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk1Hit",
+   "n": 239,
+   "n_overhead": 155
+  },
+  "0x26f36ddd": {
+   "first_overhead": 0.0,
+   "key": "UP_AIR_ATTACK_PUNCH",
+   "n": 814,
+   "n_overhead": 11
+  },
+  "0x382cdc01": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAfterLand",
+   "n": 451,
+   "n_overhead": 204
+  },
+  "0x3fdb5d85": {
+   "first_overhead": 0.0,
+   "key": "TB_ATTACK1AWAY_2N4",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x4246a8c4": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Hit",
+   "n": 264,
+   "n_overhead": 208
+  },
+  "0x464422ec": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk3Block",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0x4ba70bcd": {
+   "first_overhead": 12.0,
+   "key": "TeleportDropAir",
+   "n": 632,
+   "n_overhead": 243
+  },
+  "0x4d8c3f49": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk4Hit",
+   "n": 54,
+   "n_overhead": 38
+  },
+  "0x5e263d8b": {
+   "first_overhead": 0.0,
+   "key": "TeleportPunchEXContinueLand",
+   "n": 5439,
+   "n_overhead": 5439
+  },
+  "0x63bde5ae": {
+   "first_overhead": 12.0,
+   "key": "TeleportDropAirEX",
+   "n": 379,
+   "n_overhead": 97
+  },
+  "0x7858b7eb": {
+   "first_overhead": 0.0,
+   "key": "JumpBackwardAfterLand",
+   "n": 269,
+   "n_overhead": 254
+  },
+  "0x7e7d4bd8": {
+   "first_overhead": 0.0,
+   "key": "TB_ATTACK1AWAY",
+   "n": 3164,
+   "n_overhead": 3164
+  },
+  "0x805f71c0": {
+   "first_overhead": 0.0,
+   "key": "TB_DiveKickCloseEX",
+   "n": 764,
+   "n_overhead": 764
+  },
+  "0x84e61e0a": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK4",
+   "n": 524,
+   "n_overhead": 164
+  },
+  "0x921a4f54": {
+   "first_overhead": 0.0,
+   "key": "TB_DiveKickFar",
+   "n": 489,
+   "n_overhead": 489
+  },
+  "0x9ea08e93": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Block",
+   "n": 21,
+   "n_overhead": 10
+  },
+  "0x9f1492c7": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK3",
+   "n": 1062,
+   "n_overhead": 554
+  },
+  "0xb44813d7": {
+   "first_overhead": 0.0,
+   "key": "attack1jumpforward_1away",
+   "n": 4,
+   "n_overhead": 4
+  },
+  "0xb99a4fdd": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK1",
+   "n": 800,
+   "n_overhead": 395
+  },
+  "0xc7f31fa7": {
+   "first_overhead": 0.0,
+   "key": "TB_ATTACK2_1_3",
+   "n": 3,
+   "n_overhead": 3
+  },
+  "0xc85b6c47": {
+   "first_overhead": 20.0,
+   "key": "TB_TeleportDrop",
+   "n": 149,
+   "n_overhead": 136
+  },
+  "0xca40f123": {
+   "first_overhead": 0.0,
+   "key": "TB_DiveKickFarEX",
+   "n": 276,
+   "n_overhead": 276
+  },
+  "0xcd463f9f": {
+   "first_overhead": 0.0,
+   "key": "TB_DiveKickClose",
+   "n": 510,
+   "n_overhead": 510
+  },
+  "0xd4240b0f": {
+   "first_overhead": 0.0,
+   "key": "JumpForwardAtk2Hit",
+   "n": 468,
+   "n_overhead": 320
+  },
+  "0xdca6d2d8": {
+   "first_overhead": 20.0,
+   "key": "TB_TeleportDropEX",
+   "n": 156,
+   "n_overhead": 141
+  },
+  "0xe257683f": {
+   "first_overhead": 0.0,
+   "key": "DiveKick_Hit",
+   "n": 413,
+   "n_overhead": 413
+  },
+  "0xe876cbd0": {
+   "first_overhead": 0.0,
+   "key": "AIR_ATTACK2",
+   "n": 1348,
+   "n_overhead": 809
+  },
+  "0xf0a24c77": {
+   "first_overhead": 39.0,
+   "key": "TB_TeleportPunchEX_TRAIT1",
+   "n": 1938,
+   "n_overhead": 1270
+  },
+  "0xf0c2db62": {
+   "first_overhead": 0.0,
+   "key": "attack2jumpforward_1away",
+   "n": 6,
+   "n_overhead": 6
+  },
+  "0xff392e23": {
+   "first_overhead": 0.0,
+   "key": "DiveKick_Block",
+   "n": 42,
+   "n_overhead": 42
+  }
+ }
+}

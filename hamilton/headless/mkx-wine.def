@@ -1,0 +1,21 @@
+Bootstrap: docker
+From: ubuntu:24.04
+
+%post
+    set -e
+    export DEBIAN_FRONTEND=noninteractive
+    echo 'APT::Sandbox::User "root";' > /etc/apt/apt.conf.d/10sandbox
+    dpkg --add-architecture i386
+    apt-get update
+    apt-get install -y --no-install-recommends ca-certificates curl wget xz-utils zstd file procps psmisc \
+        xvfb x11-utils x11-xserver-utils xdotool imagemagick xwayland \
+        mesa-vulkan-drivers mesa-vulkan-drivers:i386 libvulkan1 libvulkan1:i386 vulkan-tools \
+        libgl1 libgl1:i386 libegl1 libgbm1 libgl1-mesa-dri libgl1-mesa-dri:i386 mesa-utils \
+        wine wine64 wine32:i386 gcc-mingw-w64-x86-64 \
+        python3 python3-numpy
+    apt-get install -y --no-install-recommends gamescope || echo "NOTE: no gamescope package in this base"
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+%environment
+    export LC_ALL=C.UTF-8

@@ -1,0 +1,1261 @@
+<!-- Mortal Kombat X/Goro | revision 2025-12-24T19:52:30Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Goro
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Variationless==
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OHP
+|-
+| Face Breaker
+| 1
+| High
+| 2.00%
+| 0.40%
+| 10
+| 3
+| 41
+| 2
+| 6
+| 16
+| None
+|-
+| Knuckle Push
+| B+1
+| Mid
+| 3.00%
+| 0.60%
+| 9
+| 3
+| 27
+| -13
+| 8
+| 17
+| None
+|-
+| Low Knuckles
+| D+1
+| Mid
+| 2.00%
+| 0.40%
+| 6
+| 5
+| 12
+| -6
+| 7
+| 15
+| None
+|-
+| Rise Up
+| U+1/2
+| High
+| 5.00%
+| 1.00%
+| 9
+| 4
+| 18
+| 2
+| 17
+| 20
+| Stagger
+|-
+| Shokan Hook
+| 2
+| High
+| 3.00%
+| 0.60%
+| 10
+| 3
+| 19
+| 2
+| 13
+| 18
+| Stagger
+|-
+| Wind Back
+| B+2
+| Mid
+| 9.00%
+| 1.80%
+| 24
+| 3
+| 30
+| 2
+| 50
+| 0
+| Launch, SKD
+|-
+| Double Slap
+| F+2
+| Mid
+| 5.00%
+| 1.00%
+| 17
+| 4
+| 21
+| 2
+| 14
+| 27
+| Stagger
+|-
+| Dragon Cut
+| D+2
+| High
+| 14.00%
+| 2.80%
+| 11
+| 7
+| 35
+| -16
+| 26
+| 0
+| Launch, SKD
+|-
+| Fast Toe
+| 3
+| High
+| 5.00%
+| 1.00%
+| 11
+| 1
+| 29
+| -12
+| 11
+| 16
+| Stagger
+|-
+| Foot Smash
+| B+3
+| Low
+| 5.00%
+| 1.00%
+| 13
+| 4
+| 35
+| -20
+| 1
+| 26
+| None
+|-
+| Lunge Kick
+| F+3
+| Mid
+| 7.00%
+| 1.40%
+| 16
+| 5
+| 20
+| -2
+| 23
+| 26
+| Stagger
+|-
+| Low Side
+| D+3
+| Low
+| 2.00%
+| 0.40%
+| 6
+| 5
+| 12
+| -4
+| 12
+| 15
+| Stagger
+|-
+| Push Kick
+| 4
+| High
+| 7.00%
+| 1.40%
+| 16
+| 5
+| 23
+| 2
+| 11
+| 28
+| Stagger
+|-
+| Low Sweep
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 12
+| 4
+| 23
+| -4
+| 20
+| 0
+| HKD
+|-
+| Brutal Kick
+| F+4
+| Overhead
+| 11.00%
+| 2.20%
+| 20
+| 3
+| 24
+| 4
+| 45
+| 0
+| Launch, SKD
+|-
+| Quick Hinge
+| D+4
+| Low
+| 3.00%
+| 0.60%
+| 9
+| 3
+| 21
+| -6
+| 19
+| 18
+| Stagger
+|-
+| Jump Front Punch
+| J+1
+| Overhead
+| 5.00%
+| 1.00%
+| 8
+| 15
+| 26
+| 2
+| 12
+| 0
+| Stagger 
+|-
+| Jump Back Punch
+| J+2
+| Overhead
+| 5.00%
+| 1.00%
+| 11
+| 4
+| 26
+| 2
+| 24
+| 0
+| Stagger
+|-
+| Jump Front Kick
+| J+3
+| Overhead
+| 7.00%
+| 1.40%
+| 11
+| 12
+| 26
+| -2
+| 51
+| 0
+| Launch, SKD
+
+|-
+| Jump Back Kick
+| J+4
+| Overhead
+| 7.00%
+| 1.40%
+| 11
+| 13
+| 26
+| -1
+| 52
+| 0
+| Launch, SKD
+|-
+| Jump Up Punch
+| NJP
+| Overhead
+| 7.00%
+| 1.40%
+| 11
+| 6
+| 29
+| 10
+| 49
+| 0
+| Launch, SKD
+|-
+| Jump Up Kick
+| NJK
+| Overhead
+| 7.00%
+| 1.40%
+| 12
+| 8
+| 29
+| 7
+| 33
+| 0
+| SKD
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 0
+| 34
+| HKD
+|-
+| *Enhance
+| Throw~BL
+| Throw
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+| Stagger
+|-
+| Throw (away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 0
+| 34
+| HKD
+|-
+| *Enhance
+| Throw~BL
+| Throw
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+| Stagger
+|-
+|}
+
+===Kombo===
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OHP
+|-
+| Half Dragon
+| 11
+| Mid
+| 3.00%
+| 0.60%
+| 15
+| 4
+| 11
+| 2
+| 24
+| 24
+| Stagger
+|-
+| Grand Champion
+| 112
+| Overhead
+| 9.00%
+| 1.80%
+| 16
+| 4
+| 45
+| -31
+| 14
+| 0
+| SKD
+|-
+| Gongoro
+| 12
+| Mid
+| 3.00%
+| 0.60%
+| 11
+| 3
+| 14
+| 1
+| 22
+| 18
+| Stagger
+|-
+| Fists of Fury
+| 121
+| Mid
+| 2.00%
+| 0.40%
+| 10
+| 3
+| 18
+| 2
+| 18
+| 19
+| Stagger
+|-
+| Human Blood
+| 1212
+| Mid
+| 9.00%
+| 1.80%
+| 17
+| 3
+| 37
+| -22
+| 31
+| 0
+| SKD
+|-
+| Shokan Prince
+| B+12
+| Mid
+| 3.00%
+| 0.60%
+| 10
+| 5
+| 28
+| -10
+| 2
+| 20
+| None
+|-
+| Blood And Thunder
+| B+121
+| Mid
+| 9.00%
+| 1.80%
+| 14
+| 7
+| 27
+| 2
+| 37
+| 0
+| SKD
+|-
+| Barbarian Blow
+| B+12~U+2
+| Mid
+| 7.00%
+| 1.40%
+| 26
+| 5
+| 19
+| 2
+| 49
+| 0
+| Launch, SKD
+|-
+| Prince of Pain
+| 21
+| Overhead
+| 5.00%
+| 1.00%
+| 23
+| 2
+| 24
+| 2
+| 20
+| 29
+| Stagger
+|-
+| Titan Krush
+| 213
+| Low
+| 9.00%
+| 1.80%
+| 23
+| 2
+| 32
+| -2
+| 9
+| 0
+| HKD
+|-
+| Gorbak Swing
+| F+21
+| Mid
+| 3.00%
+| 0.60%
+| 21
+| 4
+| 26
+| 0
+| 9
+| 29
+| None
+|-
+| Durak Push
+| F+21~2+4
+| Mid
+| 11.00%
+| 2.80%
+| 26
+| 8
+| 17
+| 2
+| 40
+| 0
+| SKD
+|-
+| Diabolical End
+| F+213
+| Mid
+| 7.00%
+| 1.40%
+| 20
+| 6
+| 29
+| -7
+| 36
+| 30
+| Launch, SKD
+|-
+| Unfair Advantage
+| F+21~B+2
+| Mid
+| 9.00%
+| 1.80%
+| 24
+| 3
+| 35
+| -1
+| 18
+| 0
+| SKD
+|-
+| Undefeated
+| 3~D+3
+| Overhead
+| 3.00%
+| 0.60%
+| 4
+| 4
+| 35
+| -2
+| 36
+| 13
+| Launch, SKD
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;"| Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OSUP
+! style="font-weight: bold;" | OHP
+! style="font-weight: bold;" | OBP
+|-
+| Shokan Bolt
+| BF+1
+| High
+| 9.00%
+| 2.13%
+| 16
+| 200
+| -163
+| -9
+| 3
+| 0
+| None
+| None
+| None
+|-
+| Shokan Blast
+| BF+1+BL
+| Mid
+| 15.00%
+| 3.88%
+| 21
+| 200
+| -174
+| 10
+| 44
+| 0
+| None
+| Launch, SKD
+| Stagger
+|-
+| Punch Walk
+| BF+4
+| Mid
+| 11.88%
+| 3.63%
+| 12
+| 41
+| 31
+| -5
+| 19
+| 92
+| None
+| SKD
+| None
+|-
+| *Enhance
+| Punch Walk~BL
+| Mid
+| 0.00%
+| 0.00%
+| 14
+| 7
+| 17
+| N/A
+| 45
+| 0
+| None
+| Launch, SKD
+| None
+|-
+| Fist Flurry
+| BF+4+BL
+| Mid
+| 11.88%
+| 3.63%
+| 12
+| 41
+| 31
+| -12
+| 19
+| 107
+| Armor
+| SKD
+| None
+|-
+| *Enhance
+| Fist Flurry~BL
+| Mid
+| 0.00%
+| 0.00%
+| 14
+| 7
+| 17
+| N/A
+| 45
+| 0
+| None
+| Launch, SKD
+| None
+|-
+| Shokan Grab
+| DBF+3
+| Throw
+| 14.00%
+| 14.00%
+| 8
+| 3
+| 47
+| N/A
+| 28
+| 0
+| None
+| HKD
+| None
+|-
+| Shokan Slam
+| DBF+3+BL
+| Throw
+| 19.00%
+| 19.00%
+| 8
+| 3
+| 47
+| N/A
+| 22
+| 0
+| Armor
+| HKD
+| None
+|-
+| Stomp
+| DU
+| Unblockable, OTG
+| 10.00%
+| 10.00%
+| 49
+| 10
+| 30
+| N/A
+| 5
+| 0
+| None
+| HKD
+| None
+|-
+| Krush
+| DU+BL
+| Unblockable, OTG
+| 14.50%
+| 14.50%
+| 12
+| 9
+| 30
+| N/A
+| 12
+| 0
+| Armor
+| HKD
+| None
+|-
+| In Front Stomp
+| DU~B
+| Unblockable, OTG
+| 10.00%
+| 10.00%
+| 49
+| 10
+| 30
+| N/A
+| 5
+| 0
+| None
+| HKD
+| None
+|-
+| In Front Krush
+| DU+BL~B
+| Unblockable, OTG
+| 14.50%
+| 14.50%
+| 12
+| 9
+| 30
+| N/A
+| 12
+| 0
+| Armor
+| HKD
+| None
+|-
+| Behind Stomp
+| DU~F
+| Unblockable, OTG
+| 10.00%
+| 10.00%
+| 49
+| 10
+| 30
+| N/A
+| 5
+| 0
+| None
+| HKD
+| None
+|-
+| Behind Krush
+| DU+BL~F
+| Unblockable, OTG
+| 14.50%
+| 14.50%
+| 12
+| 9
+| 30
+| N/A
+| 12
+| 0
+| Armor
+| HKD
+| None
+|-
+| Spine Adjustment
+| SS+BL
+| Mid
+| 7.00%
+| 3.75%
+| 30
+| 6
+| 1
+| 29
+| 20
+| 0
+| Armor
+| HKD
+| Stagger
+|-
+|}
+
+==Tigrar Fury==
+Gains Flame Ball and attacks that use his Dragon Breath
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OSUP
+! style="font-weight: bold;" | OHP
+! style="font-weight: bold;" | OBP
+|-
+| Flame Ball
+| BF+1
+| High
+| 9.00%
+| 2.13%
+| 17
+| 200
+| -169
+| -3
+| 9
+| 0
+| None
+| None
+| None
+|-
+| Flame Chain
+| BF+1+BL
+| Mid
+| 14.21%
+| 4.88%
+| 17
+| 237
+| -164
+| 5
+| 21
+| 0
+| None
+| SKD
+| None
+|-
+| Close Ground Fire
+| DB+4
+| Low
+| 8.00%
+| 2.00%
+| 30
+| 6
+| 16
+| -3
+| 30
+| 0
+| None
+| SKD
+| None
+|-
+| Close Ground Scorch
+| DB+4+BL
+| Low
+| 8.00%
+| 2.00%
+| 30
+| 6
+| 16
+| 7
+| 50
+| 0
+| None
+| Launch, SKD
+| None
+|-
+| Far Ground Fire
+| DF+4
+| Low
+| 8.00%
+| 2.00%
+| 34
+| 6
+| 12
+| 1
+| 34
+| 0
+| None
+| SKD
+| None
+|-
+| Far Ground Scorch
+| DF+4+BL
+| Low
+| 8.00%
+| 2.00%
+| 34
+| 6
+| 2
+| 11
+| 54
+| 0
+| None
+| SKD
+| Stagger
+|-
+| Dragon Breath
+| BF+2
+| Mid
+| 10.00%
+| 2.25%
+| 30
+| 8
+| 17
+| 7
+| 18
+| 0
+| None
+| Stagger
+| None
+|-
+| Dragon Torch
+| BF+2+BL
+| Mid
+| 16.92%
+| 5.56%
+| 31
+| 66
+| 29
+| -3
+| 6
+| 0
+| Armor
+| None
+| None
+|-
+|}
+
+==Kuatan Warrior==
+Gains powerful Ground Pound and Chest Charge
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OSUP
+! style="font-weight: bold;" | OHP
+|-
+| Chest Lunge
+| BF+2
+| Mid
+| 11.50%
+| 1.25%
+| 10
+| 6
+| 34
+| -12
+| 18
+| 0
+| None
+| HKD
+|-
+| Chest Charge
+| BF+2+BL
+| Mid
+| 11.50%
+| 1.25%
+| 10
+| 6
+| 34
+| -12
+| 20
+| 0
+| Armor
+| HKD
+|-
+| Quake
+| DD+4
+| Unblockable
+| 8.75%
+| 8.75%
+| 29
+| 4
+| -32
+| N/A
+| 16
+| 0
+| None
+| HKD
+|-
+| Tremor
+| DD+4+BL
+| Unblockable, OTG
+| 12.04%
+| 12.04%
+| 24
+| 4
+| 49
+| N/A
+| 32
+| 0
+| None
+| Restand
+|-
+|}
+
+==Dragon Fangs==
+Gains visual change and unique attacks utilizing Bladed Gauntlets
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OHP
+|-
+| Bruiser
+| 212
+| Mid
+| 9.00%
+| 1.80%
+| 15
+| 6
+| 27
+| 2
+| 38
+| 0
+| SKD
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | OSUP
+! style="font-weight: bold;" | OHP
+|-
+| Shokan Stabs
+| DBF+3
+| Throw
+| 16.00%
+| 16.00%
+| 8
+| 3
+| 47
+| N/A
+| 22
+| 0
+| None
+| HKD
+|-
+| Shokan Slam
+| DBF+3+BL
+| Throw
+| 20.00%
+| 20.00%
+| 8
+| 3
+| 47
+| N/A
+| 23
+| 0
+| Armor
+| HKD
+|-
+| Fang Spin
+| DB+2
+| Mid
+| 14.21%
+| 4.88%
+| 12
+| 36
+| 32
+| -3
+| 20
+| 0
+| None
+| SKD
+|-
+| Dragon Spin
+| DB+2+BL
+| Mid
+| 14.21%
+| 4.88%
+| 12
+| 37
+| 40
+| -6
+| 46
+| 0
+| None
+| Launch, SKD
+|-
+| Low Fang
+| BF+2
+| Low
+| 9.00%
+| 2.13%
+| 14
+| 5
+| 21
+| -8
+| 24
+| 0
+| None
+| Launch, SKD
+|-
+| Piercing Fang
+| BF+2+BL
+| Low
+| 12.00%
+| 2.50%
+| 14
+| 5
+| 21
+| 7
+| 24
+| 0
+| Armor
+| Launch, SKD
+|- 
+|}
+
+==Finishing Moves==
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+| style="font-weight: bold;" | Easy Input
+! style="font-weight: bold;" | Available Variations
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Requirements
+|-
+| Peek-A-Boo (close)
+| BFD+4
+| BL+Hold 1
+| All
+| Fatality
+| Winning (anywhere)
+|-
+| Shokan Amputation (close)
+| BDDU
+| BL+Hold 2
+| All
+| Fatality
+| Winning (anywhere)
+|-
+| Stage Fatality (close)
+| DDDD+1
+| None
+| All
+| Fatality
+| Winning (depends on the stage)
+|-
+| Krush
+| DU+BL
+| None
+| All
+| Brutality
+| Final hit must be: Krush (DU+BL). The opponent must be blocking during the final hit
+|-
+| Speed Bag
+| DBF+3
+| None
+| All
+| Brutality
+| Must win the the match in two rounds. Final hit must be: Shokan Grab/Slam (DBF+3/+BL). Must Hold Foward during final hit
+|-
+| Shokan Flame
+| BF+2+BL
+| None
+| Tigrar Fury
+| Brutality
+| Final hit must be: Dragon Torch (BF+2+BL). Must be close to opponent during final hit. Must Hold 2 during final hit
+|-
+| Chest Bump
+| BF+2
+| None
+| Kuatan Warrior
+| Brutality
+| Must do five foward dashes during the match. Must have >50% health remaining. Final hit must be: Chest Lunge/Charge (BF+2/+BL)
+|-
+| Tail Spin
+| DB+2+BL
+| None
+| Dragon Fangs
+| Brutality
+| Final attack must be: Dragon Spin (DB+2+BL). Only the third hit of the final attack must connect
+|-
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

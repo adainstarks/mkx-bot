@@ -1,0 +1,12 @@
+{
+  "about": "12-17 train.py --approach (PolicyBot.APPROACH, a sparring partner's rule): the moves allowed from --approach-gap (300) or more away, free on the ground, his attack not coming. Forward movement for every character; per character, the long-range moves its people hit with online at far / full range (q.py habits --kind online --side opp --by band).",
+  "default": ["walk_f", "dash_f", "run", "jump_f"],
+  "char_boraichodlc_a": ["walk_f", "dash_f", "run", "jump_f", "sumo_stomp"],
+  "char_reptile_a": ["walk_f", "dash_f", "run", "jump_f", "reptilian_dash", "acid_spit", "slow_forceball", "slide", "klaw_pounce"],
+  "char_tremor_a": ["walk_f", "dash_f", "run", "jump_f", "krystallization"],
+  "notes": {
+    "char_boraichodlc_a": "the Bo' Rai Cho (Dragon Breath) people online 12-14/15, far range: sumo stomp 5 (hit 80%), gas blast 7 + EX 9 (the bot hit them out of its start-up 86-100%: left out), belly bust 4 (punished 75%: left out)",
+    "char_reptile_a": "12-17 20:1x UTC, the people-like Reptile (Nimble) partner: its people online, far range (q.py habits --kind online --side opp --by band, 136 far moves in 30 runs): Elbow Dash (reptilian_dash) 37, Acid Spit 18, Slow Forceball 11, Slide 10, Klaw Pounce 8; until now it had only forward movement from 300 away",
+    "char_tremor_a": "12-17 20:1x UTC, the people-like Tremor (Crystalline) partner: its people online, far range (56 far moves in 8 runs): Krystallization (TR_IronSkin) 11, its projectile 4 (which macro that is is not known: left out), the rest normals that whiffed while walking in"
+  }
+}

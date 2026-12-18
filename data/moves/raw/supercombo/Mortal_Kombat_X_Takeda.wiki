@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Takeda | revision 2026-01-01T11:02:08Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Takeda
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Takahashi Takeda is the son of the hero Kenshi and a young Thai-American woman named Suchin, whom Kenshi met during his travels. When Suchin passed away, Kenshi was shocked to learn he had had an eight-year-old son with her. He took Takeda to Hanzo Hasashi, the former Scorpion, to be instructed in the martial arts. Takeda had no contact with his father for many years, until the day he was to leave Hanzo's tutelage. Kenshi revealed that he had left Takeda with Hanzo to protect him from his mother's murderers. Despite this revelation, and subsequent reconciliation with Kenshi, Takeda has abandonment issues yet to overcome--which makes working with his father in Johnny Cage's Special Forces team a challenge at times.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Ronin====
+
+
+
+====Shirai Ryu====
+
+
+
+====Lasher====
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

@@ -1,0 +1,1187 @@
+<!-- Mortal Kombat X/D'Vorah | revision 2026-01-01T10:52:55Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=D'Vorah
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+
+D'Vorah is of a sentient colonial race called the Kytinn, which populates the island realm of Arnyek. The solitary nature of the Kytinn meant a common defense of their realm was nonexistent; thus it was conquered and merged with Outworld by Shao Kahn. D'Vorah's loyalty and insightfulness, unusual traits for a Kytinn, led to her quick political rise. Soon she found herself among the emperor's closest advisors. She serves the current ruler of Outworld, Kotal Kahn, as our story opens.
+
+==Variationless==
+
+===Basic===
+
+{| class="wikitable sortable"
+! Name
+! Sequence
+! Move Type
+! Damage
+! Block Damage
+! Start-Up
+! Active
+! Recover
+! Block Adv.
+! Hit Adv.
+! Cancel
+|-
+| Reaching Jab
+| 1
+| High
+| 2.00%
+| 0.40%
+| 7
+| 3
+| 18
+| -2
+| 23
+| 15
+|-
+| Low Claw
+| B+1
+| Low
+| 3.00%
+| 0.60%
+| 11
+| 2
+| 27
+| -15
+| 4
+| 17
+|-
+| Sneaky Rush
+| F+1
+| Mid
+| 3.00%
+| 0.60%
+| 12
+| 3
+| 17
+| -2
+| 21
+| 25
+|-
+| Low Poke
+| D+1
+| Mid
+| 2.00%
+| 0.40%
+| 8
+| 3
+| 11
+| -3
+| 17
+| 16
+|-
+| Back Swipe
+| 2
+| High
+| 3.00%
+| 0.60%
+| 10
+| 2
+| 19
+| 2
+| 15
+| 18
+|-
+| Rising Wing
+| B+2
+| Mid
+| 7.00%
+| 1.40%
+| 22
+| 4
+| 24
+| 2
+| 50
+| 30
+|-
+| Ovipos Strike
+| F+2
+| Overhead
+| 3.00%
+| 0.60%
+| 15
+| 3
+| 29
+| -9
+| 0
+| 24
+|-
+| Uppercut
+| D+2
+| High
+| 14.00%
+| 2.80%
+| 11
+| 8
+| 33
+| -15
+| 26
+| 0
+|-
+| Snap Kick
+| 3
+| High
+| 5.00%
+| 1.00%
+| 16
+| 3
+| 16
+| -1
+| 17
+| 25
+|-
+| Hop Kick
+| B+3
+| High
+| 9.00%
+| 1.80%
+| 32
+| 4
+| 14
+| 11
+| 36
+| 0
+|-
+| Overhead Heel
+| F+3
+| Overhead
+| 3.00%
+| 0.60%
+| 17
+| 5
+| 21
+| -2
+| 15
+| 35
+|-
+| Ovipos Poke
+| D+3
+| Mid
+| 2.00%
+| 0.40%
+| 11
+| 1
+| 14
+| -2
+| 19
+| 19
+|-
+| Lady Bug
+| U+3
+| Low
+| 7.00%
+| 1.40%
+| 18
+| 5
+| 40
+| -8
+| 6
+| 0
+|-
+| *Delay
+| U+Hold 3
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| *Kick
+| U+Hold 3~Release 3
+| Low
+| 7.00%
+| 1.40
+| 18
+| 5
+| 40
+| -8
+| 6
+| 0
+|-
+| *Cancel
+| Lady Bug, D
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Roundhouse
+| 4
+| High
+| 7.00%
+| 1.40%
+| 15
+| 2
+| 27
+| -2
+| 5
+| 22
+|-
+| Vex Sweep
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 16
+| 2
+| 27
+| -11
+| 22
+| 0
+|-
+| Spin Kick
+| F+4
+| Mid
+| 5.00%
+| 1.00%
+| 14
+| 2
+| 26
+| -5
+| 10
+| 19
+|-
+| Low Ovipos Swipe
+| D+4
+| Low
+| 3.00%
+| 0.60%
+| 9
+| 2
+| 22
+| -6
+| 19
+| 18
+|-
+| Jump Front Punch
+| J+1
+| Overhead
+| 5.00%
+| 1.00%
+| 8
+| 6
+| 27
+| 2
+| 12
+| 32
+|-
+| Jump Back Punch
+| J+2
+| Overhead
+| 5.00%
+| 1.00%
+| 7
+| 6
+| 27
+| 2
+| 24
+| 38
+|-
+| Jump Front Kick
+| J+3
+| Overhead
+| 7.00%
+| 1.40%
+| 9
+| 10
+| 27
+| -3
+| 50
+| 44
+|-
+| Jump Back Kick
+| J+4
+| Overhead
+| 7.00%
+| 1.40%
+| 10
+| 5
+| 27
+| -2
+| 51
+| 40
+|-
+| Jump Up Punch
+| NJP
+| Overhead
+| 7.00%
+| 1.40%
+| 13
+| 4
+| 28
+| -10
+| 50
+| 0
+|-
+| Jump Up Kick
+| NJK
+| Overhead
+| 7.00%
+| 1.40
+| 13
+| 3
+| 28
+| -6
+| 34
+| 0
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 10
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Throw (Away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 10
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Needles
+| 11
+| Mid
+| 2.00%
+| 0.40%
+| 13
+| 4
+| 15
+| 0
+| 16
+| 21
+|-
+| Little Prick
+| 112
+| Mid
+| 7.00%
+| 1.40%
+| 18
+| 6
+| 25
+| -4
+| 5
+| 28
+|-
+| Piercing Lift
+| 11~B+2
+| Mid
+| 5.00%
+| 1.00%
+| 15
+| 4
+| 25
+| -11
+| 49
+| 0
+|-
+| Grass Hopper
+| 113
+| Overhead
+| 7.00%
+| 1.40%
+| 18
+| 4
+| 26
+| 2
+| 27
+| 0
+|-
+| Dragon Fly
+| B+12
+| Mid
+| 9.25%
+| 1.00%
+| 8
+| 8
+| 29
+| -10
+| 38
+| 26
+|-
+| Praying Mantis
+| B+14
+| Low
+| 7.00%
+| 1.40%
+| 15
+| 5
+| 25
+| -12
+| 18
+| 0
+|-
+| Bad Tempered
+| F+11
+| Mid
+| 2.00%
+| 0.40%
+| 12
+| 3
+| 21
+| 0
+| 18
+| 19
+|-
+| Pterothorax
+| F+112
+| Mid
+| 5.00%
+| 1.00%
+| 19
+| 3
+| 40
+| -6
+| 22
+| 28
+|-
+| Plague Bearer
+| 21
+| Mid
+| 2.00%
+| 0.40%
+| 15
+| 3
+| 17
+| -2
+| 12
+| 26
+|-
+| Final Blight
+| 212
+| Overhead
+| 7.00%
+| 1.40%
+| 20
+| 1
+| 35
+| -16
+| 35
+| 26
+|-
+| FireBug
+| 21~U+3
+| Mid
+| 9.00%
+| 1.80%
+| 13
+| 2
+| 42
+| -8
+| 46
+| 25
+|-
+| Annihilate
+| B+21
+| Mid
+| 5.00%
+| 1.00%
+| 24
+| 2
+| 31
+| -7
+| 21
+| 31
+|-
+| Corruption
+| F+22
+| Mid
+| 3.00%
+| 0.60%
+| 16
+| 3
+| 36
+| -12
+| 1
+| 26
+|-
+| The Scourge
+| F+224
+| Mid
+| 7.00%
+| 1.40%
+| 18
+| 5
+| 39
+| -8
+| 27
+| 0
+|-
+| Pestilence
+| F+34
+| Mid
+| 7.00%
+| 1.40%
+| 11
+| 2
+| 33
+| -8
+| 39
+| 0
+|-
+| Fatal Attraction
+| F+34~TH/1+3
+| Mid
+| 11.00%
+| 0.00%
+| 25
+| 3
+| 19
+| 0
+| 9
+| 0
+|-
+| Outbreak
+| F+42
+| Low
+| 5.00%
+| 1.00%
+| 18
+| 11
+| 19
+| -14
+| 23
+| 0
+|-
+| Contamination
+| F+44
+| Mid
+| 7.00%
+| 1.40%
+| 19
+| 3
+| 21
+| -11
+| 55
+| 25
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Bug Blast
+| DF+1
+| High
+| 7.00%
+| 1.88%
+| 28
+| 200
+| -180
+| -2
+| 20
+| 0
+| No
+|-
+| *Delay
+| DF+Hold 1
+| High
+| 7.00%
+| 1.88%
+| 28
+| 200
+| -180
+| -2
+| 20
+| 0
+| No
+|-
+| **Cancel
+| Dash during Delay
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+| No
+|-
+| Double Bug Blast
+| DF+1+BL
+| High
+| 13.70%
+| 3.60%
+| 28
+| 217
+| -185
+| 3
+| 13
+| 47
+| No
+|-
+| *Delay
+| DF+Hold 1+BL
+| High
+| 13.70%
+| 3.60%
+| 28
+| 217
+| -185
+| 3
+| 13
+| 47
+| No
+|-
+| **Cancel
+| Dash during Delay
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+| No
+|-
+| Spawning Puddle
+| DB+1
+| Low
+| 8.00%
+| 2.00%
+| 47
+| 6
+| 0
+| 12
+| 36
+| 0
+| No
+|-
+| Spawning Pool
+| DB+1+BL
+| Low
+| 10.00%
+| 2.25%
+| 47
+| 6
+| -12
+| 27
+| 69
+| 0
+| No
+|-
+| Forward Air Throw
+| (Air) D+TH
+| Unblockable
+| 11.00%
+| 0.00%
+| 8
+| 3
+| 11
+| 0
+| 7
+| 0
+| No
+|-
+| Backward Air Throw
+| (Air) D+TH~B
+| Unblockable
+| 11.00%
+| 0.00%
+| 8
+| 3
+| 11
+| 0
+| 7
+| 0
+| No
+|-
+| Ovipositor Charge
+| DB+4
+| Mid
+| 7.51%
+| 3.00%
+| 11
+| 23
+| 30
+| -15
+| 43
+| 0
+| No
+|-
+| Ovipositor Rush
+| DB+4+BL
+| Mid
+| 12.14%
+| 5.75%
+| 14
+| 46
+| 25
+| -17
+| 11
+| 0
+| Yes
+|-
+| Stick Around
+| SS + BL
+| Mid
+| 11.00%
+| 4.75%
+| 5
+| 17
+| 30
+| -15
+| 6
+| 0
+| Yes
+|-
+| *(Air)
+| (Air) SS  + BL
+| Mid
+| 11.00%
+| 4.75%
+| 5
+| 17
+| 30
+| -15
+| 6
+| 0
+| Yes
+|}
+
+==Venomous==
+Gains Bug Spray and Ovipositor based attacks poison oppent.
+
+===Special===
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+|-
+| Bug Spray
+| DF+1
+| Mid
+| 1.00% 
+| 0.43%
+| 20
+| 8
+| 28
+| -23
+| 12
+| 0
+| No
+|-
+| *Extend
+| DF+Hold 1
+| Mid
+| 9.55%
+| 4.30%
+| 20
+| 8
+| 28
+| -23
+| 12
+| 0
+| No
+|-
+| Bug Burst
+| DF+1+BL
+| Mid
+| 13.00%
+| 2.63%
+| 13
+| 8
+| 28
+| 0
+| 36
+| 0
+| Yes
+|-
+| Poison Ovipositor Charge
+| DB+4
+| Mid
+| 7.51%
+| 3.00%
+| 11
+| 23
+| 30
+| -15
+| 43
+| 0
+| No
+|-
+| Poison Ovipositor Rush
+| DB+4+BL
+| Mid
+| 12.14%
+| 5.75%
+| 14
+| 46
+| 25
+| -17
+| 11
+| 0
+| Yes
+|}
+
+==Brood Mother==
+Gains Krawler and buffed Bug Blast.
+
+===Special===
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Bug Blast
+| DF+1
+| High
+| 7.00%
+| 1.88%
+| 28
+| 200
+| -180
+| -2
+| 20
+| 0
+|-
+| *Delay
+| DF+Hold 1
+| High
+| 7.00%
+| 1.88%
+| 28
+| 200
+| -180
+| -2
+| 20
+| 0
+|-
+| **Cancel
+| Dash during delay
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Double Bug Blast
+| DF+1+BL
+| High
+| 13.70%
+| 3.51%
+| 28
+| 217
+| -185
+| 3
+| 13
+| 47
+|-
+| *Delay
+| DF+Hold 1+BL
+| High
+| 13.70%
+| 3.51%
+| 28
+| 217
+| -185
+| 3
+| 13
+| 47
+|-
+| **Cancel
+| Dash during Delay
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| *Enhance
+| Double Bug Blast~BL
+| High
+| 7.80%
+| 3.25%
+| 18
+| 200
+| -190
+| 19
+| 30
+| 0
+|-
+| Krawler
+| DF+3
+| Low
+| 6.00%
+| 1.88%
+| 35
+| 217
+| -80
+| -3
+| 24
+| 0
+|}
+
+==Swarm Queen==
+Gains Vortex Swarm and Wasp Grenade.
+
+===Special===
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Wasp Grenade
+| DF+1
+| Mid
+| 4.00%
+| 1.50%
+| 56
+| 31
+| -19
+| 25
+| 40
+| 0
+|-
+| *Delay
+| DF+Hold 1
+| Mid
+| 4.00
+| 1.50%
+| 56
+| 31
+| -19
+| 25
+| 40
+| 0
+|-
+| **Cancel
+| Dash during Delay
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Bug Bomb
+| DF+1+BL
+| Mid
+| 9.00%
+| 2.13%
+| 37
+| 34
+| -33
+| 30
+| 140
+| 0
+|-
+| Vortex Swarm
+| DB+1
+| Low
+| 5.00%
+| 1.63%
+| 47
+| 6
+| 9
+| 3
+| 78
+| 0
+|-
+| Infestation
+| DB+1+BL
+| Low
+| 5.00%
+| 1.63%
+| 52
+| 6
+| 11
+| 1
+| 95
+| 0
+|}
+
+==Finishing Moves==
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+| style="font-weight: bold;" | Easy Input
+! style="font-weight: bold;" | Available Variations
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Requirements
+|-
+| Bug Me (Mid)
+| BFB+3
+| BL+Hold 1
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Heart Broken (Close)
+| FBF+2
+| BL+Hold 2
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Stage Fatality (Close)
+| FF+BL
+| None
+| All
+| Fatality
+| Winning (depends on the stage)
+|-
+| Migraine
+| DB+4
+| None
+| All
+| Brutality
+| D'Vorah must have >50% health. Final hit must be: Ovipositor Charge (DB+4). Must Hold Foward during final hit
+|-
+| Fly Swatter
+| (Air) D+TH~B
+| None
+| All
+| Brutality
+| Perform a 4-Hit combo that ends in Backward Air Throw (D+TH~B). Final hit must be: Backward Air Throw
+|-
+| Incubate
+| TH/1+3
+| None
+| Brood Mother
+| Brutality
+| Must land 3 Krawler attacks (DF+4). Final hit must be: Throw (TH/1+3)
+|-
+| Bug Zapper
+| DB+1+BL
+| None
+| Swarm Queen
+| Brutality
+| Must be at full-screen distance. Must stun opponent with Bug Bomb (DF+1+BL). Final hit must be: Infestation (DB+1+BL
+|-
+| Acid Burn
+| DF+1+BL
+| None
+| Venemous
+| Brutality
+| Must land all 9 hits of Bug Spray. Final hit must come from: Bug Spray
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

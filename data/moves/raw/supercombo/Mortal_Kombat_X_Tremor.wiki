@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Tremor | revision 2026-01-01T11:02:32Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Tremor
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Tremor has the powers of an Earth elemental: He can create earthquakes, form stone and lava projectiles and shape the ground to suit him. His current status with Kano's Black Dragon clan of arms dealers is unknown, as a recent mission seems to have created much animosity in Tremor toward both Special Forces and Kano.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Crystalline====
+
+
+
+====Aftershock====
+
+
+
+====Metallic====
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

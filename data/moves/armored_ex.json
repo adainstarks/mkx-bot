@@ -1,0 +1,83 @@
+{
+ "_meta": {
+  "built": "2026-12-16 03:00",
+  "key": "base character|move function",
+  "rule": "EX special the bot pressed into (an attack within 30 frames of his start, the bot free or blocking): 6+ times, stuffed under 10%, hit 25%+; online since 12-05 and the copies since 12-15; unblockables left out; Goro's Jump Stomp EX left out (an unblockable: Env.EARLY_UB's timed escape)",
+  "removed": "12-16: Jason's pFuncBearHugEX taken out: a command grab (move data level 'throw', block_req 17 from its first frame), so the press guard's throw branch takes it first and a block would lose to it anyway."
+ },
+ "char_boraichodlc_a|pFuncBellyBustEX": {
+  "hit": 54,
+  "n": 153,
+  "online": 0,
+  "stuffed": 0
+ },
+ "char_boraichodlc_a|pFuncTumbleKicksEX": {
+  "hit": 446,
+  "n": 1531,
+  "online": 1,
+  "stuffed": 0
+ },
+ "char_johnnycage_a|pFuncRisingElbowEX": {
+  "hit": 5,
+  "n": 6,
+  "online": 6,
+  "stuffed": 0,
+  "why": "seen online 12-16: 6 uses, 5 hit"
+ },
+ "char_johnnycage_a|pFuncShadowKickEX": {
+  "hit": 5,
+  "n": 17,
+  "online": 3,
+  "stuffed": 0
+ },
+ "char_liukang_a|pFuncDragonsRoarEX": {
+  "hit": 11,
+  "n": 19,
+  "online": 19,
+  "stuffed": 0
+ },
+ "char_predator_a|pFuncPlasmaShotEX": {
+  "hit": 4,
+  "n": 14,
+  "online": 0,
+  "stuffed": 0
+ },
+ "char_predator_a|pFuncPlasmaShotLowEX": {
+  "hit": 29,
+  "n": 55,
+  "online": 0,
+  "stuffed": 0
+ },
+ "char_raiden_a|pFuncProximityBlastEX": {
+  "hit": 17,
+  "n": 17,
+  "online": 17,
+  "stuffed": 0
+ },
+ "char_scorpion_a|pFuncTeleportEX": {
+  "hit": 1165,
+  "n": 1236,
+  "online": 10,
+  "stuffed": 4
+ },
+ "char_tanyadlc_a|pFuncFireballEX": {
+  "hit": 16,
+  "n": 34,
+  "online": 0,
+  "stuffed": 2
+ },
+ "char_johnnycage_a|pFuncMimic1RisingElbowEX": {
+  "n": 11,
+  "stuffed": 2,
+  "trade": 4,
+  "hit": 1,
+  "why": "12-16: Stunt Double's EX Rising Elbow (with the shadow). The bot in an attack around his start, recordings on Hamilton (online + copies + tormentor): Mimic1 stuffed 2 of 11, Mimic2 0 of 7 (traded 7, hit through 4 of the 18: the armor takes the bot's hit); the plain EX elbow: stuffed 3 of 40. Its shadow lands at 50-54: the effect guard (effect_overheads.json) stands for it."
+ },
+ "char_johnnycage_a|pFuncMimic2RisingElbowEX": {
+  "n": 7,
+  "stuffed": 0,
+  "trade": 3,
+  "hit": 3,
+  "why": "12-16: Stunt Double's EX Rising Elbow (with the shadow). The bot in an attack around his start, recordings on Hamilton (online + copies + tormentor): Mimic1 stuffed 2 of 11, Mimic2 0 of 7 (traded 7, hit through 4 of the 18: the armor takes the bot's hit); the plain EX elbow: stuffed 3 of 40. Its shadow lands at 50-54: the effect guard (effect_overheads.json) stands for it."
+ }
+}

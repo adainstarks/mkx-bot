@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mkx-bot · live trace</title>
+<!--
+  The bot's thinking, drawn beside (layout=studio, default) or over (layout=overlay) the
+  game. Fed by mkx/overlay.py (train.py --overlay PORT) or tools/overlay_replay.py, as
+  Server-Sent Events from /events. Drawn at 1920x1080 (an OBS Browser source of that
+  size); any other window size scales it. URL options:
+    ?layout=studio|overlay   panes beside and under the game, or one strip over it
+    ?game=1280|1440          studio: the game's width at the top left (16:9), default 1280
+    ?bg=NAME.jpg             a still from tools/overlay/ behind it, for previews only
+    ?feed=URL                another event stream (default /events)
+  12-10 restyle after William's review of the first version: a flat debug HUD (mono
+  type, rules instead of cards, the bot's own mask names and numbers, a frame meter,
+  a trace) instead of rounded cards and explanatory prose.
+-->
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0c0c0d;
+    --cell: #161619;
+    --rule: #25252a;
+    --rule-2: #393940;
+    --ink: #e8e4dd;
+    --ink-2: #a39e95;
+    --ink-3: #716d66;
+    --p1: #f29d22;            /* the bot */
+    --p2: #45c4dc;            /* the opponent */
+    --mask: #e0473f;          /* a move the rules took away */
+    --rflx: #ef6a3a;          /* a reflex fired */
+    /* frame meter. The four hues pass the dataviz palette check (dark, surface #111113,
+       all pairs: worst colour-blind dE 11.9, normal 18.4); block, air, down, moving and
+       idle are greys told apart by shape (half cell, top bar, base bar, hairline). */
+    --m-st: #22a892; --m-ac: #d6352f; --m-rc: #4f7ae8; --m-hs: #c29816;
+    --m-bk: #9a9aa4; --m-air: #74747e; --m-dn: #7d6851; --m-mv: #4c4c55; --m-id: #303036;
+    --gw: 1280px; --gh: 720px;
+    --mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+    --cond: Bahnschrift, "Arial Narrow", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+  body { color: var(--ink); font: 14px/1.35 var(--mono); -webkit-font-smoothing: antialiased; }
+  #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  .n { font-variant-numeric: tabular-nums; }
+  .d { color: var(--ink-3); }
+  .ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cond { font-family: var(--cond); font-stretch: 85%; }
+
+  /* pane header: name, hairline, note */
+  .hd { display: flex; align-items: center; gap: 10px; height: 16px; font-size: 12.5px; color: var(--ink-3); margin: 0 0 9px; white-space: nowrap; }
+  .hd > :first-child { color: var(--ink-2); }
+  .hd::after { content: ""; order: 1; flex: 1; height: 1px; background: var(--rule); }
+  .hd .r { order: 2; }
+
+  .tg { display: inline-block; min-width: 26px; padding: 0 5px; font: 700 12px/17px var(--mono); color: #0c0c0d; text-align: center; }
+  .tg.p1 { background: var(--p1); }
+  .tg.p2 { background: var(--p2); }
+  .ph { white-space: nowrap; }
+  .ph.st { color: var(--m-st); } .ph.ac { color: var(--m-ac); } .ph.rc { color: var(--m-rc); }
+  .fd .k { color: var(--ink-3); margin-right: 5px; }
+  .fd .v { color: var(--ink); margin-right: 16px; }
+  .mk { color: var(--mask); }
+  .flag { font-size: 12.5px; line-height: 18px; color: var(--rflx); border: 1px solid var(--rflx); padding: 0 7px; opacity: 0; transition: opacity 120ms; white-space: nowrap; }
+  .flag.on { opacity: 1; }
+
+  /* q(s,a) rows */
+  .qr li { display: grid; align-items: center; column-gap: 8px; border-left: 2px solid transparent; }
+  .qr .ix { font-size: 12px; color: var(--ink-3); }
+  .qr .m { font-size: 12px; text-align: center; color: var(--ink-3); }
+  .qr .lb { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+  .qr .nm { font-family: var(--cond); font-stretch: 85%; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 0 1 auto; min-width: 0; }
+  .qr .tag { font-size: 12px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1 1 0; min-width: 0; }
+  .qr .v { text-align: right; color: var(--ink-2); }
+  .qr .bar { height: 7px; position: relative; background: linear-gradient(var(--rule-2), var(--rule-2)) left bottom / 100% 1px no-repeat; }
+  .qr .fill { position: absolute; left: 0; top: 0; height: 6px; width: 0; background: #5d5d66; transition: width 180ms ease-out; }
+  .qr li.pick { background: rgba(242, 157, 34, .09); border-left-color: var(--p1); }
+  .qr li.pick .m, .qr li.pick .nm, .qr li.pick .v { color: var(--p1); }
+  .qr li.pick .nm { font-weight: 700; }
+  .qr li.pick .fill { background: var(--p1); }
+  .qr li.off .m, .qr li.off .tag { color: var(--mask); }
+  .qr li.off .nm { color: var(--ink-2); text-decoration: line-through; text-decoration-color: rgba(224, 71, 63, .75); }
+  .qr li.off .fill { background: repeating-linear-gradient(135deg, rgba(224, 71, 63, .8) 0 2px, transparent 2px 5px); }
+
+  #panels { transition: opacity 400ms; }
+  .stale #panels { opacity: .45; }
+  #waiting { display: none; font-size: 12.5px; color: var(--ink-2); }
+  .stale #waiting { display: block; }
+
+  /* ---------- studio: the game top left, panes right and under it ---------- */
+  .studio #game { position: absolute; left: 0; top: 0; width: var(--gw); height: var(--gh); background: center / cover no-repeat; }
+  .studio #right { position: absolute; left: var(--gw); top: 0; width: calc(1920px - var(--gw)); height: 1080px; background: var(--bg);
+                   border-left: 1px solid var(--rule-2); display: flex; flex-direction: column; }
+  .studio #right > section { flex: none; padding: 14px 22px 15px; border-bottom: 1px solid var(--rule); position: relative; }
+  .studio #right > section.grow { flex: 1; min-height: 0; overflow: hidden; border-bottom: 0; }
+  .studio #bottom { position: absolute; left: 0; top: var(--gh); width: var(--gw); height: calc(1080px - var(--gh)); background: var(--bg);
+                    border-top: 1px solid var(--rule-2); padding: 12px 24px 10px; display: flex; flex-direction: column; gap: 10px; }
+  .studio #bottom .hd { margin-bottom: 7px; }
+
+  #hdr .vs { font: 700 30px/34px var(--cond); font-stretch: 85%; text-transform: uppercase; white-space: nowrap; overflow: hidden; }
+  #hdr .p1n { color: var(--p1); }
+  #hdr .p2n { color: var(--p2); }
+  #hdr .var { font-weight: 400; font-size: 19px; color: var(--ink-2); margin-left: 7px; }
+  #hdr .x { font-weight: 400; font-size: 18px; color: var(--ink-3); margin: 0 12px; text-transform: none; }
+  #hdr .meta { margin-top: 6px; font-size: 12.5px; color: var(--ink-2); display: flex; gap: 16px; white-space: nowrap; overflow: hidden; }
+  #live { color: var(--ink); }
+  #live::before { content: ""; display: inline-block; width: 8px; height: 8px; background: var(--mask); margin-right: 7px; }
+  #live.replay::before { background: var(--ink-3); }
+
+  .fr { display: grid; grid-template-columns: 34px 44px minmax(0, 1fr) auto; column-gap: 8px; row-gap: 3px; align-items: baseline; }
+  .fr .k { font-size: 12px; color: var(--ink-3); }
+  .fr .val { font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fr .hm { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; }
+  .fr .big { font: 700 30px/34px var(--cond); font-stretch: 85%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fr .big.none { color: var(--ink-3); font-weight: 400; }
+  .fr .fd { font-size: 13.5px; white-space: nowrap; overflow: hidden; min-height: 18px; }
+  .fr.p1 { margin-top: 12px; padding-top: 11px; border-top: 1px solid var(--rule); }
+  .fr .mv1 { font-family: var(--cond); font-stretch: 85%; font-size: 18px; font-weight: 600; margin-right: 12px; }
+
+  #q .qr li { grid-template-columns: 30px 14px minmax(0, 1fr) 52px 112px; height: 29px; padding: 0 6px 0 4px; }
+  #q .qr .nm { font-size: 19px; }
+  #q .qr .v { font-size: 14.5px; }
+
+  #pick .pk { font: 700 44px/48px var(--cond); font-stretch: 85%; color: var(--p1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #pick .why { font-size: 13.5px; color: var(--ink-2); margin-top: 3px; min-height: 19px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #pick .nums { font-size: 13.5px; margin-top: 5px; min-height: 19px; white-space: nowrap; }
+  #pick .flag { position: absolute; right: 22px; top: 40px; }
+
+  #trace li { display: grid; grid-template-columns: 70px 40px minmax(0, 1fr) 48px 78px; column-gap: 10px; height: 21px; align-items: center; font-size: 12.5px; white-space: nowrap; }
+  #trace .f { color: var(--ink-3); }
+  #trace .kd.pick { color: var(--p1); }
+  #trace .kd.rflx { color: var(--rflx); }
+  #trace .t { overflow: hidden; text-overflow: ellipsis; }
+  #trace .q { text-align: right; color: var(--ink-2); }
+  #trace .w { color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; }
+
+  #fm { display: block; width: 100%; height: 70px; }
+  #qa { display: block; width: 100%; height: 54px; }
+  .legend i.ring { background: none; box-shadow: inset 0 0 0 1px var(--mask); }
+  .legend { display: flex; gap: 13px; }
+  .legend span { display: inline-flex; align-items: flex-end; gap: 5px; }
+  .legend i { display: inline-block; width: 8px; height: 12px; }
+  .legend i.half { height: 7px; }
+  .legend i.base { height: 3px; }
+  .legend i.top { height: 12px; background: linear-gradient(var(--m-air), var(--m-air)) top / 100% 3px no-repeat !important; }
+
+  #inputs { display: flex; height: 56px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .key { flex: none; width: 53px; border-right: 1px solid var(--rule); display: grid; grid-template-rows: 1fr 15px; justify-items: center; align-items: center; padding: 5px 2px 3px; }
+  .key:first-child { border-left: 1px solid var(--rule); }
+  .key .face { display: flex; gap: 3px; align-items: center; font-size: 19px; line-height: 1; color: var(--ink-2); }
+  .key .b { font-size: 11px; line-height: 14px; padding: 0 3px; border: 1px solid var(--rule-2); color: var(--ink); }
+  .key .n2 { font-size: 11px; color: var(--ink-3); }
+  .key:last-child { background: rgba(242, 157, 34, .07); }
+  .key:last-child .face { color: var(--p1); }
+
+  #path { display: grid; row-gap: 4px; font-size: 12.5px; color: var(--ink-3); white-space: nowrap; }
+  #path > div { display: flex; align-items: center; gap: 7px; }
+  #path .lab { width: 54px; }
+  #path .s { color: var(--ink-2); padding: 0 5px; border: 1px solid transparent; transition: color 200ms, border-color 200ms; }
+  #path .s.on { color: var(--p1); }
+  #path .s.hot { color: var(--mask); border-color: rgba(224, 71, 63, .7); }
+  #path .s.fire { color: var(--rflx); border-color: rgba(239, 106, 58, .75); }
+  #path .sep { color: var(--rule-2); }
+  .studio #waiting { position: absolute; right: 22px; bottom: 14px; }
+  .studio .overlay-only { display: none; }
+
+  /* 12-10 22:2x, William on this layout: "Keep this version. Increase the contrast of secondary
+     telemetry and slightly enlarge the smaller text. Don't redesign it again." Same layout: the
+     two dim inks raised (on --bg, WCAG: ink-2 7.3 -> 10.8:1, ink-3 3.8 -> 6.6:1, ink 15.4:1 as
+     before), the path's separators 1.7 -> 3.7:1, older trace lines fade less, text under 15px +1px. */
+  #stage.studio { --ink-2: #c6c0b6; --ink-3: #9a958c; }
+  .studio .hd { height: 18px; font-size: 13.5px; }
+  .studio .tg { font-size: 13px; line-height: 18px; }
+  .studio .flag, .studio #waiting, .studio #hdr .meta, .studio .fr .hm, .studio #trace li, .studio #path { font-size: 13.5px; }
+  .studio .qr .ix, .studio .qr .m, .studio .qr .tag, .studio .fr .k { font-size: 13px; }
+  .studio .fr .val, .studio .fr .fd, .studio #pick .why, .studio #pick .nums { font-size: 14.5px; }
+  .studio .key { grid-template-rows: 1fr 16px; }
+  .studio .key .b, .studio .key .n2 { font-size: 12px; }
+  .studio #fm { height: 72px; }
+  .studio #path .sep { color: #6a6a73; }
+
+  /* ---------- overlay: one strip under the health bars ---------- */
+  .overlay #game { position: absolute; inset: 0; background: center / cover no-repeat; }
+  .overlay .studio-only { display: none; }
+  .overlay #strip { position: absolute; top: 112px; left: 50%; transform: translateX(-50%); width: 1440px;
+                    background: rgba(10, 10, 11, .86); border: 1px solid var(--rule-2); border-top: 2px solid var(--p1); padding: 9px 16px 8px; }
+  .overlay #strip .row { display: grid; grid-template-columns: 470px 420px minmax(0, 1fr); column-gap: 22px; align-items: start; }
+  .overlay #strip .row > div, .overlay #strip .row > ol { min-width: 0; }
+  .overlay #strip .sub { font-size: 12.5px; color: var(--ink-2); display: flex; align-items: center; gap: 8px; white-space: nowrap; overflow: hidden; min-height: 18px; }
+  .overlay #strip .big { font: 700 25px/30px var(--cond); font-stretch: 85%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin: 2px 0 1px; }
+  .overlay #strip .big.none { color: var(--ink-3); font-weight: 400; }
+  .overlay #strip #pickO { color: var(--p1); }
+  .overlay #strip .fd .v { margin-right: 12px; }
+  .overlay #qO li { grid-template-columns: 14px minmax(0, 1fr) 44px 96px; height: 23px; padding: 0 4px 0 3px; }
+  .overlay #qO .nm { font-size: 16px; }
+  .overlay #qO .v { font-size: 13px; }
+  .overlay #fmO { display: block; width: 100%; height: 30px; margin-top: 8px; }
+  .overlay #waiting { position: absolute; top: 290px; left: 50%; transform: translateX(-50%); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .qr .fill, .flag, #path .s, #panels { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div id="stage" class="studio">
+  <div id="game"></div>
+  <div id="panels">
+
+    <aside id="right" class="studio-only">
+      <section id="hdr">
+        <div class="vs"><span class="p1n" id="me">Scorpion</span><span class="var" id="mevar"></span><span class="x">vs</span><span class="p2n" id="opp">-</span><span class="var" id="oppvar"></span></div>
+        <div class="meta n"><span id="live">LIVE</span><span id="netName">net</span><span id="step"></span><span id="arch"></span><span id="eps"></span></div>
+      </section>
+
+      <section id="state">
+        <div class="hd"><span>fighters</span><span class="r n" id="gap">gap -</span></div>
+        <div class="fr p2">
+          <span class="tg p2">P2</span><span class="k">state</span><span class="val" id="oSt">-</span><span class="hm n" id="oHm"></span>
+          <span></span><span class="k">move</span><span class="big none" id="oMv" style="grid-column: 3 / -1">-</span>
+          <span></span><span class="k">data</span><span class="fd" id="oFd" style="grid-column: 3 / -1"></span>
+        </div>
+        <div class="fr p1">
+          <span class="tg p1">P1</span><span class="k">state</span><span class="val" id="mLine">-</span><span class="hm n" id="mHm"></span>
+        </div>
+      </section>
+
+      <section id="q">
+        <div class="hd"><span>q(s,a)</span><span class="r n" id="qInfo">top 8 of -  ·  ✕ = rule mask</span></div>
+        <ol class="qr" id="qRows"></ol>
+      </section>
+
+      <section id="pick">
+        <div class="hd"><span>pick <span class="n" id="seq"></span></span><span class="r n" id="pickF"></span></div>
+        <div class="pk" id="pickS">-</div>
+        <div class="why" id="whyS"></div>
+        <div class="nums n fd" id="valS"></div>
+        <span class="flag" id="flagS"></span>
+      </section>
+
+      <section id="trace" class="grow">
+        <div class="hd"><span>trace</span><span class="r n" id="frameNo"></span></div>
+        <ol id="trRows"></ol>
+      </section>
+    </aside>
+
+    <section id="bottom" class="studio-only">
+      <div>
+        <div class="hd"><span>frame meter · last 120 f · attack phase as the game stores it (+0xC78)</span>
+          <span class="r legend">
+            <span><i style="background: var(--m-st)"></i>startup</span>
+            <span><i style="background: var(--m-ac)"></i>active</span>
+            <span><i style="background: var(--m-rc)"></i>recovery</span>
+            <span><i class="half" style="background: var(--m-hs)"></i>hit</span>
+            <span><i class="half" style="background: var(--m-bk)"></i>block</span>
+            <span><i class="top"></i>air</span>
+            <span><i class="base" style="background: var(--m-dn)"></i>down</span>
+            <span><i class="base" style="background: var(--m-mv)"></i>move</span>
+          </span>
+        </div>
+        <canvas id="fm"></canvas>
+      </div>
+      <div>
+        <div class="hd"><span>q(s,·) · all <span id="qaN">-</span> actions, sorted</span>
+          <span class="r legend"><span><i style="background: var(--p1)"></i>pick</span><span><i style="background: #5d5d66"></i>allowed</span>
+          <span><i class="ring"></i>masked <span class="n" id="qaM"></span></span></span></div>
+        <canvas id="qa"></canvas>
+      </div>
+      <div>
+        <div class="hd"><span>vpad · input log</span><span class="r">newest right · frames held</span></div>
+        <div id="inputs"></div>
+      </div>
+      <div id="path">
+        <div><span class="lab">signal</span>
+          <span class="s" id="p-read">mem read 60 Hz</span><span class="sep">→</span>
+          <span class="s" id="p-obs">obs</span><span class="sep">→</span>
+          <span class="s" id="p-net">MLP</span><span class="sep">→</span>
+          <span class="s" id="p-q">q</span><span class="sep">→</span>
+          <span class="s" id="p-mask">rule mask</span><span class="sep">→</span>
+          <span class="s" id="p-arg">argmax</span><span class="sep">→</span>
+          <span class="s" id="p-pad">vpad</span>
+        </div>
+        <div><span class="lab">reflex</span>
+          <span class="s" id="r-escape">escape</span><span class="s" id="r-punish">free_punish</span><span class="s" id="r-dodge">proj_dodge</span>
+          <span class="s" id="r-antiair">antiair</span><span class="s" id="r-interrupt">interrupt</span><span class="s" id="r-whiff">whiff</span><span class="s" id="r-guard">wake_guard</span>
+          <span class="sep">│</span><span class="d">per-frame checks inside env.run</span>
+        </div>
+      </div>
+    </section>
+
+    <div id="strip" class="overlay-only">
+      <div class="row">
+        <div>
+          <div class="sub"><span class="tg p2">P2</span><span id="oNameO">-</span><span class="ph" id="oPhO"></span></div>
+          <div class="big none" id="oMvO">-</div>
+          <div class="sub fd n" id="oFdO"></div>
+        </div>
+        <div>
+          <div class="sub"><span class="tg p1">P1</span><span>pick</span><span class="d n" id="seqO"></span><span class="flag" id="flagO"></span></div>
+          <div class="big" id="pickO">-</div>
+          <div class="sub" id="whyO"></div>
+        </div>
+        <ol class="qr" id="qO"></ol>
+      </div>
+      <canvas id="fmO"></canvas>
+    </div>
+  </div>
+  <div id="waiting">no feed · waiting for frames</div>
+</div>
+
+<script>
+(() => {
+  const qs = new URLSearchParams(location.search);
+  const layout = qs.get("layout") === "overlay" ? "overlay" : "studio";
+  const stage = document.getElementById("stage");
+  stage.className = layout;
+  const gw = Math.max(960, Math.min(1600, parseInt(qs.get("game") || "1280", 10) || 1280));
+  stage.style.setProperty("--gw", `${gw}px`);
+  stage.style.setProperty("--gh", `${Math.round(gw * 9 / 16)}px`);
+  const bg = qs.get("bg");
+  if (bg && /^[\w.-]+\.(jpg|png)$/.test(bg)) document.getElementById("game").style.backgroundImage = `url("/static/${bg}")`;
+
+  const fit = () => { stage.style.transform = `scale(${Math.min(innerWidth / 1920, innerHeight / 1080)})`; };
+  addEventListener("resize", fit); fit();
+
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const cssv = (v) => getComputedStyle(stage).getPropertyValue(v).trim();   // the layout's own values
+  const NB = " ";
+
+  const ARROW = {0: "·", 1: "↑", 2: "↓", 4: "←", 8: "→", 5: "↖", 9: "↗", 6: "↙", 10: "↘"};
+  const BTN = [[1, "1"], [2, "2"], [4, "3"], [8, "4"], [16, "BL"], [32, "TH"], [64, "IN"], [128, "ST"]];
+  const LVL = {high: "HIGH", mid: "MID", low: "LOW", overhead: "OVERHEAD", throw: "THROW", unblockable: "UNBLOCKABLE"};
+  const PH = {startup: ["▲", "startup", "st"], active: ["●", "active", "ac"], recovery: ["▼", "recovery", "rc"]};
+  const RFLX = {escape: "escape", punish: "free_punish", dodge: "proj_dodge", antiair: "antiair",
+                interrupt: "interrupt", whiff: "whiff", guard: "wake_guard"};
+  const CODE = {network: "argmax", rules: "mask→next", "mix-up": "mixup", override: "override",
+                exploring: "ε-random", fbc: "fbc push", replay: "≠argmax", human: "human"};
+  const sgn = (x) => (x < 0 ? "−" + Math.abs(x) : x > 0 ? "+" + x : "0");
+  const fstamp = (f) => "f" + String(f || 0).padStart(6, "0");
+  const fx = (x, d) => (x == null ? "-" : Number(x).toFixed(d));
+
+  // ---------- small renderers ----------
+  function parts(target, list) {          // [[text, class?], ...]
+    target.replaceChildren();
+    for (const [text, cls] of list) target.append(cls ? el("span", cls, text) : document.createTextNode(text));
+    if (!list.length) target.textContent = NB;
+  }
+
+  function frameData(target, o, short) {   // in / lvl / su / ob as key-value pairs
+    const out = [];
+    if (o && (o.move || o.phase)) {
+      const kv = (k, v) => { if (v != null && v !== "") out.push([k, "k"], [v, "v"]); };
+      if (!short) kv("in", o.input);
+      kv("lvl", LVL[o.level] || (o.level ? o.level.toUpperCase() : ""));
+      kv("su", o.startup != null ? `${o.startup}f` : null);
+      kv("ob", o.adv != null ? sgn(o.adv) : null);
+    }
+    parts(target, out);
+  }
+
+  function phase(target, p) {
+    const x = PH[p];
+    target.className = "ph" + (x ? " " + x[2] : "");
+    target.textContent = x ? `${x[0]} ${x[1]}` : "";
+  }
+
+  function stateWord(o) {
+    if (!o || !o.state) return "-";
+    return o.state.toUpperCase() + (o.air && o.state !== "jumping" ? " · AIR" : "");
+  }
+
+  function bigMove(target, o) {
+    const has = !!(o && o.move);
+    target.textContent = has ? o.move : "-";
+    target.classList.toggle("none", !has);
+  }
+
+  function whyParts(t, short) {
+    const off = (t.top || []).find(r => !r.ok && r.veto);
+    switch (t.why) {
+      case "network": return [[short ? "argmax" : "a* = argmax q(s,a) over allowed a"]];
+      case "rules": return off ? (short ? [[`${off.label} `], ["✕ " + off.veto, "mk"]]
+                                        : [[`argmax = ${off.label}  `], ["✕ " + off.veto, "mk"], ["  → next allowed"]])
+                               : [["argmax masked → next allowed"]];
+      case "mix-up": return [["mixup: near-equal q, random among them"]];
+      case "override": return [["rule override of the argmax"]];
+      case "exploring": return [["ε-greedy: random action"]];
+      case "fbc": return [["fbc push: 2,1 → fireball cancel"]];
+      case "replay": return [[short ? "≠ argmax (replay)" : "≠ argmax of the saved net (replay: reason not recorded)"]];
+      case "human": return [["human_control: William on the pad"]];
+      default: return [];
+    }
+  }
+
+  function qrows(target, top, n, compact) {
+    let show = (top || []).slice(0, n);
+    const pick = (top || []).find(r => r.pick);
+    if (pick && !show.includes(pick)) show[n - 1] = pick;
+    const max = Math.max(1e-6, ...show.map(r => Math.max(0, r.q)));
+    while (target.children.length < n) {
+      const li = el("li");
+      const p = {ix: el("span", "ix n"), m: el("span", "m"), lb: el("span", "lb"), nm: el("span", "nm", NB), tag: el("span", "tag"),
+                 v: el("span", "v n"), bar: el("span", "bar"), fill: el("span", "fill")};
+      p.lb.append(p.nm, p.tag); p.bar.append(p.fill);
+      if (compact) li.append(p.m, p.lb, p.v, p.bar); else li.append(p.ix, p.m, p.lb, p.v, p.bar);
+      li._p = p; target.append(li);
+    }
+    [...target.children].forEach((li, k) => {
+      const r = show[k], p = li._p;
+      li.style.visibility = r ? "visible" : "hidden";
+      if (!r) return;
+      li.className = (r.ok ? "" : "off") + (r.pick ? " pick" : "");
+      p.ix.textContent = r.i != null ? `#${String(r.i).padStart(2, "0")}` : "";
+      p.m.textContent = r.pick ? "▶" : r.ok ? "" : "✕";
+      p.nm.textContent = r.label;
+      p.tag.textContent = r.veto && !r.pick ? r.veto : "";
+      p.v.textContent = fx(r.q, 2);
+      p.fill.style.width = `${Math.max(1.5, 100 * Math.max(0, r.q) / max)}%`;
+    });
+  }
+
+  function inputs(list) {
+    const box = $("inputs"); if (!box) return;
+    const items = (list || []).slice(-23);
+    while (box.children.length < items.length) {
+      const k = el("div", "key"), face = el("div", "face"), n = el("span", "n2 n");
+      k.append(face, n); k._p = {face, n, sig: ""}; box.append(k);
+    }
+    while (box.children.length > items.length) box.firstChild.remove();
+    items.forEach(([d, b, n], i) => {
+      const k = box.children[i], sig = `${d}/${b}`;
+      if (k._p.sig !== sig) {
+        k._p.sig = sig;
+        k._p.face.replaceChildren(el("span", "", ARROW[d] ?? "·"));
+        for (const [bit, name] of BTN) if (b & bit) k._p.face.append(el("span", "b", name));
+      }
+      k._p.n.textContent = n >= 99 ? "99+" : String(n);
+    });
+  }
+
+  // ---------- frame meter ----------
+  let MC = null;
+  function meterColors() {
+    const g = cssv;
+    return {s: [g("--m-st"), "full"], a: [g("--m-ac"), "full"], r: [g("--m-rc"), "full"], x: [g("--m-st"), "full", .5],
+            h: [g("--m-hs"), "half"], b: [g("--m-bk"), "half"], j: [g("--m-air"), "top"],
+            k: [g("--m-dn"), "base"], m: [g("--m-mv"), "base"], ".": [g("--m-id"), "line"]};
+  }
+  function drawMeter(cv, fm, o) {
+    const w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) return;
+    MC = MC || meterColors();
+    const dpr = devicePixelRatio || 1, N = 120;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    }
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const x0 = o.label, stride = (w - x0) / N, cw = Math.max(1, stride - 1.4);
+    const mono = cssv("--mono");
+    [[fm[0] || "", "P1", cssv("--p1")], [fm[1] || "", "P2", cssv("--p2")]].forEach(([codes, name, col], r) => {
+      const y = r * (o.rowH + o.gap);
+      ctx.font = `700 ${o.font}px ${mono}`; ctx.textBaseline = "middle"; ctx.fillStyle = col;
+      ctx.fillText(name, 0, y + o.rowH / 2 + 1);
+      ctx.fillStyle = cssv("--cell");
+      for (let k = 0; k < N; k++) ctx.fillRect(x0 + k * stride, y, cw, o.rowH);
+      const off = N - codes.length;
+      for (let j = 0; j < codes.length; j++) {
+        const m = MC[codes[j]] || MC["."], x = x0 + (off + j) * stride;
+        ctx.globalAlpha = m[2] || 1;
+        ctx.fillStyle = m[0];
+        if (m[1] === "full") ctx.fillRect(x, y, cw, o.rowH);
+        else if (m[1] === "half") ctx.fillRect(x, y + Math.round(o.rowH * .45), cw, o.rowH - Math.round(o.rowH * .45));
+        else if (m[1] === "top") ctx.fillRect(x, y, cw, 3);
+        else if (m[1] === "base") ctx.fillRect(x, y + o.rowH - 3, cw, 3);
+        else ctx.fillRect(x, y + o.rowH - 2, cw, 2);
+      }
+      ctx.globalAlpha = 1;
+    });
+    if (o.ruler) {
+      const y = 2 * o.rowH + o.gap + 5;
+      ctx.fillStyle = cssv("--ink-3"); ctx.font = `12px ${mono}`; ctx.textBaseline = "top";
+      for (let k = 0; k <= N; k += 10) {
+        const x = Math.round(x0 + k * stride - 1);
+        const long = (N - k) % 30 === 0;
+        ctx.fillRect(x, y, 1, long ? 6 : 3);
+        if (long) {
+          const lab = k === N ? "now" : `−${N - k}f`, tw = ctx.measureText(lab).width;
+          ctx.fillText(lab, Math.min(w - tw, Math.max(x0, x - tw / 2)), y + 8);
+        }
+      }
+    }
+  }
+  const FM_STUDIO = {label: 30, rowH: 20, gap: 5, font: 13, ruler: true};
+
+  // every action's q, sorted high to low: bars from the zero line, the pick in P1's colour,
+  // masked moves as red outlines (shape and colour)
+  function drawQall(cv, t) {
+    const w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h || !t.qall || !t.qall.length) return;
+    const dpr = devicePixelRatio || 1;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    }
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const q = t.qall, n = q.length, ok = t.okall || "";
+    const order = [...q.keys()].sort((a, b) => q[b] - q[a]);
+    const lo = Math.min(0, ...q), hi = Math.max(0, ...q);
+    const y = (v) => 1 + (h - 2) * (hi - v) / Math.max(1e-6, hi - lo);
+    const y0 = Math.round(y(0)), stride = (w - 30) / n, bw = Math.max(2, stride - 3);
+    ctx.fillStyle = cssv("--ink-3"); ctx.font = `12px ${cssv("--mono")}`; ctx.textBaseline = "middle";
+    ctx.fillText("0", 0, Math.min(h - 6, Math.max(6, y0)));
+    ctx.fillStyle = cssv("--rule-2"); ctx.fillRect(30, y0, w - 30, 1);
+    let masked = 0;
+    order.forEach((i, k) => {
+      const x = Math.round(30 + k * stride), yv = Math.round(y(q[i]));
+      const top = Math.min(y0, yv), hh = Math.max(1, Math.abs(y0 - yv));
+      const isOk = ok[i] !== "0";
+      if (!isOk) masked++;
+      if (i === t.a) { ctx.fillStyle = cssv("--p1"); ctx.fillRect(x, top, bw, hh); }
+      else if (isOk) { ctx.fillStyle = "#5d5d66"; ctx.fillRect(x, top, bw, hh); }
+      else { ctx.strokeStyle = cssv("--mask"); ctx.lineWidth = 1; ctx.strokeRect(x + .5, top + .5, bw - 1, Math.max(1, hh - 1)); }
+    });
+    $("qaN").textContent = String(n);
+    $("qaM").textContent = `(${masked})`;
+  }
+  const FM_STRIP = {label: 26, rowH: 12, gap: 4, font: 11, ruler: false};
+
+  // ---------- trace and signal path ----------
+  const trace = [];
+  function pushTrace(row) { trace.unshift(row); if (trace.length > 18) trace.length = 18; drawTrace(); }
+  function drawTrace() {
+    const box = $("trRows"); if (!box) return;
+    while (box.children.length < 18) {
+      const li = el("li");
+      li._p = {f: el("span", "f n"), k: el("span", "kd"), t: el("span", "t"), q: el("span", "q n"), w: el("span", "w")};
+      li.append(li._p.f, li._p.k, li._p.t, li._p.q, li._p.w); box.append(li);
+    }
+    [...box.children].forEach((li, i) => {
+      const r = trace[i], p = li._p;
+      li.style.visibility = r ? "visible" : "hidden";
+      if (!r) return;
+      li.style.opacity = String(Math.max(.6, 1 - i * .025));      // older lines fade, still readable
+      p.f.textContent = fstamp(r.f);
+      p.k.textContent = r.k; p.k.className = "kd " + r.cls;
+      p.t.textContent = r.t;
+      p.q.textContent = r.q == null ? "" : fx(r.q, 2);
+      p.w.textContent = r.w || "";
+    });
+  }
+  function flash(id, cls, ms) {
+    const n = $(id); if (!n) return;
+    n.classList.add(cls); clearTimeout(n["_" + cls]);
+    n["_" + cls] = setTimeout(() => n.classList.remove(cls), ms);
+  }
+  function showFlag(id, text) {
+    const n = $(id); if (!n) return;
+    n.textContent = "RFLX " + text; n.classList.add("on");
+    clearTimeout(n._t); n._t = setTimeout(() => n.classList.remove("on"), 1500);
+  }
+
+  // ---------- one message ----------
+  let fightKey = "", lastSeq = -1, lastEvent = -1, lastMsg = 0;
+  function header(f) {
+    const key = JSON.stringify(f);
+    if (key === fightKey) return;
+    fightKey = key;
+    $("me").textContent = f.me || "Scorpion";
+    $("mevar").textContent = f.me_var || "";
+    $("opp").textContent = f.opp || "-";
+    $("oppvar").textContent = f.opp_var || "";
+    const net = f.net || {}, L = net.layers;
+    $("netName").textContent = net.name ? `net ${net.name}` : "net";
+    $("arch").textContent = L ? `dueling MLP ×${net.ensemble || 1} ${L.join("→")}` : "";
+    if (L) {
+      $("p-obs").textContent = `obs[${L[0]}]`;
+      $("p-net").textContent = `MLP ×${net.ensemble || 1} ${L.slice(1, -1).join("·")}`;
+      $("p-q").textContent = `q[${L[L.length - 1]}]`;
+      $("qInfo").textContent = `top 8 of ${L[L.length - 1]}  ·  ✕ = rule mask`;
+    }
+    const replay = f.mode === "replay";
+    $("live").textContent = replay ? "REPLAY" : "LIVE";
+    $("live").classList.toggle("replay", replay);
+  }
+
+  function think(t) {
+    $("pickS").textContent = t.pick; $("pickO").textContent = t.pick;
+    $("seq").textContent = `#${String(t.seq).padStart(4, "0")}`;
+    $("seqO").textContent = `#${String(t.seq).padStart(4, "0")}`;
+    $("pickF").textContent = t.f != null ? `${fstamp(t.f)}${t.a != null ? `  ·  a = ${t.a}` : ""}` : "";
+    parts($("whyS"), whyParts(t, false));
+    parts($("whyO"), whyParts(t, true));
+    const nums = [];
+    if (t.value != null) nums.push(["q", "k"], [fx(t.value, 3), "v"]);
+    if (t.margin != null && t.margin >= 0) nums.push(["Δ next", "k"], ["+" + fx(t.margin, 3), "v"]);
+    if (t.ms != null) nums.push(["act", "k"], [`${fx(t.ms, 2)} ms`, "v"]);
+    parts($("valS"), nums);
+    if (t.step) $("step").textContent = `step ${Number(t.step).toLocaleString("en-US")}`;
+    if (t.eps != null) $("eps").textContent = `ε ${fx(t.eps, 2)}`;
+    qrows($("qRows"), t.top, 8, false);
+    qrows($("qO"), t.top, 3, true);
+    drawQall($("qa"), t);
+    pushTrace({f: t.f, k: "PICK", cls: "pick", t: t.pick, q: t.value, w: CODE[t.why] || t.why || ""});
+    for (const id of ["p-net", "p-q", "p-arg", "p-pad"]) flash(id, "on", 450);
+    if (t.why === "rules" || t.why === "override") flash("p-mask", "hot", 1400);
+  }
+
+  function reflex(e, quiet) {
+    const name = RFLX[e.kind] || e.kind;
+    pushTrace({f: e.f, k: "RFLX", cls: "rflx", t: name, q: null, w: ""});
+    if (quiet) return;
+    showFlag("flagS", name); showFlag("flagO", name);
+    flash("r-" + e.kind, "fire", 1500);
+  }
+
+  function render(s) {
+    lastMsg = performance.now();
+    stage.classList.remove("stale");
+    header(s.fight || {});
+
+    const o = s.opp || {}, m = s.bot || {};
+    $("oSt").textContent = stateWord(o);
+    $("oHm").textContent = o.life != null ? `hp ${fx(o.life, 3)}  mtr ${fx(o.meter, 2)}` : "";
+    bigMove($("oMv"), o);
+    const dataRow = [];
+    const ph = PH[o.phase];
+    if (ph) dataRow.push([`${ph[0]} ${ph[1]}`, "ph " + ph[2]], ["   "]);
+    parts($("oFd"), dataRow);
+    if (o.move || o.phase) { const span = el("span"); frameData(span, o, false); $("oFd").append(...span.childNodes); }
+
+    const mp = PH[m.phase];
+    const p1 = [[stateWord(m)]];
+    if (m.move) p1.push(["   "], [m.move, "mv1"]);
+    if (mp) p1.push([`${mp[0]} ${mp[1]}`, "ph " + mp[2]]);
+    parts($("mLine"), p1);
+    $("mHm").textContent = m.life != null ? `hp ${fx(m.life, 3)}  mtr ${fx(m.meter, 2)}` : "";
+    if (s.gap != null) $("gap").textContent = `gap ${s.gap}`;
+    if (s.frame != null) $("frameNo").textContent = fstamp(s.frame);
+
+    $("oNameO").textContent = ((s.fight || {}).opp || "opponent").toUpperCase();
+    phase($("oPhO"), o.phase);
+    if (o.move) bigMove($("oMvO"), o);
+    else { $("oMvO").textContent = stateWord(o); $("oMvO").classList.add("none"); }
+    frameData($("oFdO"), o, false);
+
+    const t = s.think;
+    if (t && t.seq !== lastSeq) { lastSeq = t.seq; think(t); }
+
+    const evs = s.events || [];
+    const first = lastEvent < 0;
+    const fresh = evs.filter(e => e.seq > lastEvent);
+    if (fresh.length) { lastEvent = fresh[fresh.length - 1].seq; fresh.forEach(e => reflex(e, first)); }
+    else if (first) lastEvent = 0;
+
+    inputs(s.inputs);
+    if (s.fm) { drawMeter($("fm"), s.fm, FM_STUDIO); drawMeter($("fmO"), s.fm, FM_STRIP); }
+  }
+
+  setInterval(() => { if (performance.now() - lastMsg > 2500) stage.classList.add("stale"); }, 500);
+  stage.classList.add("stale");
+
+  const es = new EventSource(qs.get("feed") || "/events");
+  es.onmessage = (msg) => { try { render(JSON.parse(msg.data)); } catch (e) { console.error(e); } };
+  // the feed ends when its bot exits, and a rematch's bot serves a new one (its numbering starts
+  // over) on the same port: start the page over once the server answers again
+  es.onerror = () => {
+    es.close();
+    const retry = () => fetch(location.href, {cache: "no-store"})
+      .then((r) => (r.ok ? location.reload() : setTimeout(retry, 1000)), () => setTimeout(retry, 1000));
+    setTimeout(retry, 1000);
+  };
+})();
+</script>
+</body>
+</html>

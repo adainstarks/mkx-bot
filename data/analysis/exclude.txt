@@ -1,0 +1,4 @@
+# Runs every analysis leaves out (mkx/analysis/context.py; tools/q.py adds --with-excluded to keep them).
+# One run name per line, then # and why.
+1211_134556_wa2_s3 # 12-11 13:45:47-13:46:23 the live weights were the 12-07 net (my git reset); this block loaded them
+1205_225605_online_h6_s9 # 12-12 09:4x: from minute 38.8 to 53.7 (and 2.5 min around minute 19) the opponent's life read stayed fixed (0.11, 0.78) while the bot's changed hundreds of times, and its attack picks did nothing (634 in a row); the reader was not on the live fight. 3,728 of its 7,310 decisions

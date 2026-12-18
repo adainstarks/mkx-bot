@@ -1,0 +1,19 @@
+<!-- Mortal Kombat X/Scorpion/Combos | revision 2026-01-07T01:46:37Z -->
+{{TheoryBox
+| Title      = Universal Midscreen Kombo
+| Oneliner   =
+| Recipe     = 214<DB3, 21<BF1, J2, 123<BF4
+| content    = Basic bnb midscreen. Can be used on all variations
+}}
+{{TheoryBox
+| Title      = Universal Midscreen Metered
+| Oneliner   =
+| Recipe     = 214<DB3, 214<EXDB3, RC 21<BF1, J1/2, 123<BF4
+| content    = Metered universal.
+}}
+{{TheoryBox
+| Title      = Korner meterless
+| Oneliner   =
+| Recipe     = 123<DB3, RC UNDER, 21, 21<BF1, NJP, 123<BF4
+| content    = Korner universal kombo. It is possible to do 21 (x3) into BF1, but it's much harder.
+}}

@@ -1,0 +1,2271 @@
+<!-- Mortal Kombat X/Bo' Rai Cho | revision 2026-01-01T10:52:15Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Bo' Rai Cho
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+
+Bo' Rai Cho, Master of Kombat, is Outworld-born but sympathetic to Earthrealm. Thus he has spent his long life training Earthrealm warriors for their tournaments with Outworld. Bo's past students include the Shaolin monks Kung Lao and Liu Kang, the eventual champion of Mortal Kombat, and savior of Earthrealm. Recently, as the Outworld Civil War raged and a dangerous new weapon was revealed, Bo' Rai Cho sought to consult Lord Raiden to discuss strategy. So far his attempts to find his old friend have been unsuccesful.
+
+==Variationless==
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Lunging Fist
+| 1
+| High
+| 2.00%
+| 0.40%
+| 11
+| 1
+| 15
+| 2
+| 7
+| 16
+|-
+| Low Klaw
+| B+1
+| Low
+| 2.00%
+| 0.40%
+| 11
+| 3
+| 29
+| -6
+| 5
+| 14
+|-
+| Apep Punches
+| F+1
+| Mid
+| 10.99%
+| 2.40%
+| 8
+| 41
+| 16
+| -5
+| 48
+| 50
+|-
+| Knee Knocker
+| D+1
+| Mid
+| 2.00%
+| 0.40%
+| 7
+| 4
+| 16
+| -4
+| 9
+| 14
+|-
+| Spinning Strike
+| 2
+| Mid
+| 3.00%
+| 0.60%
+| 13
+| 1
+| 22
+| -3
+| 11
+| 15
+|-
+| Drunken Double Palm
+| B+2
+| Mid
+| 5.00%
+| 1.00%
+| 24
+| 5
+| 32
+| -6
+| 7
+| 29
+|-
+| Heavy Bo
+| F+2
+| High
+| 5.00%
+| 1.00%
+| 15
+| 4
+| 20
+| -3
+| 14
+| 20
+|-
+| Rising Pint
+| D+2
+| High
+| 14.00%
+| 2.80%
+| 7
+| 6
+| 38
+| -13
+| 23
+| 0
+|-
+| Side Kick
+| 3
+| High
+| 5.00%
+| 1.00%
+| 10
+| 1
+| 28
+| -3
+| 3
+| 13
+|-
+| Shin Split
+| B+3
+| Low
+| 5.00%
+| 1.00%
+| 23
+| 3
+| 23
+| -10
+| 5
+| 28
+|-
+| Leaping Kick
+| F+3
+| Overhead
+| 5.00%
+| 1.00%
+| 26
+| 2
+| -27
+| 0
+| 8
+| 29
+|-
+| *Cancel
+| Leaping Kick~BB/DD
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Knee Buckle
+| D+3
+| Low
+| 2.00%
+| 0.40%
+| 8
+| 3
+| 17
+| -4
+| 9
+| 16
+|-
+| Keg Kick
+| 4
+| High
+| 5.00%
+| 1.00%
+| 11
+| 4
+| 39
+| -22
+| 2
+| 26
+|-
+| Fat Flop
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 13
+| 2
+| 41
+| -12
+| 4
+| 0
+|-
+| Spinning Monkey
+| F+4
+| Overhead
+| 9.00%
+| 1.80%
+| 25
+| 3
+| 35
+| -7
+| 7
+| 0
+|-
+| Sliding Sandal
+| D+4
+| Low
+| 3.00%
+| 0.60%
+| 12
+| 2
+| 22
+| -8
+| 19
+| 19
+|-
+| Jump Front Punch
+| J+1
+| Overhead
+| 5.00%
+| 1.00%
+| 6
+| 8
+| 27
+| 2
+| 12
+| 0
+|-
+| Jump Back Punch
+| J+2
+| Overhead
+| 5.00%
+| 1.00
+| 11
+| 15
+| 27
+| 2
+| 22
+| 0
+|-
+| Jump Front Kick
+| J+3
+| Overhead
+| 7.00%
+| 1.40%
+| 8
+| 10
+| 27
+| -5
+| 48
+| 0
+|-
+| Jump Back Kick
+| J+4
+| Overhead
+| 7.00%
+| 1.40%
+| 7
+| 24
+| 27
+| -5
+| 48
+| 0
+|-
+| Jump Up Punch
+| NJP
+| Overhead
+| 7.00%
+| 1.40%
+| 8
+| 7
+| 28
+| -9
+| 30
+| 0
+|-
+| Jump Up Kick
+| NJK
+| Overhead
+| 7.00%
+| 1.40%
+| 8
+| 7
+| 28
+| -9
+| 50
+| 0
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 4
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+| Throw (Away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 4
+| 34
+|-
+| *Enhance
+| Throw~BL
+| N/A
+| 0.00%
+| 0.00%
+| 0
+| 0
+| 0
+| 0
+| 0
+| 0
+|-
+|}
+
+===Kombo===
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Staggering Strikes
+| 11
+| Mid 
+| 2.00%
+| 0.40%
+| 13
+| 2
+| 20
+| 2
+| 12
+| 17
+|-
+| Eye Gouge
+| 111
+| Mid
+| 5.00%
+| 1.00%
+| 21
+| 2
+| 30
+| -6
+| 0
+| 26
+|-
+| Hallow Pain
+| 12
+| Mid
+| 3.00%
+| 0.60%
+| 15
+| 2
+| 24
+| -5
+| 8
+| 17
+|-
+| Battle Punches
+| 121
+| Mid
+| 2.00%
+| 0.40%
+| 13
+| 4
+| 24
+| -7
+| 4
+| 17
+|-
+| Sloppy Shots
+| 1212
+| Mid
+| 7.75%
+| 1.60%
+| 15
+| 15
+| 38
+| -14
+| 4
+| 18
+|-
+| On The Rocks
+| B+12
+| Mid
+| 3.00%
+| 0.60%
+| 20
+| 6
+| 24
+| -4
+| 9
+| 26
+|-
+| Losing Balance
+| B+123
+| High
+| 3.00%
+| 0.60%
+| 16
+| 7
+| 24
+| -11
+| 14
+| 23
+|-
+| Krushing Grapes
+| B+1234
+| High
+| 7.00%
+| 1.40%
+| 6
+| 4
+| 35
+| -9
+| 3
+| 10
+|-
+| Sake Bomb
+| 21
+| Mid
+| 7.00%
+| 1.40%
+| 21
+| 6
+| 22
+| -12
+| 64
+| 27
+|-
+| Little Buzz
+| 24
+| Low
+| 3.00%
+| 0.60%
+| 20
+| 2
+| 29
+| -10
+| 3
+| 22
+|-
+| Drunken Legs
+| 244
+| Low
+| 5.00%
+| 1.00%
+| 18
+| 2
+| 34
+| -15
+| 2
+| 23
+|-
+| The Spins
+| B+23
+| Low
+| 3.00%
+| 0.30%
+| 13
+| 1
+| 31
+| -11
+| 2
+| 15
+|-
+| Seeing Double
+| B+233
+| Mid
+| 5.00%
+| 1.00%
+| 19
+| 2
+| 31
+| -12
+| 7
+| 26
+|-
+| Last Kall
+| B+234
+| Mid
+| 9.00%
+| 1.80%
+| 16
+| 4
+| 48
+| -11
+| 15
+| 20
+|-
+| Cock-Eyed
+| F+21
+| Mid
+| 5.00%
+| 1.00%
+| 18
+| 7
+| 38
+| -14
+| 10
+| 26
+|-
+| Tipsy
+| 34
+| Low
+| 3.00%
+| 0.60%
+| 16
+| 2
+| 30
+| -11
+| 4
+| 21
+|-
+| Bombed
+| 341
+| Overhead
+| 5.00%
+| 1.00%
+| 24
+| 5
+| 28
+| -12
+| 43
+| 29
+|-
+| High Tolerance
+| B+32
+| Mid
+| 3.00%
+| 0.60%
+| 16
+| 3
+| 29
+| -11
+| 4
+| 19
+|-
+| Twisting Flask
+| B+322
+| Mid
+| 5.00%
+| 1.00%
+| 16
+| 5
+| 26
+| -10
+| 41
+| 31
+|-
+| Topsy-Turvy
+| B+3~TH/1+3
+| Throw
+| 11.00%
+| 11.00%
+| 26
+| 3
+| 46
+| 0
+| 10
+| 0
+|-
+| Up Chuck
+| F+3~TH/1+3
+| Throw
+| 11.00%
+| 11.00%
+| 28
+| 3
+| 46
+| 0
+| 10
+| 0
+|-
+| Staggering Step
+| F+34
+| Overhead
+| 5.00%
+| 1.00%
+| 25
+| 3
+| 36
+| -8
+| 54
+| 35
+|-
+| Happy Hour
+| 41
+| Mid
+| 2.00%
+| 0.40%
+| 10
+| 2
+| 34
+| -15
+| 7
+| 12
+|-
+| Hangover
+| 413
+| Low
+| 2.00%
+| 0.40%
+| 15
+| 3
+| 32
+| -14
+| 7
+| 19
+|-
+| Dazed And Confused
+| 413~U+4
+| Mid
+| 5.00%
+| 1.00%
+| 16
+| 6
+| 49
+| -24
+| 57
+| 25
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Restand
+! style="font-weight: bold;" | Armor
+|-
+| Belly Dash
+| BF+4
+| Mid
+| 10.00%
+| 2.25
+| 10
+| 12
+| 39
+| -18
+| 0
+| 0
+| No
+| No
+|-
+| Bump N' Dump
+| BF+4+BL
+| Mid
+| 14.00%
+| 2.25%
+| 10
+| 12
+| 39
+| -15
+| 20
+| 0
+| No
+| Yes
+|-
+| Fart Cloud
+| DB+4
+| Mid
+| 4.00%
+| 1.50%
+| 33
+| 33
+| -19
+| 1
+| 109
+| 0
+| Yes
+| No
+|-
+| Crop Duster
+| DB+4+BL
+| Mid
+| 4.00%
+| 1.50%
+| 22
+| 241
+| -221
+| -2
+| 103
+| 0
+| Yes
+| No
+|-
+| Drunken Fist
+| DB+2
+| High
+| 13.74%
+| 1.38%
+| 16
+| 3
+| 45
+| -7
+| 7
+| 0
+| Yes
+| No
+|-
+| Fist Flurry
+| DB+2+BL
+| High
+| 17.29%
+| 1.38%
+| 16
+| 3
+| 45
+| -7
+| 7
+| 0
+| Yes
+| No
+|-
+| Tumble Kicks
+| DB+3
+| Overhead
+| 8.80%
+| 3.26%
+| 16
+| 27
+| 29
+| -11
+| 32
+| 0
+| No
+| No
+|-
+| Monkey Flips
+| DB+3+BL
+| Overhead
+| 13.31%
+| 4.89%
+| 16
+| 51
+| 28
+| -12
+| 31
+| 0
+| No
+| Yes
+|-
+| Sumo Stomp
+| DD+4
+| Unblockable
+| 10.00%
+| 10.00%
+| 30
+| 4
+| 21
+| N/A
+| 6
+| 0
+| No
+| No
+|-
+| Sumo Slam
+| DD+4+BL
+| Unblockable, OTG
+| 13.00%
+| 13.00%
+| 30
+| 4
+| 21
+| N/A
+| 16
+| 0
+| Yes
+| No
+|-
+| Drunk-Upuncture
+| SS+BL
+| Unblockable
+| 7.00%
+| 7.00%
+| 42
+| 16
+| 96
+| N/A
+| 57
+| 0
+| No
+| Yes
+|-
+|}
+
+==Drunken Master==
+ 
+Gains Spit Daze, Meditate, Drink and Drunk Levels that let him do new Attacks, Drink, Quick Drink and Chug increase his Drunk level. After he uses Drink, if he doesn't Drink again for 10 seconds he will enter a lengthy barf animation that leaves him very vulnerable
+
+===Drunk Level 0===
+
+====Basic====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+! style="font-weight: bold;" | Armor
+|-
+| Fat Flop
+| B+4
+| Low
+| 7.00%
+| 1.40%
+| 13
+| 2
+| 41
+| -12
+| 4
+| 0
+| No
+|-
+| *Meditate
+| Fat Flop~Hold D
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 57
+| 17
+| N/A
+| N/A
+| 57
+| No
+|-
+| **Keg Roll Away
+| Meditate~1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| Invul (29f)
+|-
+| **Tharm Strike
+| Meditate~2
+| Mid
+| 3.00%
+| 2.38%
+| 9
+| 4
+| 59
+| -23
+| 48
+| 29
+| No
+|-
+| **Krazy Legs
+| Meditate~3
+| Low
+| 7.76%
+| 2.76%
+| 13
+| 14
+| 31
+| -31
+| 61
+| 0
+
+| No
+|-
+| **Keg Roll Towards
+| Meditate~4
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| Invul (29f)
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| -8
+| 4
+| 34
+| No
+|-
+| *Quick Drink
+| Throw~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Throw (Away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| -8
+| 4
+| 34
+| No
+|-
+| *Quick Drink
+| Throw~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+|}
+
+====Kombo====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+|-
+| Topsy-Turvy
+| B+3~TH/1+3
+| Throw
+| 11.00%
+| 11.00%
+| 26
+| 3
+| 46
+| N/A
+| 10
+| 0
+|-
+| *Quick Drink
+| Topsy-Turvy~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+|-
+| Up Chuck
+| F+3~TH/1+3
+| Throw
+| 11.00%
+| 11.00%
+| 28
+| 3
+| 46
+| N/A
+| 10
+| 0
+|-
+| *Quick Drink
+| Up Chuck~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+|-
+|}
+
+====Special====
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+! style="font-weight: bold;" | Restand
+! style="font-weight: bold;" | Armor
+|-
+| Bump N' Dump
+| BF+4+BL
+| Mid
+| 14.00%
+| 2.25%
+| 10
+| 12
+| 39
+| -15
+| 20
+| 0
+| No
+| Yes
+|-
+| *Quick Drink
+| Bump N' Dump~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Fist Flurry
+| DB+2+BL
+| High
+| 17.29%
+| 1.38%
+| 16
+| 3
+| 45
+| -7
+| 7
+| 0
+| Yes
+| No
+|-
+| *Quick Drink
+| Fist Flurry~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Sumo Stomp
+| DD+4
+| Unblockable
+| 10.00%
+| 10.00%
+| 30
+| 4
+| 21
+| N/A
+| 6
+| 0
+| No
+| No
+|-
+| *Quick Drink
+| Sumo Stomp~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Sumo Slam
+| DD+4+BL
+| Unblockable, OTG
+| 13.00%
+| 13.00%
+| 30
+| 4
+| 21
+| N/A
+| 16
+| 0
+| Yes
+| No
+|-
+| *Quick Drink
+| Sumo Slam~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Spit Daze
+| DF+2
+| Mid
+| 8.00%
+| 2.00%
+| 11
+| 21
+| 17
+| -10
+| 12
+| 0
+| No
+| No
+|-
+| Loogie
+| DF+2+BL
+| Mid
+| 14.00%
+| 2.75%
+| 11
+| 21
+| 12
+| -5
+| 7
+| 0
+| No
+| No
+|-
+| Drink
+| DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Chug
+| DD+1+BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 45
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+|}
+
+===Drunk Level 1===
+
+====Kombo====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+|-
+| Rumble And Tumble
+| B+3~TH/1+3
+| Throw
+| 14.00%
+| 14.00%
+| 26
+| 2
+| 47
+| N/A
+| 10
+| 0
+|-
+| Roly-Poly
+| F+3~TH/1+3
+| Throw
+| 14.00%
+| 14.00%
+| 26
+| 2
+| 47
+| N/A
+| 10
+| 0
+|-
+|}
+
+====Special====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+! style="font-weight: bold;" | Restand
+! style="font-weight: bold;" | Armor
+|-
+| Meditate
+| DD+3
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 57
+| 17
+| N/A
+| N/A
+| 57
+| No
+| No
+|-
+| *Keg Roll Away
+| Meditate~1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| No
+| Invul (29f)
+|-
+| *Tharm Strike
+| Meditate~2
+| Mid
+| 3.00%
+| 2.38%
+| 9
+| 4
+| 59
+| -23
+| 48
+| 29
+| No
+| No
+|-
+| *Krazy Legs
+| Meditate~3
+| Low
+| 7.76%
+| 2.76%
+| 13
+| 14
+| 31
+| -31
+| 61
+| 0
+| No
+| No
+|-
+| *Keg Roll Towards
+| Meditate~4
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| No
+| Invul (29f)
+|-
+| Zen
+| DD+3+BL
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 57
+| 17
+| N/A
+| N/A
+| 57
+| No
+| Invul (1f)
+|-
+| *Keg Roll Away
+| Meditate~1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| No
+| Invul (29f)
+|-
+| *Tharm Strike
+| Zen~2
+| Mid
+| 3.00%
+| 2.38%
+| 9
+| 4
+| 59
+| -23
+| 48
+| 29
+| No
+| No
+|-
+| *Krazy Legs
+| Zen~3
+| Low
+| 7.76%
+| 2.76%
+| 13
+| 14
+| 31
+| -31
+| 61
+| 0
+| No
+| No
+|-
+| *Keg Roll Towards
+| Zen~4
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 28
+| N/A
+| N/A
+| 0
+| No
+| Invul (29f)
+|-
+| Head Dive
+| BF+3
+| Mid
+| 10.00%
+| 2.13%
+| 9
+| 15
+| 43
+| -22
+| 13
+| 0
+| No
+| No
+|-
+| Drunk-Peedo
+| BF+3+BL
+| Mid
+| 15.00%
+| 2.25%
+| 9
+| 15
+| 43
+| -22
+| 13
+| 0
+| No
+| Yes
+|-
+| Spinning Fists
+| DB+1
+| Mid
+| 7.00%
+| 2.76%
+| 13
+| 13
+| 73
+| -8
+| 0
+| 49
+| No
+| No
+|-
+| *Quick Drink
+| Spinning Fists~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+| Spinning Hammers
+| DB+1+BL
+| Mid
+| 9.00%
+| 3.00%
+| 13
+| 13
+| 73
+| -8
+| 0
+| 49
+| No
+| Yes
+|-
+| *Quick Drink
+| Spinning Hammers~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+| No
+|-
+|}
+
+===Drunk Level 2===
+
+====Special====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+! style="font-weight: bold;" | Armor
+|-
+| Sloppy Slap
+| DB+1
+| Mid
+| 10.08%
+| 4.26%
+| 13
+| 13
+| 78
+| -8
+| -5
+| 49
+| No
+|-
+| *Quick Drink
+| Sloppy Slap~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Sloppy Smack
+| DB+1+BL
+| Mid
+| 13.75%
+| 4.63%
+| 13
+| 13
+| 78
+| -8
+| -5
+| 49
+| Yes
+|-
+| *Quick Drink
+| Sloppy Smack~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Multi-Slap
+| DF+1
+| Mid
+| 9.13%
+| 0.78%
+| 8
+| 57
+| 48
+| -10
+| 22
+| 72
+| No
+|-
+| *Quick Drink
+| Multi-Slap~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Multi-Punch
+| DF+1+BL
+| Mid
+| 13.56%
+| 1.50%
+| 8
+| 57
+| 48
+| -10
+| 22
+| 72
+| Yes
+|-
+|  *Quick Drink
+| Multi-Punch~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+|}
+
+===Drunk Level 3===
+
+====Special====
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel 
+! style="font-weight: bold;" | Armor
+|-
+| Lunging Fist
+| DB+1
+| Mid
+| 14.41%
+| 5.76%
+| 13
+| 13
+| 78
+| -8
+| -5
+| 49
+| No
+|-
+| *Quick Drink
+| Luning Fist~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Lunging Hammer
+| DB+1+BL
+| Mid
+| 18.26%
+| 6.26%
+| 13
+| 13
+| 78
+| -8
+| -5
+| 49
+| Yes
+|-
+| *Quick Drink
+| Luning Fist~DD+1
+| N/A
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 53
+| N/A
+| N/A
+| 0
+| No
+|-
+| Vomit Spray
+| DF+2
+| Mid
+| 8.00%
+| 2.00%
+| 17
+| 31
+| 42
+| -13
+| 7
+| 0
+| No
+|-
+| Puke Spray
+| DF+2+BL
+| Mid
+| 15.00%
+| 2.88%
+| 12
+| 31
+| 32
+| -15
+| 5
+| 0
+| No
+|}
+
+==Dragon Breath==
+
+Gains Fire Spit, Up Fire Spit and Ground Blaze. All of these can be combined with Crop Duster (DB+4+BL) for additional damage
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Fire Spit
+| DF+2
+| High
+| 9.00%
+| 2.13%
+| 17
+| 19
+| 8
+| -4
+| 9
+| 0
+|-
+| Fire Breath
+| DF+2+BL
+| Mid
+| 10.00%
+| 2.25%
+| 29
+| 501
+| -487
+| 5
+| 26
+| 0
+|-
+| Up Fire Spit
+| DB+1
+| Mid
+| 10.00%
+| 2.25%
+| 14
+| 11
+| 14
+| -2
+| 49
+| 0
+|-
+| Up Fire Breath
+| DB+1+BL
+| Mid
+| 12.08
+| 3.75%
+| 16
+| 25
+| 28
+| -6
+| 62
+| 0
+|-
+| Ground Fire
+| DF+1
+| Unblockable
+| 7.50%
+| 7.50%
+| 57
+| 301
+| -302
+| N/A
+| N/A
+| 0
+|-
+| Ground Blaze
+| DF+1+BL
+| Unblockable
+| 21.40%
+| 16.40%
+| 51
+| 307
+| -293
+| N/A
+| 60
+| 0
+|-
+|}
+
+==Bartitsu==
+
+Gains Flying Kick and attacks that use his Kane
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Double Strike
+| B+1
+| Mid
+| 5.85%
+| 1.20%
+| 14
+| 17
+| 23
+| -6
+| 8
+| 31
+|-
+| Quick Stick
+| F+1
+| High
+| 3.00%
+| 0.60%
+| 11
+| 3
+| 26
+| -8
+| 10
+| 17
+|-
+| High Sticking
+| D+2
+| High
+| 14.00%
+| 2.80%
+| 7
+| 6
+| 38
+| -13
+| 23
+| 0
+|-
+| Low Strike
+| D+4
+| Low
+| 3.00%
+| 0.60%
+| 11
+| 3
+| 17
+| -9
+| 23
+| 16
+|-
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+|-
+| Good Times
+| B+14
+| Low
+| 3.00%
+| 0.60%
+| 16
+| 3
+| 30
+| -7 
+| 4
+| 24
+|-
+| Staff Dance
+| F+11
+| Low
+| 3.00%
+| 0.60%
+| 11
+| 4
+| 30
+| -18
+| 0
+| 15
+|-
+| Stick Tricks
+| F+112
+| Overhead
+| 7.00%
+| 1.40%
+| 21
+| 3
+| 36
+| -8
+| 6
+| 0
+|-
+| Keg Stand
+| F+21
+| Mid
+| 3.00%
+| 0.60%
+| 17
+| 3
+| 26
+| -8
+| 6
+| 23
+|-
+| Straight Up
+| F+212
+| Mid
+| 5.00%
+| 1.00%
+| 16
+| 5
+| 29
+| -13
+| 23
+| 23
+|-
+| Razzle Dazzle
+| B+3~TH/1+3
+| Throw
+| 14.00%
+| 14.00%
+| 26
+| 3
+| 46
+| N/A
+| 9
+| 0
+|-
+| The Hotness
+| F+3~TH/1+3
+| Throw
+| 14.00%
+| 14.00%
+| 28
+| 3
+| 46
+| N/A
+| 9
+| 0
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Command
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Damage
+! style="font-weight: bold;" | Block Damage
+! style="font-weight: bold;" | Start-Up
+! style="font-weight: bold;" | Active
+! style="font-weight: bold;" | Recover
+! style="font-weight: bold;" | Block Adv.
+! style="font-weight: bold;" | Hit Adv.
+! style="font-weight: bold;" | Cancel
+! style="font-weight: bold;" | Armor
+! style="font-weight: bold;" | Restand
+|-
+| Flying Kick
+| BF+4
+| Mid
+| 10.70%
+| 3.26%
+| 14
+| 9
+| 40
+| -8
+| 26
+| 0
+| No
+| No
+|-
+| Spinning Kane
+| DB+1
+| Mid
+| 9.56%
+| 5.52%
+| 17
+| 24
+| 17
+| -8
+| 19
+| 0
+| No
+| No
+|-
+| Spin And Slam
+| DB+1+BL
+| Mid
+| 13.21%
+| 7.40%
+| 14
+| 9
+| 40
+| -8
+| 26
+| 0
+| No
+| No
+|-
+| Kane Snag
+| DF+1
+| High
+| 5.00%
+| 1.25%
+| 18
+| 4
+| 35
+| -11
+| 9
+| 0
+| No
+| Yes
+|-
+| Snag'n'Bump
+| DF+1+BL
+| High
+| 14.00%
+| 1.25%
+| 18
+| 4
+| 35
+| -11
+| 20
+| 0
+| Yes
+| No
+|-
+| Kane Snap
+| DF+2
+| Mid
+| 9.00%
+| 2.13%
+| 21
+| 5
+| 40
+| -5
+| 5
+| 0
+| No
+| No
+|-
+| Kane Strike
+| DF+2+BL
+| Mid
+| 14.40%
+| 3.88%
+| 21
+| 24
+| 49
+| -2
+| 9
+| 0
+| Yes
+| No
+|-
+| Kane Flurry
+| DB+2
+| Mid
+| 10.94%
+| 1.38%
+| 13
+| 2
+| 43
+| -14
+| 4
+| 0
+| No
+| No
+|-
+| Kane Chaos
+| DB+2+BL
+| High
+| 14.12%
+| 1.38%
+| 13
+| 2
+| 43
+| -14
+| 56
+| 0
+| No
+| No
+|-
+| Low Kane
+| DF+3
+| Low
+| 11.00%
+| 0.60%
+| 24
+| 1
+| 31
+| -14
+| 13
+| 38
+| No
+| No
+|-
+| *Enhance
+| Low Kane~BL
+| N/A
+| 7.00%
+| 7.00%
+| 1
+| 0
+| 24
+| N/A
+| 24
+| 0
+| No
+| No
+|-
+|}
+
+==Finishing Moves==
+{| class="wikitable sortable"
+! style="font-weight: bold;" | Name
+! style="font-weight: bold;" | Sequence
+| style="font-weight: bold;" | Easy Input
+! style="font-weight: bold;" | Available Variations
+! style="font-weight: bold;" | Move Type
+! style="font-weight: bold;" | Requirements
+|-
+| Booze You Lose (Close)
+| DDBF+1
+| BL+Hold 1
+| All
+| Fatality
+| Winning
+|-
+| Bottoms Up (Close)
+| BFD+2
+| BL+Hold 2
+| All
+| Fatality
+| Winning
+|- 
+| Stage Fatality (Close)
+| BFBF+2
+| None
+| All
+| Fatality
+| Winning (Depends on the stage)
+|-
+| Fat Iron
+| TH/1+3
+| None
+| All
+| Brutality
+| Final hit must be: Throw (TH/1+3). Must Hold Down during final hit
+|-
+| Tubs Of Fun
+| BF+4
+| None
+| All
+| Brutality
+| Must perform Belly Bash or Flying Kick (BF+4) three times during the game. Final hit must be: Belly Bash or Flying Kick (BF+4)
+|-
+| Hot Foot
+| DF+1+BL
+| None
+| Dragon Breath
+| Brutality
+| Final hit must be: Ground Blaze (DF+1+BL)
+|-
+| Blowing Chunks
+| DF+2+BL
+| None
+| Drunken Master
+| Brutality
+| Must be at Level 3 Drunk. Final hit must be: Puke Spray (DF+2+BL)
+|-
+| Head On A Stick
+| B+3~TH/1+3
+| None
+| Bartitsu
+| Brutality
+| Final hit must be: Razzle Dazzle (B+3~TH/1+3ñ)
+|-
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

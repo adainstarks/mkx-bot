@@ -1,0 +1,8 @@
+{
+ "about": "CPU levels the runs do not record (mkx/analysis/context.py). The level holder's own log (data/copies/level_<pid>.out, matched to a slot through data/copies/watchdog.log) wins where it exists; these rules cover stretches whose logs were not kept, and back the logged ones up. tag is a glob on the run's tag; since/until are run stamps MMDD_HHMMSS.",
+ "rules": [
+  {"tag": "night19", "level": 19, "since": "1211_040000", "until": "1211_080000", "why": "copy 2 held at 19 by tools/ai_level_set.py, 04:08-07:55; its log was not kept (docs/HISTORY.md 12-11)"},
+  {"tag": "k1", "level": 19, "since": "1211_101700", "until": "1211_103400", "why": "both copies held at 19 (data/copies/level_23032.out, level_9548.out)"},
+  {"tag": "cpu19*", "level": 19, "since": "1211_162200", "why": "copy 3 held at 19 (data/copies/level_23384.out)"}
+ ]
+}

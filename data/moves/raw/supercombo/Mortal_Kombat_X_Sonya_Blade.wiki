@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Sonya Blade | revision 2026-01-01T11:01:34Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Sonya
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+General Sonya Blade has been through a lot since helping Raiden defeat the Netherrealm and Shinnok 25 years ago, including marriage to action hero Johnny Cage, with whom she had a daughter. But parenting was not Sonya's strong suit. Her commitment to her career and difficulty opening up emotionally led to their split five years ago. Now faced with possible renewed hostilities with Outworld, Sonya must confront her past by working with her estranged family.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Special Forces====
+
+
+
+====Covert Ops====
+
+
+
+====Demolition====
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

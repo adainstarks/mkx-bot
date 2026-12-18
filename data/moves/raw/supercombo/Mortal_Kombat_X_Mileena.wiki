@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Mileena | revision 2026-01-01T11:00:06Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Mileena
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Perceiving a lack of loyalty in his adopted daughter, Kitana, Shao Kahn ordered Shang Tsung to create a replacement, a daughter worthy of succeeding his rule. Shang Tsung fulfilled Shao Kahn's order by fusing Tarkatan DNA with genetic material stolen from Kitana to create a cloned hybrid: Mileena. Mileena is the best of both: bloodthirsty and vicious as a Tarkatan but possessing the Martial artistry and expertise of an Edenian. When Shao Kahn was killed by Raiden, Mileena took over as the ruler of Outworld. But when she refused to align Outworld with Earthrealm against Netherrealm attack, she was deposed. She now leads a rebellion against the usurper Kotal Kahn's regime.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+====Ravenous====
+Gains High/Low Pounce and additional biting attacks
+
+
+====Piercing	====
+Gains unique attacks utilizing her Sai
+
+
+
+====Ethereal====
+Gains the ability to Teleport forward, backwards, or in place
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

@@ -1,0 +1,6 @@
+#!/bin/bash
+# cw [VAR=value ...] CMD ...: run CMD with a clean environment (Wine 9 aborts with "free(): invalid pointer" under the
+# job's full environment on the compute nodes; a clean one works). Keeps the --nv libraries on the library path.
+exec env -i HOME="$HOME" USER="$USER" PATH=/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 LD_LIBRARY_PATH=/.singularity.d/libs:/nvx/lib \
+  ${DISPLAY:+DISPLAY=$DISPLAY} ${WINEPREFIX:+WINEPREFIX=$WINEPREFIX} WINEDEBUG=${WINEDEBUG:--all} \
+  ${XDG_RUNTIME_DIR:+XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR} "$@"

@@ -1,0 +1,18 @@
+<!-- Mortal Kombat X/Game Modes | revision 2023-05-26T20:47:07Z -->
+{{MKXHeader}}
+
+== Game Modes ==
+
+* '''Story''' - a series of scripted fights interspersed with cutscenes. You do not get to choose your character, but fight as a series of different characters throughout the story. Some CPU opponents in this mode are characters who are not playable anywhere else in the game, such as Sindel and Rain. 
+* '''Traditional Tower''' - standard one-player fighting game play. Fight 10 opponents in series; the second to last opponent is always [[Mortal Kombat X/Goro|Goro]] and the last opponent is always [[Mortal Kombat X/Shinnok|Shinnok]].
+* '''Test Your Luck''' - plays as ''Traditional Tower'' but with random modifiers applied to each fight.
+* '''Test Your Might''' - not actually a fighting game at all; on each round you must mash buttons until the outer circle on the display moves inside the smaller circle and then hit BL to break an object.
+* '''Player Match''' - standard local PvP.
+* '''Test Your Luck''' (2-player) - local PvP with random modifiers applied.
+* '''Kustom Kombat''' (2-player) - local PvP with your choice of modifiers applied.
+
+==Other Pagers==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

@@ -1,0 +1,11 @@
+Bootstrap: localimage
+From: /projects/was4g/mkx/headless/mkx-gs.sif
+
+%post
+    set -e
+    # Steam's Linux client on top of the gamescope image. Providers chosen up front so pacman does not pick
+    # NVIDIA's 32-bit userspace (the host's driver comes in through apptainer --nv).
+    pacman -Syu --noconfirm --needed ttf-dejavu vulkan-swrast lib32-vulkan-swrast lib32-mesa lib32-libglvnd \
+        lib32-vulkan-icd-loader steam xorg-xrandr zenity
+    pacman -Q steam
+    pacman -Scc --noconfirm

@@ -1,0 +1,65 @@
+<!-- Mortal Kombat X/Reptile | revision 2026-01-01T11:00:56Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Reptile
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Reptile's home realm of Zaterra was conquered and assimilated long ago by the Outworld Emperor Shao Kahn, leaving Reptile the sole survivor. Reptile has since served Outworld's rulers faithfully--biding his time until he can find a way to recreate his Raptor race. Reptile possesses many reptilian traits, which make him a formidable foe.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Noxious====
+Gains a persistent Noxious Cloud that inflicts unblockable damage
+
+
+
+====Deceptive====
+Gains various stages of Invisibility
+
+
+
+====Nimble====
+Gains the ability to increase speed and slow the opponent
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

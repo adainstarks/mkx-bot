@@ -1,0 +1,1759 @@
+<!-- Mortal Kombat X/Alien | revision 2026-01-01T10:51:42Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Alien
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+
+Alien is part of an invasive extraterrestrial species, The Xenomorphs, that are planning to colonize the realms they inhabit
+
+{{ ProConTable
+| pros=
+*'''Varied''': Each of Alien's Variations brings something new to the table that enhances its gameplan in their own way
+*'''Built-In Mixups''': Alien has a bunch of Overhead-Low Mixups built into parts of their move set
+*'''Range Game''': While not the fastest, Alien does sport some impresive size with some of its Normals
+*'''Strong Setplay''': Alien's setplay is among the strongest in the game
+*'''Creativity''': While it's not the most intuitive character, Alien allows out of the box thinking when it comes to its combos and gameplan
+| cons=
+*'''Unintuitive''': Alien is not a very easy character to pick up for newer players
+*'''Seen better times''': Alien has changed a lot since its release and now it's weaker than it once was, make sure to check if any old tech you find still holds up today
+*'''Meter Hungry''': To pull off anything close to what Alien could do in earlier days, Alien will now need to spend a lot more meter than before
+*'''Inconsistent Damage''': Alien's damage output can be all over the place, a lot of optimization is needed to pull off its strongest combos
+}}
+
+==Variationless==
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Command
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OHP
+|-
+| Straight Klaw
+| 1
+| High
+| 2.00%
+| 0.40%
+| 8
+| 3
+| 14
+| 1
+| 22
+| 15
+| Stagger
+|-
+| Tongue Snap
+| B1
+| High
+| 2.00%
+| 0.40%
+| 9
+| 6
+| 10
+| 2
+| 5
+| 16
+| None
+|-
+| Khomp
+| F1
+| Mid
+| 3.00%
+| 0.60%
+| 11
+| 4
+| 28
+| -4
+| 3
+| 23
+| None
+|-
+| Low Bite
+| D1
+| Mid
+| 2.00%
+| 0.40%
+| 7
+| 5
+| 11
+| -3
+| 14
+| 13
+| Stagger
+|-
+| Quick Strike
+| 2
+| High
+| 3.00%
+| 0.60%
+| 12
+| 2
+| 17
+| -3
+| 12
+| 19
+| Stagger
+|-
+| Xeno Strike
+| B2
+| OVH
+| 7.00%
+| 1.00%
+| 22
+| 3
+| 35
+| -10
+| 45
+| 0
+| Launch, SKD
+|-
+| Quick Scratch
+| F2
+| Mid
+| 5.00%
+| 1.00%
+| 12
+| 4
+| 23
+| -4
+| 12
+| 20
+| Stagger
+|-
+| Prime Smash
+| D2
+| High
+| 14.00%
+| 2.80%
+| 7
+| 5
+| 43
+| -20
+| 35
+| 0
+| Launch, SKD
+|-
+| High Sting
+| 3
+| High
+| 5.00%
+| 1.00%
+| 12
+| 2
+| 22
+| -1
+| 17
+| 23
+| Stagger
+|-
+| Low Kut
+| B3
+| Low
+| 5.00%
+| 1.00%
+| 18
+| 5
+| 26
+| -9
+| 5
+| 26
+| None
+|-
+| Tail Slap
+| F3
+| Mid
+| 5.00%
+| 1.00%
+| 21
+| 3
+| 28
+| -13
+| 4
+| 27
+| None
+|-
+| Side Swipe
+| D3
+| Low
+| 2.00%
+| 0.40%
+| 9
+| 2
+| 19
+| -5
+| 8
+| 15
+| None
+|-
+| Bladed Sting
+| U3
+| High
+| 5.00%
+| 1.00%
+| 9
+| 6
+| 14
+| -2
+| 19
+| 0
+| Stagger
+|-
+| Tail Strike
+| 4
+| High
+| 7.00%
+| 1.40%
+| 19
+| 2
+| 31
+| -10
+| 6
+| 29
+| None
+|-
+| Tail Sweep
+| B4
+| Low
+| 7.00%
+| 1.40%
+| 14
+| 2
+| 36
+| -15
+| 13
+| 0
+| HKD
+|-
+| Skull Slam
+| F4
+| OVH
+| 5.00%
+| 1.00%
+| 19
+| 2
+| 43
+| -17
+| 0
+| 31
+| None
+|-
+| Quick Sting
+| D4
+| Low
+| 3.00%
+| 0.60%
+| 11
+| 4
+| 19
+| -12
+| 18
+| 15
+| Stagger
+|-
+| Jump Front Punch
+| J1
+| OVH
+| 5.00%
+| 1.00%
+| 7
+| 2
+| 25
+| 2
+| 15
+| 31
+| Stagger
+|-
+| Jump Back Punch
+| J2
+| OVH
+| 5.00%
+| 1.00%
+| 6
+| 8
+| 25
+| 2
+| 24
+| 37
+| Stagger
+|-
+| Jump Front Kick
+| J3
+| OVH
+| 3.00-5.00-7.70%
+| 0.60-1.00%
+| 9
+| 20
+| 7
+| 1
+| 56
+| 46
+| Stagger, Launch, SKD
+|-
+| Jump Back Kick
+| J4
+| OVH
+| 7.00%
+| 1.40%
+| 13
+| 3
+| 25
+| -17
+| 52
+| 37
+| Launch, SKD
+|-
+| Jump Up Punch
+| NJP
+| OVH
+| 7.00%
+| 1.40%
+| 8
+| 5
+| 26
+| -7
+| 52
+| 0
+| Launch, SKD
+|-
+| Jump Up Kick
+| NJK
+| OVH
+| 7.00%
+| 1.40%
+| 8
+| 5
+| 26
+| -4
+| 36
+| 0
+| SKD
+|-
+| Throw (Towards)
+| F+TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 0
+| 34
+| HKD
+|-
+| *Enhance
+| Throw~BL
+| Throw
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+| Stagger
+|-
+| Throw (away)
+| TH/1+3
+| Throw
+| 12.00%
+| 2.00%
+| 10
+| 2
+| 24
+| 0
+| 0
+| 34
+| HKD
+|-
+| *Enhance
+| Throw~BL
+| Throw
+| 0.00%
+| 0.00%
+| 1
+| 0
+| 0
+| 0
+| 0
+| 0
+| Stagger
+|-
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Command
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OHP
+|-
+| Ambush
+| 11
+| Mid
+| 2.00%
+| 0.40%
+| 12
+| 2
+| 18
+| -2
+| 19
+| 20
+| Stagger
+|-
+| Overpowered
+| 112
+| Mid
+| 3.00%
+| 0.60%
+| 12
+| 2
+| 29
+| -3
+| 19
+| 17
+| Launch, HKD
+|-
+| Mutilating Humans
+| 12
+| Low
+| 3.00%
+| 0.60%
+| 12
+| 2
+| 28
+| -12
+| 9
+| 19
+| None
+|-
+| Silent Stalker
+| 123
+| Mid 
+| 7.00%
+| 1.40%
+| 18
+| 3
+| 30
+| -5
+| 31
+| 0
+| HKD
+|-
+| Here Kitty, Kitty
+| B11
+| Mid
+| 3.00%
+| 0.60%
+| 16
+| 3
+| 26
+| -6
+| 12
+| 23
+| Stagger
+|-
+| Lucky Star
+| B113
+| Low
+| 7.75%
+| 1.60%
+| 11
+| 22
+| 37
+| -11
+| 10
+| 25
+| Stagger, SKD
+|- 
+| Narcissus
+| B11~U4
+| Mid
+| 7.00%
+| 1.40%
+| 13
+| 3
+| 24
+| -14
+| 56
+| 0
+| Launch, SKD
+|-
+| Bug Hunt
+| F13
+| Mid
+| 5.00%
+| 1.00%
+| 16
+| 1
+| 30
+| -7
+| 8
+| 24
+| None
+|-
+| Zeta II
+| F134
+| Low
+| 7.00%
+| 1.40%
+| 21
+| 1
+| 34
+| -9
+| 36
+| 32
+| Launch, SKD
+|-
+| Special Orders
+| 21
+| Mid
+| 2.00%
+| 0.40%
+| 15
+| 2
+| 38
+| -12
+| -4
+| 24
+| None
+|-
+| Kane's Son
+| 214
+| Mid, Low 
+| 11.65%
+| 2.40%
+| 11
+| 21
+| 39
+| -14
+| 8
+| 25
+| Stagger, HKD
+|-
+| Warning Beacon
+| F23
+| Mid
+| 3.00%
+| 0.60%
+| 21
+| 3
+| 28
+| -3
+| 10
+| 31
+| Stagger
+|-
+| S.O.S
+| F23434
+| Mid, DAC
+| 3.00%
+| 0.60%
+| 12
+| 28
+| 28
+| -14
+| 4
+| 51
+| None
+|-
+| Break Quarantine
+| 33
+| Mid
+| 3.00%
+| 0.60
+| 15
+| 3
+| 19
+| -9
+| 19
+| 24
+| Stagger
+|-
+| Hyperspeed
+| 333
+| Mid
+| 7.00%
+| 1.40%
+| 15
+| 6
+| 22
+| -7
+| 29
+| 0
+| SKD
+|-
+| Doomed
+| B34
+| Low
+| 7.00%
+| 1.40%
+| 21
+| 4
+| 27
+| -13
+| 18
+| 0
+| HKD
+|-
+| Embryo Implant
+| F34
+| OVH
+| 7.00%
+| 1.40%
+| 13
+| 3
+| 27
+| -12
+| 22
+| 0
+| HKD
+|-
+|}
+
+===Special Moves===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OSUP
+! style="font-weight: thin;" | OHP
+|-
+| Tail Flip
+| BF4
+| OVH
+| 7.00%
+| 1.88%
+| 20
+| 2
+| 31
+| -10
+| 21
+| 0
+| None
+| HKD
+|- style="font-style: thin; color: yellow;"
+| Tail Slam
+| BF4+BL
+| OVH
+| 7.00%
+| 1.88%
+| 20
+| 2
+| 31
+| -28
+| 57
+| 0
+| None
+| Launch, SKD
+|-
+| Air Tail Flip
+| j.BF4
+| OVH
+| 7.00%
+| 1.88%
+| 18
+| 2
+| 31
+| -10
+| 21
+| 0
+| None
+| HKD
+|- style="font-style: thin; color: yellow;"
+| Air Tail Slam
+| j.BF4+BL
+| OVH
+| 7.00%
+| 1.88%
+| 18
+| 2
+| 31
+| -28
+| 57
+| 0
+| None
+| Launch, SKD
+|-
+| Xeno Strike
+| DF3
+| Mid
+| 10.00%
+| 1.25%
+| 11
+| 10
+| 19
+| -17
+| 14
+| 0
+| None
+| HKD
+|- style="font-style: thin; color: yellow;"
+| Xeno Pounce
+| DF3+BL
+| Mid
+| 12.00%
+| 1.25%
+| 11
+| 10
+| 19
+| -17
+| 8
+| 0
+| Armour
+| HKD
+|-
+| Tail Snag
+| DB3
+| Low
+| 7.00%
+| 1.88%
+| 14
+| 3
+| 30
+| -15
+| 14
+| 0
+| None
+| HKD
+|- style="font-style: thin; color: yellow;"
+| Tail Grab
+| DB3+BL
+| Low
+| 10.40%
+| 1.50%
+| 14
+| 3
+| 30
+| -15
+| 18
+| 0
+| Armour
+| HKD
+|-
+| Low Krawl
+| BF1
+| Mid
+| 5.00%
+| 1.63%
+| 9
+| 16
+| 16
+| -17
+| 3
+| 0
+| None
+| Sideswitch
+|- style="font-style: thin; color: yellow;"
+| Quick Dash
+| BF1+BL
+| Mid
+| 7.00%
+| 1.88%
+| 9
+| 16
+| 16
+| -17
+| 3
+| 49
+| None
+| Restand, Sideswitch
+|- style="font-style: thin; color: cyan;"
+| Survival
+| SS+BL
+| Mid
+| 7.00%
+| 3.75%
+| 14
+| 9
+| 33
+| -1
+| 13
+| 0
+| Armour
+| AB, HKD
+|-
+|}
+
+==Tarkatan==
+
+Gains Chop Chop, Blade Spin, Taratan Rush and normals that gain range with Alien's Tarkatan Blades
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OHP
+|-
+| Cross Swipe
+| 2
+| High
+| 3.00%
+| 0.60%
+| 9
+| 3
+| 17
+| 2
+| 11
+| 18
+| Stagger
+|-
+| Blade Krush
+| B2
+| Overhead
+| 7.00%
+| 1.40%
+| 21
+| 3
+| 54
+| -10
+| 47
+| 0
+| Launch, SKD
+|-
+| Jump Front Punch
+| J1
+| OVH
+| 5.00%
+| 1.00%
+| 7
+| 2
+| 25
+| 2
+| 15
+| 31
+| Stagger
+|-
+| Jump Up Punch
+| NJP
+| OVH
+| 7.00%
+| 1.40%
+| 8
+| 5
+| 26
+| -7
+| 52
+| 0
+| Launch, SKD
+|-
+|}
+
+===Kombo===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+|-
+| Deadly Splinters
+| 21
+| Mid
+| 3.00%
+| 6.00%
+| 15
+| 3
+| 31
+| -6
+| 2
+| 24
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style-"font-weight: thin;" | OSUP
+! style="font-weight: thin;" | OHP
+|-
+| Tarkatan Rush
+| BF2
+| Mid
+| 2.00%
+| 1.25%
+| 15
+| 3
+| 40
+| -15
+| 9
+| 24
+| None
+| None
+|- 
+| *Straight Slice
+| BF2~1
+| Mid
+| 2.00%
+| 1.25%
+| 13
+| 7
+| 36
+| -20
+| 15
+| 46
+| None
+| Stagger
+|-
+| *Painful Slam
+| BF2~12
+| OVH
+| 4.00%
+| 1.50%
+| 24
+| 3
+| 35
+| -20
+| 10
+| 0
+| None
+| HKD
+|-
+| *Blade Sweep
+| BF2~14
+| Low
+| 4.00%
+| 1.50%
+| 20
+| 2
+| 27
+| -11
+| 22
+| 0
+| None
+| HKD
+|-
+| *Nail And Impale
+| BF2~1~TH
+| High
+| 7.00%
+| 1.50%
+| 14
+| 2
+| 31
+| -25
+| 6
+| 88
+| None
+| SKD
+|- style="font-weight: thin; color: yellow;"
+| *Enhance
+| BF2~1~TH~BL
+| N/A
+| 0.90%
+| 0.00%
+| 1
+| 0
+| 27
+| N/A
+| -27
+| 0
+| None
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| Tarkatan Fury
+| BF2+BL
+| Mid
+| 3.00%
+| 1.38%
+| 15
+| 3
+| 40
+| -15
+| 9
+| 24
+| Armour
+| None
+|- style="font-weight: thin; color: yellow;"
+| *Straight Slice
+| BF2+BL~1
+| Mid
+| 3.00%
+| 1.38%
+| 13
+| 7
+| 36
+| -20
+| 15
+| 46
+| Delay
+| Stagger
+|- style="font-weight: thin; color: yellow;"
+| *Painful Slam
+| BF2+BL~12
+| OVH
+| 5.00%
+| 1.63
+| 24
+| 3
+| 35
+| -20
+| 10
+| 0
+| Delay
+| HKD
+|- style="font-weight: thin; color: yellow;"
+| *Blade Sweep
+| BF2+BL~14
+| Low
+| 5.00%
+| 1.63%
+| 20
+| 2
+| 27
+| -11
+| 22
+| 0
+| Delay
+| HKD
+|- style="font-weight: thin; color: yellow;"
+| *Nail And Impale
+| BF2+BL~1~TH
+| High
+| 7.00%
+| 1.50%
+| 14
+| 2
+| 31
+| -25
+| 6
+| 88
+| Delay
+| SKD
+|- style="font-weight: thin; color: yellow;"
+| *Enhance
+| BF2+BL~1~TH~BL
+| N/A
+| 0.90%
+| 0.00%
+| 1
+| 0
+| 27
+| N/A
+| -27
+| 0
+| None
+| Launch, SKD
+|-
+| Chop Chop
+| DB1
+| Mid
+| 8.20%
+| 1.23%
+| 14
+| 55
+| 36
+| -15
+| 43
+| 0
+| None
+| SKD
+|- style="font-weight: thin; color: yellow;"
+| Chop Chop Shop
+| DB1+BL
+| Mid
+| 11.20%
+| 1.13%
+| 14
+| 55
+| 36
+| -11
+| 41
+| 0
+| Armour
+| HKD
+|- style="font-weight: thin; color: yellow;"
+| Away Chop Chop Shop
+| DB1+BL~B
+| Mid
+| 11.20%
+| 1.13%
+| 14
+| 55
+| 36
+| -11
+| 41
+| 0
+| Armour
+| HKD
+|-
+| Blade Spin
+| DB2
+| High
+| 8.56%
+| 4.14%
+| 9
+| 35
+| 32
+| -13
+| 14
+| 0
+| None
+| HKD
+|- style="font-weight: thin; color: yellow;"
+| Spinner
+| DB2+BL
+| High
+| 8.56%
+| 4.14%
+| 9
+| 34
+| 35
+| -20
+| 56
+| 0
+| None
+| Launch, SKD
+|-
+|}
+
+==Acidic==
+
+Gains Exo Sting, Acid Blood, and enhanced U+3 & D+4, all of which deal poison damage
+
+===Basic===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OHP
+|-
+| Sizzle Strike
+| U3
+| High
+| 7.50%
+| 1.00%
+| 9
+| 6
+| 14
+| -2
+| 19
+| 0
+| Stagger, DOT
+|-
+| Corrosive Sting
+| D4
+| Low
+| 4.00%
+| 0.60%
+| 12
+| 4
+| 19
+| -12
+| 20
+| 18
+| Stagger, DOT
+|-
+|}
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OSUP
+! style="font-weight: thin;" | OHP
+|-
+| Exo Sting
+| DB2
+| Mid
+| 8.00%
+| 1.38%
+| 16
+| 73
+| -47
+| -8
+| 6
+| 0
+| None
+| DOT
+|-
+| Close Exo Sting
+| DB2~B
+| Mid
+| 8.00%
+| 1.38%
+| 16
+| 73
+| -47
+| -8
+| 6
+| 0
+| None
+| DOT
+|-
+| Far Exo Sting
+| DB2~F
+| Mid
+| 8.00%
+| 1.38%
+| 16
+| 73
+| -47
+| -8
+| 6
+| 0
+| None
+| DOT
+|- style="font-weight: thin; color: yellow;"
+| Exo Splash
+| DB2+BL
+| Mid
+| 15.30%
+| 2.76%
+| 18
+| 102
+| -50
+| 1
+| 13
+| 0
+| None
+| Stagger, DOT
+|-
+| Air Exo Sting
+| j.DB2
+| Mid
+| 8.00%
+| 1.38%
+| 20
+| 80
+| -41
+| -21
+| 7
+| 0
+| None
+| DOT
+|- style="font-weight: thin; color: yellow;"
+| Air Exo Splash
+| j.DB2+BL
+| Mid
+| 15.40%
+| 2.76
+| 12
+| 91
+| -46
+| -16
+| 6
+| 0
+| None
+| DOT
+|-
+| Acid Blood
+| DB4
+| Mid
+| 13.00%
+| 7.25
+| 17
+| 322
+| -296
+| -8
+| 1
+| 0
+| Self Damage (3.00%)
+| Restand, DOT, Trap
+|- style="font-weight: thin; color: yellow;"
+| Erosive Blood
+| DB4+BL
+| Mid
+| 17.00%
+| 7.75%
+| 18
+| 345
+| -301
+| -8
+| 8
+| 0
+| Self Damage (3.00%)
+| Restand, DOT, Trap
+|}
+
+===Passive Abilities===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+! style="font-weight: thin;" | Ability
+|-
+| Acid Damage
+| Automatic
+| Whenever any of Acidic's Normals and Specials hit the opponent, they will start dealing [https://glossary.infil.net/?t=Damage%20Over%20Time Damage Over Time] for 180f. D4 deals 1.00%, U3 deals 2.50%, DB2 deals 5.00%, DB2+BL deals 9.60% and DB4/DB4+BL deal 11.00%
+|-
+| Acid Puddles
+| Automatic
+| DB4 and DB4+BL place Acid Puddles on when performed, these act as [https://glossary.infil.net/?t=Trap Traps] that inflic Acid Damage if the opponent is standing in them, the trap is active for 300f and deal 5% damage
+|-
+|}
+
+==Konjurer==
+
+Gains Ovomorph and Drone Drop
+
+===Special===
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Command
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Damage
+! style="font-weight: thin;" | Block Damage
+! style="font-weight: thin;" | Start-Up
+! style="font-weight: thin;" | Active
+! style="font-weight: thin;" | Recover
+! style="font-weight: thin;" | Block Adv.
+! style="font-weight: thin;" | Hit Adv.
+! style="font-weight: thin;" | Cancel
+! style="font-weight: thin;" | OHP
+|-
+| Ovomorph
+| DB1
+| Mid
+| 3.00%
+| 1.38%
+| 59
+| 701
+| -708
+| N/A
+| N/A
+| 0
+| Trap
+|-
+| *Facehugger
+| DB1~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|-
+| Close Ovomorph
+| DB1~B
+| Mid
+| 3.00%
+| 1.38%
+| 59
+| 701
+| -708
+| N/A
+| N/A
+| 0
+| Trap
+|-
+| *Facehugger
+| DB1~B~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|-
+| Far Ovomorph
+| DB1~F
+| Mid
+| 3.00%
+| 1.38%
+| 59
+| 701
+| -708
+| N/A
+| N/A
+| 0
+| Trap
+|-
+| *Facehugger
+| DB1~F~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|- style="font-weight: thin; color: yellow;"
+| Advanced Ovomorph
+| DB1+BL
+| Mid
+| 3.00%
+| 1.38%
+| 55
+| 701
+| -716
+| N/A
+| N/A
+| 0
+| Trap
+|- style="font-weight: thin; color: yellow;"
+| *Facehugger
+| DB1+BL~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|- style="font-weight: thin; color: yellow;"
+| Close Advanced Ovomorph
+| DB1+BL~B
+| Mid
+| 3.00%
+| 1.38%
+| 55
+| 701
+| -716
+| N/A
+| N/A
+| 0
+| Trap
+|- style="font-weight: thin; color: yellow;"
+| *Facehugger
+| DB1+BL~B~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|- style="font-weight: thin; color: yellow;"
+| Far Advanced Ovomorph
+| DB1+BL~F
+| Mid
+| 3.00%
+| 1.38%
+| 55
+| 701
+| -716
+| N/A
+| N/A
+| 0
+| Trap
+|- style="font-weight: thin; color: yellow;"
+| *Facehugger
+| DB1+BL~F~DB1
+| Mid 
+| 3.00%
+| 1.38%
+| 53
+| 39
+| -47
+| N/A
+| N/A
+| 0
+| Stun
+|-
+| Drone Drop
+| DB4
+| OVH
+| 7.00%
+| 1.88%
+| 29
+| 5
+| 26
+| -4
+| 27
+| 0
+| HKD
+|-
+| Close Drone Drop
+| DB4~B
+| OVH
+| 7.00%
+| 1.88%
+| 29
+| 5
+| 26
+| -4
+| 27
+| 0
+| HKD
+|-
+| Far Drone Drop
+| DB4~F
+| OVH
+| 7.00%
+| 1.88%
+| 29
+| 5
+| 26
+| -4
+| 27
+| 0
+| HKD
+|- style="font-weight: thin; color: yellow;"
+| Drone Slam
+| DB4+BL
+| OVH
+| 10.00%
+| 2.25%
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| *Delay
+| DB[4]+BL
+| OVH
+| 10.00%
+| 2.25
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| Close Drone Slam
+| DB4+BL~B
+| OVH
+| 10.00%
+| 2.25%
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| *Delay
+| DB[4]+BL~B
+| OCH
+| 10.00%
+| 2.25
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| Far Drone Slam
+| DB4+BL~F
+| OVH
+| 10.00%
+| 2.25%
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|- style="font-weight: thin; color: yellow;"
+| *Delay
+| DB[4]+BL~F
+| OVH
+| 10.00%
+| 2.25
+| 29
+| 5
+| 26
+| -4
+| 38
+| 0
+| Launch, SKD
+|-
+|}
+
+==Finishing Moves==
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Sequence
+| style="font-weight: thin;" | Easy Input
+! style="font-weight: thin;" | Available Variations
+! style="font-weight: thin;" | Move Type
+! style="font-weight: thin;" | Requirements
+|-
+| Killer Queen (Close)
+| DDBF+3
+| BL+Hold 1
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Deadly Hybrid (Mid)
+| BFDF+1
+| BL+Hold 2
+| All
+| Fatality
+| Winning (Anywhere)
+|-
+| Stage Fatality (Close)
+| DDD+3
+| None
+| All
+| Fatality
+| Winning (depends on the stage)
+|-
+| Slash And Bash
+| DB+3+BL
+| None
+| All
+| Brutality
+| Final hit must be: Tail Grab (DB+3+BL)
+|-
+| Little Head
+| TH/1+3
+| None
+| All
+| Brutality
+| Final hit must be: Throw (TH/1+3). Must Hold Foward during final hit.
+|-
+| Acid Burn
+| (Air) DB+2
+| None
+| Acidic
+| Brutality
+| Final hit must either be: Air Exo Sting (Air DB+2) or Air Exo Splash (Air DB+2+BL)
+|-
+| Alien Baby
+| DB+1
+| None
+| Konjurer
+| Brutality
+| Must hit with Facehugger (DB+1) atleast once in round one. Final hit must be either: Ovomorph (DB+1) or Facehugger (Ovomorph~DB+1)
+|-
+| The Slicer
+| DB+1
+| None
+| Tarkatan
+| Brutality
+| Final hit must be either: Chop Chop (DB+1) or Chop Chop Shop (DB+1+BL)
+|-
+|}
+
+==Notable Players==
+
+{| class="wikitable sortable"
+! style="font-weight: thin;" | Name
+! style="font-weight: thin;" | Variation
+! style="font-weight: thin;" | Description
+|-
+| [https://twitter.com/Domo_Zilla?t=4Q7UYbJmYtHiMQ4sh5aEnQ&s=09 Zilla]
+| Konjurer
+| Zilla is an Alien (Konjurer) main known for his great combos and setplay, he is still active in MKX as of July 2023 and most of his sets can be found in [https://youtube.com/@DestroyerFGC DestroyerFGC's Youtube Channel]
+|-
+| [https://youtube.com/@HoneyBeeCMNDR HoneyBeeCMNDR]
+| Tarkatan, Acidic
+| HoneyBee was an Alien main best known for his Tarkatan and Acidic gameplay, he is no longer active in MKX and most of his sets can be found in his Youtube Channel (linked in the name)
+|-
+| [https://youtube.com/@SonicFox5000 SonicFox]
+| Acidic
+| SonicFox is an Alien (Acidic) main known for their setplay, neutral and combos, they are still active in MKX and a lot of their sets can be found on Youtube, posted by numerous people including themselves in their Youtube Channel (linked in the name)
+|-
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

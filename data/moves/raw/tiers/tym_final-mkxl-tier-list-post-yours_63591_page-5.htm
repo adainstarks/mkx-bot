@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>429 Too Many Requests</title></head>
+<body style="font-family: sans-serif; max-width: 40em; margin: 2em auto; padding: 0 1em; line-height: 1.5">
+<h1>Too many requests</h1>
+<p>Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the performance of the Wayback Machine.</p>
+<p>We recognize this might be a false positive designation, that you might be a normal human and browser just trying to use our service. We apologize if that is the case.</p>
+<p>Please know we are actively working to provide better service to humans and block high-volume robotic traffic that is overloading our systems. We wish that was an easier task.</p>
+<p id="rl-email" data-why="H2">Please email info@archive.org with your OS/Browser and external IP address and the code H2 if you would like us to look into this further.</p>
+<div id="rl-ref" hidden>
+<p>If you would like us to look into this further, please email info@archive.org with your OS/Browser and this reference:</p>
+<p><code id="rl-ref-line" style="overflow-wrap: anywhere"></code></p>
+</div>
+
+<script>
+(function () {
+  if (!window.fetch) return;
+  fetch('/__wb/rl-ref', {credentials: 'same-origin', cache: 'no-store'}).then(function (r) {
+    return r.ok ? r.text() : '';
+  }).then(function (ref) {
+    ref = ref.trim();
+    if (!ref || ref.length > 300) return;
+    var why = document.getElementById('rl-email').getAttribute('data-why') || '';
+    if (/^[A-Z][0-9]{1,2}$/.test(why)) ref += ' \u00b7 ' + why;
+    document.getElementById('rl-ref-line').textContent = ref;
+    document.getElementById('rl-email').hidden = true;
+    document.getElementById('rl-ref').hidden = false;
+  }).catch(function () {});
+})();
+</script>
+</body></html>

@@ -1,0 +1,63 @@
+<!-- Mortal Kombat X/Kenshi | revision 2026-01-01T10:58:25Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Kenshi
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+The swordsman Takahashi Kenshi spent his early adulthood searching the world for worthy opponents. When the sorcerer Shang Tsung duped him into retrieving the enchanted sword Sento from the Well of Souls, the result left Kenshi sightless. Humbled but with a new sense of purpose, Kenshi vowed to rid the realms of despicable creatures like Shang. He served. Earthrealm admirably in its conflict with Netherrealm. In his post-war travels he met and fell in love with a young Thai-American woman. Eventually Kenshi's wanderlust returned and he departed. Years later he learned the woman had been murdered-leaving their eight-year-old son in Kenshi's care. The boy's mother's murder led Kenshi to entrust his son to Hanzo Hasashi, the former Scorpion, to raise as a warrior. Kenshi promised Hanzo he would return one day to reclaim Takeda. Together father and son would hunt down the. boy's mother's murderer. Meanwhile Kenshi continues his itinerant ways, occasionally helping out his friend General Blade as a consultant to the Special Forces.
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Kenjutsu====
+Gains Telekinetic Push, Slam, and Toss
+
+
+
+====Balanced====
+Gains the ability to project images of himself to attack
+
+
+
+====Possessed====
+Gains the ability to summon Demons from his shattered blade
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

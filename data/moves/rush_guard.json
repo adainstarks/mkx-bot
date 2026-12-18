@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "built": "2026-12-16 10:23 UTC",
+  "runs": 6383,
+  "rule": "pressed hit >= 0.6 and >= 2x won, held blocked >= 0.6, n pressed >= 30, n held >= 10",
+  "source": "Hamilton rush_press.py over online runs since 12-05 + the 6000 newest copy runs"
+ },
+ "char_cagejr_a": {
+  "7e3a6cdd": {
+   "func": "pFuncFlyKickEX",
+   "until": 42,
+   "pressed": 377,
+   "hit": 0.963,
+   "won": 0.005,
+   "held": 23,
+   "held_blocked": 0.739
+  },
+  "7e7d4bd8": {
+   "func": "attack1away",
+   "until": 17,
+   "pressed": 229,
+   "hit": 0.991,
+   "won": 0.004,
+   "held": 47,
+   "held_blocked": 0.936
+  }
+ },
+ "char_kenshijr_a": {
+  "05197b28": {
+   "func": "attack3down",
+   "until": 15,
+   "pressed": 156,
+   "hit": 0.878,
+   "won": 0.103,
+   "held": 569,
+   "held_blocked": 0.931
+  },
+  "b996ab1b": {
+   "func": "pFuncSwordRecall",
+   "until": 10,
+   "pressed": 42,
+   "hit": 0.786,
+   "won": 0.214,
+   "held": 270,
+   "held_blocked": 0.604
+  }
+ },
+ "char_scorpion_a": {
+  "dde88898": {
+   "func": "pFuncTeleport",
+   "until": 26,
+   "pressed": 1084,
+   "hit": 0.926,
+   "won": 0.072,
+   "held": 149,
+   "held_blocked": 0.805
+  },
+  "3ba8192f": {
+   "func": "pFuncTeleportEX",
+   "until": 46,
+   "pressed": 584,
+   "hit": 0.966,
+   "won": 0.033,
+   "held": 97,
+   "held_blocked": 0.701
+  }
+ },
+ "char_goro_a": {
+  "d7d051b2": {
+   "func": "pFuncBladeLowEX",
+   "until": 18,
+   "pressed": 154,
+   "hit": 0.961,
+   "won": 0.039,
+   "held": 126,
+   "held_blocked": 0.984
+  }
+ },
+ "char_kunglao_a": {
+  "8e453175": {
+   "func": "pFuncSupermove",
+   "until": 46,
+   "pressed": 46,
+   "hit": 0.957,
+   "won": 0.022,
+   "held": 19,
+   "held_blocked": 1.0
+  }
+ },
+ "char_ladybug_a": {
+  "05197b28": {
+   "func": "attack3down",
+   "until": 14,
+   "pressed": 96,
+   "hit": 0.906,
+   "won": 0.01,
+   "held": 1024,
+   "held_blocked": 0.905
+  },
+  "a855ac4e": {
+   "func": "attack1down",
+   "until": 13,
+   "pressed": 47,
+   "hit": 0.979,
+   "won": 0.0,
+   "held": 955,
+   "held_blocked": 0.76
+  }
+ },
+ "char_kano_a": {
+  "fab1accd": {
+   "func": "pFuncBallEX",
+   "until": 33,
+   "pressed": 31,
+   "hit": 0.613,
+   "won": 0.0,
+   "held": 220,
+   "held_blocked": 0.8
+  }
+ },
+ "char_mileena_a": {
+  "97340d77": {
+   "func": "pFuncRollEX",
+   "until": 42,
+   "pressed": 86,
+   "hit": 0.907,
+   "won": 0.012,
+   "held": 10,
+   "held_blocked": 0.6
+  }
+ },
+ "char_jaxjr_a": {
+  "b3498112": {
+   "func": "pFuncMachineGun",
+   "until": 52,
+   "pressed": 482,
+   "hit": 0.722,
+   "won": 0.278,
+   "held": 279,
+   "held_blocked": 0.914
+  }
+ }
+}

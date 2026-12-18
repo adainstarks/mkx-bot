@@ -1,0 +1,66 @@
+<!-- Mortal Kombat X/Predator | revision 2026-01-01T11:00:18Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Predator
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+The Predator is not here to rule us. He does not wish to destroy the realms. He and others of his alien race merely fight--and kill--for sport and honor. There is much kombat in Earthrealm. Shao Kahn and then Shinnok thought themselves konquerers. They were defeated. The Predator will not be. The humans, Outworlders and Netherrealm demons will fall to his superior.weapons, tactics and strength. Their skins will make fine trophies.
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Hish-qu-ten====
+Gains Plasma Shot and Plasma Caster
+
+
+
+====Warrior====
+Gains Yautja Strike, Dread Slam, and Self-Detonate
+
+
+
+====Hunter====
+Gains Medi-Kit and Snag
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+=External links=
+*[https://www.avpcentral.com/predator-lore Predator Lore] at Alien vs. Predator Central
+
+
+{{MKXFooter}}

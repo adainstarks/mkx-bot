@@ -1,0 +1,10 @@
+{
+  "_doc": "Hits measured in the labs, for multi-hit moves the recordings do not cover (block_measured.json has no 'last' for them). 'hits': each contact's offset in ticks from the move's start (the first blockstun row, as block_measured.json counts); 'last' as in block_measured.json: from this offset on a contact is the move's last one, before it the bot keeps its guard up. Read by attack_props.more_hits only with attack_props.LAB_HITS on (train.py --exact-lab-hits on). 12-15 Bo' Rai Cho lab (tools/borai_lab.py block, P2 on the second pad, Hellfire Scorpion blocking standing at a gap of 110): the exact punish let go of block after the first punch of f+1 and the first kick of Tumble Kicks and ate the rest (punish lab 6 of 6 and 6 of 6; since 12-12 the copies' exact punishes against Bo' Rai Cho's f+1 lost 99% of 620).",
+  "boraichodlc": {
+    "0": {
+      "97765": {"name": "attack1towards", "hits": [7, 25, 32, 39], "last": 36},
+      "eccdc": {"name": "pFuncTumbleKicks", "hits": [20, 44], "last": 32},
+      "093a3": {"name": "pFuncTumbleKicksEX", "hits": [20, 44, 66], "last": 55}
+    }
+  }
+}

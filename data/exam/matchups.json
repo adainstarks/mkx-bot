@@ -1,0 +1,12 @@
+{
+ "name": "all28",
+ "about": "12-07: the per-matchup check (tools/train_copies.py --exam-every, tools/analysis/exam_report.py). Every matchup the Hellfire bot has trained against in 10 or more runs with a known variation (runs to 12-07 05:40), at the run's AI level (Very Hard by default). Johnny Cage, Kenshi, Leatherface, Quan Chi and Tanya were last played 12-04: none of their decisions are left in the learner's buffer. Triborg's Cyber Sub-Zero (char_triborg_a:4) loads only when the opponent before it is another fighter (12-07: after Triborg Sektor it kept Sektor), so it comes after Jason.",
+ "opponents": [
+  "char_kitana_a:2", "char_kitana_a:1", "char_ermac_a:2", "char_sonya_a:1", "char_aztec_a:2",
+  "char_liukang_a:2", "char_predator_a:3", "char_kunglao_a:1", "char_jaxjr_a:2", "char_scorpion_a:2",
+  "char_subzero_a:3", "char_goro_a:1", "char_jason_a:2", "char_jason_a:1", "char_triborg_a:4",
+  "char_triborg_a:3", "char_triborg_a:1", "char_tremor_a:3", "char_raiden_a:1", "char_nomad_a:1",
+  "char_reptile_a:2", "char_ladybug_a:2", "char_shinnok_a:3", "char_johnnycage_a:1", "char_kenshi_a:2",
+  "char_leatherface_a:1", "char_quanchi_a:1", "char_tanyadlc_a:2"
+ ]
+}

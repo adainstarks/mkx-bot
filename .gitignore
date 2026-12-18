@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+.venv/
+
+# data: only the small tables the code reads are in git. Bot training runs,
+# raw match recordings, recorded human and online-opponent play and the models
+# trained on other players' data stay local.
+data/*
+!data/moves/
+!data/ab/
+data/ab/*
+!data/ab/v2r_1216.json
+!data/exam/
+!data/analysis/
+data/analysis/*
+!data/analysis/exclude.txt
+!data/analysis/levels.json
+!data/online_meter.json
+!data/online_breaks.json
+!data/stale_moves.json
+runs/
+
+# weights: only the final networks and the small models the code loads by
+# default are in git (tracked files stay tracked); A/B snapshots and the
+# learners' rolling latest/init copies stay local
+weights/**/ab_*.npz
+weights/**/latest.npz
+weights/**/init.npz
+weights/**/pc_*.npz
+weights/hellfire_h6a/
+
+# Ghidra output (the query lists stay)
+hamilton/decompile_*.txt
+
+*.pt
+*.onnx
+
+shots/
+.session_token
+STOP_LEARNER
+STOP
+STOP_RECORD
+speed.txt
+STOP_SPEED
+
+# local notes, not part of the project
+CLAUDE.md

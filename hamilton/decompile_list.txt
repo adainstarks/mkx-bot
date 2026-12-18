@@ -1,0 +1,36 @@
+# Functions to decompile after the first analysis (names as the PDB gives them)
+# --- debug jump / straight to Practice
+JumpToDebugStart
+CheckJumpToGameModeForArtToolSession
+_CheckJumpToGameModeForArtToolSession
+FG_GAME_INFO::IsDebugStartupMode
+GAME_INFO::IsDebugStartupMode
+FG_GAME_INFO::GetStartupScript
+FG_GAME_INFO::SetGameMode
+FG_GAME_INFO::GetGameModeString
+FG_GAME_INFO::SetGameState
+FG_GAME_INFO::GameInitPreLoad
+FG_GAME_INFO::LoadFightEngine
+MK10ArtToolSession::*
+ArtToolSession::*
+SetupFight
+StartFightEngineLoad
+InitPracticeMode
+GetPracticeInfo
+PRACTICE_INFO::AcceptAIEnemyType
+PRACTICE_INFO::AcceptSettings
+PRACTICE_INFO::InitializeDroneType
+ExecuteMKScriptFunc
+ScriptNameHash
+MKScript::GetFunctionIndex
+LoadScript
+SetLoadSaveFor_DSM_Condition
+# --- intro movie
+MKMoviePlayer::*
+mk_is_movie_playing
+# --- frame limiter (for the native DLL)
+HVS_FrameStall
+# --- rollback save states
+RollbackSerializer::*
+RollbackSystem::*
+GetRollbackSystem

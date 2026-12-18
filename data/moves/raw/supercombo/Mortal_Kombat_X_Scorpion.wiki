@@ -1,0 +1,65 @@
+<!-- Mortal Kombat X/Scorpion | revision 2026-01-01T11:01:08Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Scorpion
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Hanzo Hasashi was a member of the Shirai-Ryu assassin clan until they and his family were killed by Sub-Zero of the rival Lin Kuei clan. Hanzo's soul was claimed by the Netherrealm sorcerer Quan Chi, who resurrected him as the revenant Scorpion and gave him the chance to avenge his family's deaths. Full of rage and hellfire, Scorpion fights alongside Quan Chi in Netherrealm invasion of Earthrealm.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Inferno====
+Gains the ability to summon a Demonic Minion
+
+
+
+====Ninjutsu====
+Gains unique attacks utilizing Dual Swords
+
+
+
+====Hellfire====
+Gains the Fire Ball, Hell Fire, and Flame Aura
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

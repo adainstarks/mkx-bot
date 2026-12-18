@@ -1,0 +1,16 @@
+{
+ "about": "Per opponent, the farthest gap from which the bot may START each listed move; from that gap on PolicyBot.zoner_range_mask rules it out (mkx/zoner_range.py). Kitana: from the 12-06 worstmm runs vs Very Hard Kitana 16:00-21:15 (41,143 decisions in 134 runs): from these gaps on her fan hit the bot first in 12-43% of the picks and each lost 2.4-9.1% life net (642 picks, -3,486% life in all); just inside them the same moves broke even or won. 'slots': the copies on which train.py --zoner-range auto (the default) turns it on, read at each block start, so an A/B is switched here without restarting a copy; never online or in a takeover.",
+ "slots": [3],
+ "limits": {
+  "char_kitana_a": {
+   "b+3,2,f+2": 300,
+   "b+3,2": 275,
+   "b+1,2,1": 250,
+   "b+1,2": 250,
+   "b+1,2~aura": 250,
+   "R_aura_b12": 250,
+   "R_123": 250,
+   "R_aura_21_open": 250
+  }
+ }
+}

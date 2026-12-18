@@ -1,0 +1,63 @@
+<!-- Mortal Kombat X/Kung Lao | revision 2026-01-01T10:59:13Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Kung Lao
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Kung Lao trained with the Shaolin Monks to become one of Earthrealm's most skilled defenders. But his immaturity and impetuousness prevented him from being taken as seriously as his friend Liu Kang. Despite Lao's shortcomings, he was able to defeat both Shang Tsung and Quan Chi in Mortal Kombat. But his life was cut short when Shao Kahn brutally murdered him. In death, Kung Lao's soul was collected by Quan Chi, who used it to create an evil "revenant" version of Kung Lao. He now serves Quan Chi and the Netherrealm.
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Hat Trick====
+Gains the ability to place Hat Traps that can be recalled
+
+
+
+====Tempest====
+Gains an Orbiting Hat Shield for offense and defense
+
+
+
+====Buzz Saw====
+Gains multiple Hat Grinder Special Attacks
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

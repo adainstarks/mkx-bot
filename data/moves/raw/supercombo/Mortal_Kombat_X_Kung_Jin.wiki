@@ -1,0 +1,61 @@
+<!-- Mortal Kombat X/Kung Jin | revision 2026-01-01T10:59:25Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Kung Jin
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Kung Jin is the younger cousin of the Earthrealm hero Kung Lao. When Kung Lao was killed in the war against Outworld, Kung's family's fortunes took a turn for the worse. He journeyed to the U.S. and became a thief. An encounter with Raiden changed Jin's outlook, and he joined the Shaolin Monks. Now a member of Johnny Cage's secret Special Forces offshoot; Jin's streetwise past gives him extra insight into the minds and motivations of those who would harm Earthrealm.
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Shaolin====
+Gains Chakram based Normal and Special Attacks
+
+
+====Ancestral====
+Gains the ability to empower arrows with ancestral spirits
+
+
+
+====Bojutsu====
+Gains unique Staff based Special Attacks
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

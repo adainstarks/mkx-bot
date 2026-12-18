@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Liu Kang | revision 2026-01-01T10:59:53Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Liu Kang
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Liu Kang was Earthrealm's champion, winner of two straight Mortal Kombat tournaments. Under Raiden's tutelage, Liu Kang defeated both Shang Tsung and Shao Kahn, becoming a legend throughout the realms. But when Shao Kahn's Outworld forces invaded Earthrealm, Liu Kang split with Raiden over how to respond. During a disagreement between them, Liu Kang was accidentally killed. His soul was collected by Quan Chi, who used it to create an evil "revenant" version of Liu Kang. He now serves Quan Chi and the Netherrealm.
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Dualist====
+
+
+
+====Flame Fist====
+
+
+
+====Dragon's Fire====
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

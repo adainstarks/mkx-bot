@@ -1,0 +1,48 @@
+<!-- Mortal Kombat X/Tier List | revision 2023-05-27T00:28:32Z -->
+{{MKXHeader}}
+
+DISCLAIMER: '''THIS PAGE IS UNDER CONSTRUCTION, YOU CAN HELP BUILD IT BY BECOMING AN EDITOR AND ADDING MORE TIER LISTS NEW AND OLD TO IT, DO NOT USE THIS AS A RELIABLE SOURCE OF INFORMATION UNTIL THIS DISCLAIMER IS REMOVED'''
+
+==Modern==
+
+This section is for newer Tier Lists made since the final update in Mid-2020, the creation dates for these Tier Lists will be mentioned alongside other info about their creators
+
+Tweedy's Final MKX Tier List made in the 1st of December 2022, [https://www.youtube.com/@TweedyMK Tweedy] is an American player known as one of the best Triborg (Smoke) and Kenshi (Possessed) players of all time. His most famous MKX sets can cell be found on youtube, a lot of which have been posted by [https://www.youtube.com/@DestroyerFGC DestroyerFGC]
+
+Link to [https://youtu.be/si5Diu6p1Hk Tweddy's Tier List video] and the [https://tiermaker.com/create/mortal-kombat-xl-tier-list-332918 Tier List he used]
+
+[[File:Tweedy MKX Tier List.png|800px|frameless|border]]
+
+==Legacy==
+
+This section is for Tier Lists that have become outdated since their creation, they are kept her for people to take a look into how the MKX meta used to be like before the final update in Mid-2020
+
+This is the Mortal Kombat X Tier List as studied by YOMI Gaming. It is an interactive tier list meaning if you click a character's image, it will take you directly to its page. It is a outdated as of April 2023.
+
+http://testyourmight.com/threads/new-mkx-tier-list-presented-by-team-yomi-12-03-15.57326/
+
+{| border="1"
+|+ Mortal Kombat X Tier List
+! Tier !! Character(s)
+|-
+! S
+| [[Image:cell_cageJr.png|link=Mortal Kombat X/Cassie_Cage]][[Image:cell_kungLao.png|link=Mortal Kombat X/Kung Lao]][[Image:cell_predator.png|link=Mortal Kombat X/Predator]][[Image:cell_quanChi.png|link=Mortal Kombat X/Quan Chi]][[Image:cell_shinnok.png|link=Mortal Kombat X/Shinnok]][[Image:cell_tanyaDLC.png|link=Mortal Kombat X/Tanya]][[Image:cell_tremor.png|link=Mortal Kombat X/Tremor]]
+|-
+! A+
+| [[Image:cell_ladyBug.png|link=Mortal Kombat X/D'Vorah]][[Image:cell_nomad.png|link=Mortal Kombat X/Erron Black]][[Image:cell_jax.png|link=Mortal Kombat X/Jax]][[Image:cell_johnnyCage.png|link=Mortal Kombat X/Johnny Cage]][[Image:cell_aztec.png|link=Mortal Kombat X/Kotal Kahn]][[Image:cell_kungLaoJr.png|link=Mortal Kombat X/Kung Jin]][[Image:cell_liuKang.png|link=Mortal Kombat X/Liu Kang]][[Image:cell_reptile.png|link=Mortal Kombat X/Reptile]][[Image:cell_sonya.png|link=Mortal Kombat X/Sonya Blade]][[Image:cell_subzero.png|link=Mortal Kombat X/Sub-Zero]][[Image:cell_kenshiJr.png|link=Mortal Kombat X/Takeda]]
+|-
+! A
+| [[Image:cell_masterMale.png|link=Mortal Kombat X/Ferra Torr]][[Image:cell_jaxJr.png|link=Mortal Kombat X/Jacqui Briggs]][[Image:cell_kano.png|link=Mortal Kombat X/Kano]][[Image:cell_kitana.png|link=Mortal Kombat X/Kitana]][[Image:cell_raiden.png|link=Mortal Kombat X/Raiden]][[Image:cell_scorpion.png|link=Mortal Kombat X/Scorpion]]
+|-
+! B
+| [[Image:cell_ermac.png|link=Mortal Kombat X/Ermac]][[Image:cell_goro.png|link=Mortal Kombat X/Goro]][[Image:cell_kenshi.png|link=Mortal Kombat X/Kenshi]][[Image:cell_mileena.png|link=Mortal Kombat X/Mileena]]
+|-
+! C
+| [[Image:cell_jason.png|link=Mortal Kombat X/Jason]]
+|}
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

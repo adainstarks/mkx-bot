@@ -1,0 +1,84 @@
+<!-- Mortal Kombat X/Stages | revision 2023-05-27T00:27:50Z -->
+{{MKXHeader}}
+
+== Stages ==
+
+Here is a list of all the stages in Mortal Kombat XL in alphabetical order
+
+Dead Woods 1, Earthrealm
+
+[[File:Dead Woods 1.png|800px|frameless|border]]
+
+Dead Woods 2, Earthrealm
+
+[[File:Dead Woods 2.png|800px|frameless|border]]
+
+Destroyed City 1, Earthrealm
+
+[[File:Destroyed City 1.png|800px|frameless|border]]
+
+Destroyed City 2, Earthrealm
+
+[[File:Destroyed City 2.png|800px|frameless|border]]
+
+Emperor's Courtyard, Outworld
+
+[[File:Emperor's Courtyard.png|800px|frameless|border]]
+
+Jinsei Chamber 1, Earthrealm
+
+[[File:Jinsei Chamber 1.png|800px|frameless|border]]
+
+Jinsei Chamber 2, Earthrealm
+
+[[File:Jinsei Chamber 2.png|800px|frameless|border]]
+
+Krossroads, Netherrealm (Studios)
+
+[[File:Krossroads.png|340px|frameless|border]]
+
+Kuatan Jungle, Outworld
+
+[[File:Kuatan Jungle.png|800px|frameless|border]]
+
+Lin Kuei Temple, Earthrealm
+
+[[File:Lin Kuei Temple.png|800px|frameless|border]]
+
+Outworld Marketplace
+
+[[File:Outworld Marketplace.png|800px|frameless|border]]
+
+Quan Chi's Fortress
+
+[[File:Quan Chi's Fortress.png|800px|frameless|border]]
+
+Refugee Kamp, Earthrealm
+
+[[File:Refugee Kamp.png|800px|frameless|border]]
+
+Sky Temple 1, Earthrealm
+
+[[File:Sky Temple 1.png|800px|frameless|border]]
+
+Sky Temple 2, Earthrealm
+
+[[File:Sky Temple 2.png|800px|frameless|border]]
+
+The Kove, Outworld
+
+[[File:The Kove.png|800px|frameless|border]]
+
+The Pit, Earthrealm (i had to use the MK9 Pit cause the MKX Pit didn't work for some reason)
+
+[[File:The Pit.jpg|800px|frameless|border]]
+
+Training Room, Earthrealm
+
+[[File:Training Room.png|800px|frameless|border]]
+
+==Other pages==
+
+{{MKXFooter}}
+
+[[Category: Mortal Kombat X]]

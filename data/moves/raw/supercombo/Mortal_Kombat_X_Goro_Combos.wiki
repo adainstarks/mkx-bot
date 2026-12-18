@@ -1,0 +1,82 @@
+<!-- Mortal Kombat X/Goro/Combos | revision 2026-02-01T21:52:13Z -->
+
+== Combo Theory ==
+
+=== Starting Combos ===
+
+
+==== Grounded Starters ====
+
+As Goro doesn't tend to deal high damage, he prefers to keep combos short, safe, meterless & easily confirmable. Moves like Punch Walk (BF4), Close Ground Fire (Tigrar DB4) & Fang Spin (Dragon DB2) are safe blockstring enders that he can choose to enhance to turn them into a launchers if he confirms his strings properly. Most of Goro's strings are easily confirmable given how long and/or safe they are, the only moves that will require you to practice confirms with are B12 due to the mindgame between B121 (plus on block gapless knockdown) & B12U2 (plus on block launcher with a gap), F214 as the hit reaction may mess with some combo routes, and B3 as it is a single hit move that is unsafe on block
+
+* Off of D1 & D3 on block he can mix the opponent by either using Punch Walk (Mid), Fang Spin (Mid) or Shokan Grab (DBF3, Mid Throw) to mix the opponent, the former two are safe on block even when enhanced
+
+* Close Ground Fire also has the advantage of being a Low, meaning he can use it to mix the opponent alongside his S21 & S3D3 strings that hit Overhead. On top of that it recovers quickly enough for him to link into a D1 or D3 in the corner for a meterless juggle
+
+* F4 can start combos in the corner, with the correct timing you can link into a D1 or D3 after it then inmidiately cancel into a special
+
+* Due to its slowness and high damage scaling, it is not recommended to use B2 as a combo starter
+
+
+==== Airborne Starters ====
+
+Goro's jump punches aren't anything to write home about as they have an average amount of range and frame advantage, what matters is his jump kicks, both J3 & J4 have a lot of range and really good advantage, the problem is that comboing from them midscreen is very inconsistent. It's recommended to use a fast normal or special after them to end the combo, such as F3 or Chest Lunge (Kuatan BF2), or he might as well just Run after them and pressure as the hit reaction will put the opponent too far away to really do much, in the corner though the possibilities really open up
+
+
+==== Anti-Air Starters ====
+
+Goro's best anti-airs are U1/U2, S2 and B12U2
+
+* U1/U2 has a high vertical and anti-crossup hitbox, but doing them is tough since the attack buttons need to be input during Goro's prejump frames, and they also have really high damage scaling so it is not recommended to use any meter in the ensuing combo
+
+* S2 has similar frame data to U1/U2 and lower scaling so they will have similar combo routes with more damage, the difference comes in with the hitbox, as it has longer horizontal reach but less vertical reach and loses any anti-crossup properties, so it is best to use it in ranges where U1/U2 and B12 would be awkward to use
+
+* B12U2 is his most rewarding anti-air, but is hard to time due to B12's hitbox and frame data, so it is best to use against people who are jumping in at around mid distance
+
+Other esoteric anti-airs he has are B2, B3, Instant J1, EX Stomp (DU+BL) and Chest Lunge
+
+
+=== Extending Combos ===
+
+Goro doesn't have much in the way of meterless launchers, so to turn his combo into a long juggle he will need to either rely on his anti-airs and launching normals/strings or spend meter on EX Punch Walk, EX Close Ground Fire and EX Fang Spin
+
+* U1/U2 sends the opponent high up if it hits when they're airborne, allowing Goro to combo into some of his slower specials
+
+* B12U2 is his best meterless launcher as it keeps the opponent close to him, is easily confirmable and leads to some of his highest damage routes, it is also used in anti-air routes as an extender
+
+* B2 is a slow but plus on block Mid launcher, the hit reaction limits combo possibilities midscreen but it is great as combo fodder in certain routes or even as a pressure option if Goro has conditioned his opponent enough
+
+* S3D3 is a two hit string that can be linked out of in the corner, the second hit comes out in only 4 frames so it's also really good for breaking Armour, its hit reaction and damage also makes it a suitable combo ender in juggles that have really high gravity levels
+
+* During high juggles, F3 recovers quickly enough to link into other normals after it, adding a lot of damage to the route
+
+* Neutral Jump Punch has a really good hitbox and startup speed so certain routes will use it as an extender or fodder after moves like EX Punch Walk
+
+* Low Fang (Dragon BF2) has enough recovery to extend juggles if done quickly after a launching move like F214, allowing Goro to link into D1 after it
+
+* Dragon Breath (Tigrar BF2) can also be used to extend juggles the same way Low Fang can, but it is harder to land as it has significantly higher startup, so it's recommended to use it after really high launches like with EX Ground Fire or after an anti-air
+
+* EX Punch Walk is great to use as either a juggle starter or extender as it deals good damage and the last hit launches really high even when the juggle has high gravity levels, the only problem is that it may drop out during said juggles as it only restands the opponent on the second to last hit
+
+* EX Fang Spin is a more damaging juggle starter than EX Punch Walk, but isn't as great of an extender due to the final hit's reaction, so use it only after the intial normal/string that starts the combo
+
+* EX Ground Fire launches really high, so it can be used both as a reset tool or to set up some of Goro's slower normals for the juggle
+
+Goro will generally use D1, S121, S21, S3, B12 and F21 to fill up or end his juggles
+
+
+=== Ending Combos ===
+
+Goro will typically want to end all of his juggles with Shokan Grab as it does high damage, has good hit advantage and provides an easy Hard Knockdown so the opponent can't roll away, but there's a few other enders he can use in slightly more niche situations
+
+* Stomp can hit OTG and thus be used to end a juggle when Goro is either too far away to continue or wants to bait the opponent into doing a tech roll into it
+
+* Punch Walk and Fang Spin are the grounded combo enders of choice as they deal good damage and leave the opponent at a good distance after them
+
+* EX Shokan Grab deals 5% damage guaranteed in any combo regardless of the damage scaling, but it is typically used to end rounds as the oki after it is worse than the meterless version (this entry does not apply to the Dragon Fangs variation)
+
+* Chest Lunge is Goro's only sideswitch ender and the best ender to use after a jump kick, it can also be used to apply fullscreen pressure afterwards with his Quake (Kuatan DD4) special
+
+* Both Dragon Breath and Ground Fire can be used as meaties after a juggle to provide Goro with plenty of frame advantage and better combos off of the latter
+
+== Meterless Combos ==

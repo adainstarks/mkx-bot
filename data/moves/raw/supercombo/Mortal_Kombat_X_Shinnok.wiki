@@ -1,0 +1,62 @@
+<!-- Mortal Kombat X/Shinnok | revision 2026-01-01T11:01:20Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Shinnok
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Millennia ago, a battle raged in Earthrealm between Raiden, God of Thunder and Earthrealm's Protector, and Shinnok, a renegade Elder God who sought to konquer all of reality. Raiden was victorious, and he and Shinnok's fellow Elder Gods imprisoned him in the Netherrealm. Twenty-five years ago, Shinnok escaped his bonds and attacked an Earthrealm weakened from war with Outworld. Raiden and his fellow Earthrealm god Fujin were able to imprison Shinnok in his own Amulet. But there are other forces who seek to possess Shinnok's makeshift prison and use it as a source of power. Forces less than friendly to Earthrealm…
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Necromancer====
+
+
+
+====Impostor====
+
+
+
+====Bone Shaper====
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

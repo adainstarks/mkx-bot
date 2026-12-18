@@ -1,0 +1,252 @@
+{
+ "made": "2026-12-17 06:07 UTC",
+ "runs": "121[4567]_*_h*_s*",
+ "since": "1214_0000",
+ "min_tele": 8,
+ "min_guard": 5,
+ "margin": 0.015,
+ "moves": [
+  {
+   "opp": "char_ermac_a",
+   "func": "pFuncHoverFlyAir",
+   "tele_n": 54,
+   "tele_out": 0.833,
+   "tele_pick": -0.0637,
+   "tele_rate": -0.0541,
+   "guard_n": 88,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_tanyadlc_a",
+   "func": "pFuncOverheadFlipEX",
+   "tele_n": 12,
+   "tele_out": 1.0,
+   "tele_pick": -0.0187,
+   "tele_rate": -0.0148,
+   "guard_n": 24,
+   "guard_pick": 0.1333,
+   "guard_rate": 0.0383
+  },
+  {
+   "opp": "char_kenshijr_a",
+   "func": "pFuncSwordRecall",
+   "tele_n": 12,
+   "tele_out": 0.167,
+   "tele_pick": -0.054,
+   "tele_rate": -0.0301,
+   "guard_n": 47,
+   "guard_pick": 0.0156,
+   "guard_rate": 0.0165
+  },
+  {
+   "opp": "char_aztec_a",
+   "func": "pFuncSupermove",
+   "tele_n": 10,
+   "tele_out": 1.0,
+   "tele_pick": -0.1374,
+   "tele_rate": -0.0248,
+   "guard_n": 6,
+   "guard_pick": 0.0083,
+   "guard_rate": 0.0186
+  },
+  {
+   "opp": "char_kunglao_a",
+   "func": "pFuncHatOrbit",
+   "tele_n": 10,
+   "tele_out": 0.7,
+   "tele_pick": -0.178,
+   "tele_rate": -0.0305,
+   "guard_n": 40,
+   "guard_pick": 0.0015,
+   "guard_rate": 0.0112
+  },
+  {
+   "opp": "char_tanyadlc_a",
+   "func": "pFuncOverheadFlip",
+   "tele_n": 10,
+   "tele_out": 1.0,
+   "tele_pick": -0.022,
+   "tele_rate": -0.0157,
+   "guard_n": 10,
+   "guard_pick": 0.0443,
+   "guard_rate": 0.0259
+  },
+  {
+   "opp": "char_mastermale_a",
+   "func": "attack2away",
+   "tele_n": 69,
+   "tele_out": 0.522,
+   "tele_pick": -0.0466,
+   "tele_rate": -0.0251,
+   "guard_n": 202,
+   "guard_pick": 0.0032,
+   "guard_rate": 0.0133
+  },
+  {
+   "opp": "char_kenshijr_a",
+   "func": "attack4down",
+   "tele_n": 22,
+   "tele_out": 0.955,
+   "tele_pick": -0.21,
+   "tele_rate": -0.0393,
+   "guard_n": 86,
+   "guard_pick": -0.0006,
+   "guard_rate": -0.0029
+  },
+  {
+   "opp": "char_kunglaojr_a",
+   "func": "pFuncActivateIceArrow",
+   "tele_n": 48,
+   "tele_out": 0.521,
+   "tele_pick": -0.0575,
+   "tele_rate": -0.0349,
+   "guard_n": 36,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_subzero_a",
+   "func": "pFuncIceCloneEX",
+   "tele_n": 29,
+   "tele_out": 0.897,
+   "tele_pick": -0.1302,
+   "tele_rate": -0.0348,
+   "guard_n": 59,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_liukang_a",
+   "func": "pFuncSolarEnergy",
+   "tele_n": 10,
+   "tele_out": 0.8,
+   "tele_pick": -0.1478,
+   "tele_rate": -0.0299,
+   "guard_n": 5,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_kunglaojr_a",
+   "func": "pFuncActivateFireArrow",
+   "tele_n": 41,
+   "tele_out": 0.439,
+   "tele_pick": -0.0452,
+   "tele_rate": -0.0289,
+   "guard_n": 35,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_predator_a",
+   "func": "attack3",
+   "tele_n": 9,
+   "tele_out": 1.0,
+   "tele_pick": -0.2104,
+   "tele_rate": -0.0288,
+   "guard_n": 21,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_kunglaojr_a",
+   "func": "pFuncActivateLightningArrow",
+   "tele_n": 43,
+   "tele_out": 0.442,
+   "tele_pick": -0.0399,
+   "tele_rate": -0.0279,
+   "guard_n": 45,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_sonya_a",
+   "func": "pFuncDroneSummon",
+   "tele_n": 13,
+   "tele_out": 0.923,
+   "tele_pick": -0.0551,
+   "tele_rate": -0.0272,
+   "guard_n": 106,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_mastermale_a",
+   "func": "pFuncSupermove",
+   "tele_n": 137,
+   "tele_out": 1.0,
+   "tele_pick": -0.0057,
+   "tele_rate": -0.005,
+   "guard_n": 593,
+   "guard_pick": 0.0064,
+   "guard_rate": 0.0154
+  },
+  {
+   "opp": "char_tanyadlc_a",
+   "func": "attack3down",
+   "tele_n": 8,
+   "tele_out": 0.625,
+   "tele_pick": -0.0293,
+   "tele_rate": -0.0196,
+   "guard_n": 18,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_jaxjr_a",
+   "func": "pFuncMachineGun",
+   "tele_n": 431,
+   "tele_out": 0.165,
+   "tele_pick": -0.0554,
+   "tele_rate": -0.0462,
+   "guard_n": 1375,
+   "guard_pick": -0.0055,
+   "guard_rate": -0.0266
+  },
+  {
+   "opp": "char_boraichodlc_a",
+   "func": "pFuncDrink",
+   "tele_n": 11,
+   "tele_out": 1.0,
+   "tele_pick": -0.0451,
+   "tele_rate": -0.0174,
+   "guard_n": 145,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_tanyadlc_a",
+   "func": "TeleportLand",
+   "tele_n": 121,
+   "tele_out": 0.752,
+   "tele_pick": -0.0277,
+   "tele_rate": -0.0167,
+   "guard_n": 46,
+   "guard_pick": 0.0,
+   "guard_rate": 0.0
+  },
+  {
+   "opp": "char_johnnycage_a",
+   "func": "pFuncMimic1ShadowKickEX",
+   "tele_n": 14,
+   "tele_out": 0.714,
+   "tele_pick": -0.0968,
+   "tele_rate": -0.0471,
+   "guard_n": 28,
+   "guard_pick": -0.0129,
+   "guard_rate": -0.0311
+  },
+  {
+   "opp": "char_kunglaojr_a",
+   "func": "pFuncFlyKickEX",
+   "tele_n": 8,
+   "tele_out": 0.5,
+   "tele_pick": -0.0375,
+   "tele_rate": -0.0326,
+   "guard_n": 31,
+   "guard_pick": -0.0082,
+   "guard_rate": -0.0175
+  }
+ ]
+}

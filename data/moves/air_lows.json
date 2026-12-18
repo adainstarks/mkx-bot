@@ -1,0 +1,23 @@
+{
+ "_meta": {
+  "note": "12-16 (Env.AIR_LOW, train.py --air-low on): lows thrown from the air whose height label (block_req) reads none up to the contact and that the move table has no height for. With the table, LOW_AIR_CROUCH crouches from the move's first frame instead of the air rule standing until he lands.",
+  "measured": "guard_hole_audit (Hamilton $H/guard_hole_audit.py, 15,612 runs since 12-10): with the block held for the 4 frames before contact, Jacqui's Air Ground Smash was blocked 29 and hit 3 (plain), 16 / 0 (EX); every block was a crouch block that came from a stand-to-crouch switch at her landing (+27, shown at +30, contact +32). No standing block of it was ever seen.",
+  "measured_ermac": "12-16 15:3x UTC (Hamilton $H/hover_all.py, every run folder: runs, runs_gtest, runs_xcheck): Ermac's Hover (pFuncHover, both variations that have it) landing within 160 of the bot: standing guard at the landing frame hit 86 and nothing 43 (blocked 0); crouch guard nothing 6, in crouch blockstun blocked 2 (hit 0). Never seen online. The tormentor's two hits (1216_145927_ht4, 1216_151106_ht7): he rises to z ~310, drops ~30 a frame, the bot is hit the frame he lands (0.08 life) with block held standing and his label none (19) throughout."
+ },
+ "char_jaxjr_a": {
+  "874b2168": {
+   "func": "pFuncAirGroundPound",
+   "why": "d,d,4 in the air: drops from z ~230, hits low as she lands (~32 frames)"
+  },
+  "438cb01f": {
+   "func": "pFuncAirGroundPoundEX",
+   "why": "EX of the same, ~31 frames"
+  }
+ },
+ "char_ermac_a": {
+  "19f75935": {
+   "func": "pFuncHover",
+   "why": "Hover: floats up to z ~310 and drops; the landing hits low (standing guard hit 86 of 129 landings, crouch guard 0 of 8)"
+  }
+ }
+}

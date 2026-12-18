@@ -1,0 +1,7929 @@
+{
+"char_triborg_a:4": {
+"trait": "trait_triborg4",
+"name": "char_triborg_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+9,
+"HitSlide"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+11,
+"HitSlideEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncIceBallEX"
+],
+[
+24,
+"IceBallEXBlock"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"d,d,2": [
+[
+1,
+"pFuncIceBomb"
+]
+],
+"d,d,2+bl": [
+[
+1,
+"pFuncIceBomb"
+]
+],
+"d,d,3": [
+[
+1,
+"pFuncDroneBuff"
+]
+],
+"d,d,3+bl": [
+[
+1,
+"pFuncDroneBuffEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncIceBallEX"
+],
+[
+19,
+"IceBallEXBlock"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncIceBallEX"
+],
+[
+19,
+"IceBallEXBlock"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncIceBombFar"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+9,
+"HitSlide"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+10,
+"HitSlideEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+9,
+"HitSlide"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+10,
+"HitSlideEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncIceBombClose"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+9,
+"HitSlide"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+10,
+"HitSlideEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,b,3": [
+[
+1,
+"pFuncDiveKickClose"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncDiveKickCloseEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncDiveKickFar"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncDiveKickFarEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncDiveKickClose"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncDiveKickCloseEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncDiveKickFar"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncDiveKickFarEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncDiveKickClose"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncDiveKickCloseEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,f,4": [
+[
+1,
+"pFuncDiveKickFar"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,f,4+bl": [
+[
+1,
+"pFuncDiveKickFarEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,d,3": [
+[
+1,
+"pFuncDiveKickClose"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,d,3+bl": [
+[
+1,
+"pFuncDiveKickCloseEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,d,4": [
+[
+1,
+"pFuncDiveKickFar"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d,d,4+bl": [
+[
+1,
+"pFuncDiveKickFarEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d+3": [
+[
+1,
+"pFuncDiveKickClose"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d+3+bl": [
+[
+1,
+"pFuncDiveKickCloseEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d+4": [
+[
+1,
+"pFuncDiveKickFar"
+],
+[
+11,
+"DiveKick_Block"
+]
+],
+"d+4+bl": [
+[
+1,
+"pFuncDiveKickFarEX"
+],
+[
+11,
+"DiveKick_Block"
+]
+]
+},
+"follow": {}
+},
+"char_triborg_a:3": {
+"trait": "trait_triborg3",
+"name": "char_triborg_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncSmokeBomb"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncSmokeBombEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncTeleportAway"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncTeleportAwayEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncTeleportDrop"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncTeleportDropEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+24,
+"SpearBlock"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+20,
+"SpearBlock"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncTeleportForward"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncTeleportForwardEX"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncTeleportForward"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncTeleportForwardEX"
+]
+],
+"d,d,3": [
+[
+1,
+"pFuncStealth"
+]
+],
+"d,d,3+bl": [
+[
+1,
+"pFuncStealthEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+24,
+"SpearBlock"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+20,
+"SpearBlock"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncTeleportForward"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncTeleportForwardEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+24,
+"SpearBlock"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+19,
+"SpearBlock"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncTeleportForward"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncTeleportForwardEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncSmokeBomb"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncSmokeBombEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncTeleportAway"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncTeleportAwayEX"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncTeleportDrop"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncTeleportDropEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncSmokeBomb"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncSmokeBombEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncTeleportAway"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncTeleportAwayEX"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncTeleportDrop"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncTeleportDropEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncSmokeBomb"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncSmokeBombEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncTeleportAway"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncTeleportAwayEX"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncTeleportDrop"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncTeleportDropEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,b,4": [
+[
+1,
+"pFuncTeleportDropAir"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncTeleportDropAirEX"
+]
+],
+"d+th": [
+[
+1,
+"pFuncAirThrow"
+]
+]
+},
+"follow": {}
+},
+"char_triborg_a:1": {
+"trait": "trait_triborg1",
+"name": "char_triborg_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncUpMissile"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncUpMissileEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncTeleportPunch"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncTeleportPunchEX"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncMissile"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncMissileEX"
+]
+],
+"d,d,3": [
+[
+1,
+"pFuncFlameThrower"
+]
+],
+"d,d,3+bl": [
+[
+1,
+"pFuncFlameThrowerEX"
+],
+[
+25,
+"FlameThrowerBlockExB"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncMissile"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncMissileEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncMissile"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncMissileEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncUpMissile"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncUpMissileEX"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncTeleportPunch"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncTeleportPunchEX"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncUpMissile"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncUpMissileEX"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncTeleportPunch"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncTeleportPunchEX"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncUpMissile"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncUpMissileEX"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncTeleportPunch"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncTeleportPunchEX"
+],
+[
+54,
+"TeleportPunchOut"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,b,4": [
+[
+1,
+"pFuncTeleportPunchAir"
+],
+[
+51,
+"TeleportPunchOut"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncTeleportPunchAirEX"
+],
+[
+51,
+"TeleportPunchOut"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncShoulderChargeAir"
+],
+[
+24,
+"ShoulderChargeAirMiss"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncShoulderChargeAirEX"
+],
+[
+24,
+"ShoulderChargeAirMiss"
+]
+]
+},
+"follow": {}
+},
+"char_tremor_a:3": {
+"trait": "trait_tremor3",
+"name": "char_tremor_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncRockBlaster"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncRockBlasterEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncRockFist"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncRockFistEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncRockShower"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncRockShowerEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncProjectile"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncProjectileEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncRockSummon"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncStoneCutter"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncStoneCutterEX"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncRockSummon"
+]
+],
+"d,d,1": [
+[
+1,
+"pFuncIronSkin"
+]
+],
+"d,d,4": [
+[
+1,
+"pFuncGroundPulse"
+]
+],
+"d,d,4+bl": [
+[
+1,
+"pFuncGroundPulseEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncProjectile"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncProjectileEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncRockSummon"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncStoneCutter"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncStoneCutterEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncProjectile"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncProjectileEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncRockSummon"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncStoneCutter"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncStoneCutterEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncRockBlaster"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncRockBlasterEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncRockFist"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncRockFistEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncRockShower"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncRockShowerEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncRockBlaster"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncRockBlasterEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncRockFist"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncRockFistEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncRockShower"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncRockShowerEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncRockBlaster"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncRockBlasterEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncRockFist"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncRockFistEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncRockShower"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncRockShowerEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_reptile_a:2": {
+"trait": "trait_reptile2",
+"name": "char_reptile_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncClawSwipe"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncClawSwipeEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncForceBallSlow"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncForceBallSlowEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncPounce"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncPounceEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncAcidspit"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncAcidPukeEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncElbowDash"
+],
+[
+10,
+"ElbowDashBlock"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncElbowDashEX"
+],
+[
+10,
+"ElbowDashBlock"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncForceBallFast"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncForceBallFastEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+11,
+"HitSlide"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+7,
+"HitSlideEX"
+]
+],
+"d,f,1": [
+[
+1,
+"pFuncAcidspit"
+]
+],
+"d,f,1+bl": [
+[
+1,
+"pFuncAcidPukeEX"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncForceBallFast"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncForceBallFastEX"
+]
+],
+"d,d,3": [
+[
+1,
+"pFuncSpeedster"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncAcidspit"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncAcidPukeEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncElbowDash"
+],
+[
+14,
+"ElbowDashBlock"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncElbowDashEX"
+],
+[
+10,
+"ElbowDashBlock"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncForceBallFast"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncForceBallFastEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+11,
+"HitSlide"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+6,
+"HitSlideEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncAcidspit"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncAcidPukeEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncElbowDash"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncElbowDashEX"
+],
+[
+10,
+"ElbowDashBlock"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncForceBallFast"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncForceBallFastEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+9,
+"HitSlide"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+6,
+"HitSlideEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncClawSwipe"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncClawSwipeEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncForceBallSlow"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncForceBallSlowEX"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncPounce"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncPounceEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncClawSwipe"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncClawSwipeEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncForceBallSlow"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncForceBallSlowEX"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncPounce"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncPounceEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncClawSwipe"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncClawSwipeEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncForceBallSlow"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncForceBallSlowEX"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncPounce"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncPounceEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_subzero_a:2": {
+"trait": "trait_subzero2",
+"name": "char_subzero_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncIceBlast"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncIceBlastEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncIceParry"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncIceParryEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncIceAura"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncIceBallEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+19,
+"HitSlide"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+14,
+"HitSlideEX"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncIceBallEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncIceBallEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+19,
+"HitSlide"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+14,
+"HitSlideEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncIceBall"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncIceBallEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncSlide"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+9,
+"HitSlideEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncIceBlast"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncIceBlastEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncIceParry"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncIceParryEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncIceAura"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncIceBlast"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncIceBlastEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncIceParry"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncIceParryEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncIceAura"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncIceBlast"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncIceBlastEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncIceParry"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncIceParryEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncIceAura"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_kano_a:2": {
+"trait": "trait_kano2",
+"name": "char_kano_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncEyeLaser"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncEyeLaserEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncKnifeToss"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncKnifeTossEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+21,
+"KanoBallBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncKnifeToss"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncKnifeTossEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncKnifeToss"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncKnifeTossEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+21,
+"KanoBallBlock"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncKnifeToss"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncKnifeTossEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+16,
+"KanoBallBlock"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncEyeLaser"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncEyeLaserEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncEyeLaser"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncEyeLaserEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncEyeLaser"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncEyeLaserEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncUpEyeLaser"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"b,f,3": [
+[
+1,
+"pFuncBallAir"
+],
+[
+7,
+"KanoBallAirBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncBallAir"
+],
+[
+7,
+"KanoBallAirBlock"
+]
+]
+},
+"follow": {}
+},
+"char_kano_a:3": {
+"trait": "trait_kano3",
+"name": "char_kano_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncHighParry"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncHighParryEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncLowParry"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncLowParryEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncChoke"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncChokeEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncBladeThrow"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncBladeThrowEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+16,
+"KanoBallBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"d,f,1": [
+[
+1,
+"pFuncChoke"
+]
+],
+"d,f,1+bl": [
+[
+1,
+"pFuncChokeEX"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncBladeThrow"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncBladeThrowEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncChoke"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncChokeEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncBladeThrow"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncBladeThrowEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+16,
+"KanoBallBlock"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncChoke"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncChokeEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncBladeThrow"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncBladeThrowEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncBall"
+],
+[
+15,
+"KanoBallBlock"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncBallEX"
+],
+[
+20,
+"KanoBallBlock"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncHighParry"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncHighParryEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncLowParry"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncLowParryEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncHighParry"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncHighParryEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncLowParry"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncLowParryEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncHighParry"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncHighParryEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncUpBall"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncUpBallEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncLowParry"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncLowParryEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"b,f,3": [
+[
+1,
+"pFuncBallAir"
+],
+[
+7,
+"KanoBallAirBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncBallAir"
+],
+[
+7,
+"KanoBallAirBlock"
+]
+]
+},
+"follow": {}
+},
+"char_raiden_a:1": {
+"trait": "trait_raiden1",
+"name": "char_raiden_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncShockProjectile"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncShockProjectileEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncProximityBlast"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncProximityBlastEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncLightningStrike"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncLightningStrikeEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncShockGrab"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncShockGrabEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncFly"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncFlyEX"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncShockGrab"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncShockGrabEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncShockGrab"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncShockGrabEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncFly"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncFlyEX"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncShockGrab"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncShockGrabEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncFly"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncFlyEX"
+],
+[
+15,
+"FlyBlock"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncShockProjectile"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncShockProjectileEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncProximityBlast"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncProximityBlastEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncLightningStrike"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncLightningStrikeEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncShockProjectile"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncShockProjectileEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncProximityBlast"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncProximityBlastEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncLightningStrike"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncLightningStrikeEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncShockProjectile"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncShockProjectileEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncProximityBlast"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncProximityBlastEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncLightningStrike"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncLightningStrikeEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"b,f,3": [
+[
+1,
+"pFuncFlyAir"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncFlyAirEX"
+]
+]
+},
+"follow": {}
+},
+"char_quanchi_a:3": {
+"trait": "trait_quanchi3",
+"name": "char_quanchi_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncSkullThrow"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncSkullThrowEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncSummonBat"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncSkullDrop"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncSkullDropEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncTrance"
+],
+[
+21,
+"Trance_Block"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncTranceEX"
+],
+[
+22,
+"TranceEX_Block"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncTrance"
+],
+[
+21,
+"Trance_Block"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncTranceEX"
+],
+[
+22,
+"TranceEX_Block"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncTrance"
+],
+[
+21,
+"Trance_Block"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncTranceEX"
+],
+[
+22,
+"TranceEX_Block"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncSkullThrow"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncSkullThrowEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncSummonBat"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncSkullDrop"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncSkullDropEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncSkullThrow"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncSkullThrowEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncSummonBat"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncSkullDrop"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncSkullDropEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncGroundBlast"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncSkullThrow"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncSkullThrowEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncSummonBat"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncSkullDrop"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncSkullDropEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+41,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,b,2": [
+[
+1,
+"pFuncAirSkull"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncAirSkullEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncSkullDropAir"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncSkullDropAirEX"
+]
+]
+},
+"follow": {}
+},
+"char_jaxjr_a:1": {
+"trait": "trait_jaxjr1",
+"name": "char_jaxjr_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncFistShield"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncFistShieldEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncShotGunStun"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncShotGunStunEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncLeapAttack"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncLeapAttackEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncChargeCutter"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncChargeCutterEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncFlurry"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncFlurryEX"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncShotGunBlast"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncShotGunBlastEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncLeapAttack"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncLeapAttackEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncChargeCutter"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncChargeCutterEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncFlurry"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncFlurryEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncLeapAttack"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncLeapAttackEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncChargeCutter"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncChargeCutterEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncFlurry"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncFlurryEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncFistShield"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncFistShieldEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncShotGunStun"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncShotGunStunEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncFistShield"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncFistShieldEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncShotGunStun"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncShotGunStunEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncFistShield"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncFistShieldEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncShotGunStun"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncShotGunStunEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,d,4": [
+[
+1,
+"pFuncAirGroundPound"
+]
+],
+"d,d,4+bl": [
+[
+1,
+"pFuncAirGroundPoundEX"
+]
+]
+},
+"follow": {}
+},
+"char_leatherface_a:1": {
+"trait": "trait_leatherface1",
+"name": "char_leatherface_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncLumberjack"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncLumberjackEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncAntiAir"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncAntiAirEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncLowSweep"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncLowSweepEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncChainSpin"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncChainSpinEX"
+]
+],
+"d,f,4": [
+[
+1,
+"pFuncChainSpin"
+]
+],
+"d,f,4+bl": [
+[
+1,
+"pFuncChainSpinEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncLowSweep"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncLowSweepEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncChainSpin"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncChainSpinEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncLowSweep"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncLowSweepEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncChainSpin"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncChainSpinEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncLumberjack"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncLumberjackEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncAntiAir"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncAntiAirEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncLumberjack"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncLumberjackEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncAntiAir"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncAntiAirEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncLumberjack"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncLumberjackEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncBerserkStance"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncAntiAir"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncAntiAirEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_liukang_a:1": {
+"trait": "trait_liukang1",
+"name": "char_liukang_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncLKFireball"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncLKFireballEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+19,
+"FlyingSidekickBlock"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"d,d,1": [
+[
+1,
+"pFuncFireFists"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncLKFireball"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncLKFireballEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+25,
+"FlyingSidekickBlock"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncLKFireball"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncLKFireballEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+20,
+"FlyingSidekickBlock"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncLKFireballLow"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncDragonStomp"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"d,u,4": [
+[
+1,
+"attack4hopup"
+]
+],
+"d,u,4+bl": [
+[
+1,
+"attack4hopup"
+]
+]
+},
+"air": {
+"b,f,1": [
+[
+1,
+"pFuncLKFireballAir"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncLKFireballAir"
+]
+]
+},
+"follow": {}
+},
+"char_johnnycage_a:3": {
+"trait": "trait_johnnycage3",
+"name": "char_johnnycage_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncHighProjectile"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncHighProjectileEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncFlipKickTrait"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncFlipKickEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncLowProjectile"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncLowProjectileEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncShadowKickTrait"
+],
+[
+14,
+"ShadowKickTraitBlock"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncShadowKickEX"
+],
+[
+12,
+"ShadowKickEXBlock"
+]
+],
+"d,f,2": [
+[
+1,
+"pFuncLowProjectile"
+]
+],
+"d,f,2+bl": [
+[
+1,
+"pFuncLowProjectileEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncLowProjectile"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncLowProjectileEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncShadowKickTrait"
+],
+[
+14,
+"ShadowKickTraitBlock"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncShadowKickEX"
+],
+[
+12,
+"ShadowKickEXBlock"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncLowProjectile"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncLowProjectileEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncShadowKickTrait"
+],
+[
+14,
+"ShadowKickTraitBlock"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncShadowKickEX"
+],
+[
+12,
+"ShadowKickEXBlock"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncHighProjectile"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncHighProjectileEX"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncFlipKickTrait"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncFlipKickEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncHighProjectile"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncHighProjectileEX"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncFlipKickTrait"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncFlipKickEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncHighProjectile"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncHighProjectileEX"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncFlipKickTrait"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncFlipKickEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+42,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+43,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_liukang_a:2": {
+"trait": "trait_liukang2",
+"name": "char_liukang_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncDragonFire"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncDragonFireEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncFlyingSidekickTrait2"
+],
+[
+30,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEXTrait2"
+],
+[
+27,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncDragonFire"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncDragonFireEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncFlyingSidekickTrait2"
+],
+[
+28,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEXTrait2"
+],
+[
+27,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncDragonFire"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncDragonFireEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncFlyingSidekickTrait2"
+],
+[
+30,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEXTrait2"
+],
+[
+27,
+"FlyingSidekick_Trait2_Block2"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncDragonFireLow"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"d,u,4": [
+[
+1,
+"attack4hopup"
+]
+],
+"d,u,4+bl": [
+[
+1,
+"attack4hopup"
+]
+]
+},
+"air": {
+"b,f,1": [
+[
+1,
+"pFuncDragonFireAir"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncDragonFireAirEX"
+]
+]
+},
+"follow": {}
+},
+"char_alien_a:3": {
+"trait": "trait_alien3",
+"name": "char_alien_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncMultiSlice"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncMultiSliceEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncTarkatanSpin"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncTarkatanSpinEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncLowTailGrab"
+],
+[
+15,
+"LowTailGrabHit"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncLowTailGrabEX"
+],
+[
+15,
+"LowTailGrabHitEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncAlienDash"
+],
+[
+15,
+"AlienCrawlBlock"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncAlienDashEX"
+],
+[
+15,
+"AlienCrawlBlockEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncRekka1"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncRekka1EX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncPounce"
+],
+[
+16,
+"PounceBlock"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncPounceEX"
+],
+[
+15,
+"PounceBlock"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncTailFlip"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncTailFlipEX"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncPounce"
+],
+[
+15,
+"PounceBlock"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncPounceEX"
+],
+[
+14,
+"PounceBlock"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncAlienDash"
+],
+[
+25,
+"AlienCrawlBlock"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncAlienDashEX"
+],
+[
+15,
+"AlienCrawlBlockEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncRekka1"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncRekka1EX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncPounce"
+],
+[
+16,
+"PounceBlock"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncPounceEX"
+],
+[
+14,
+"PounceBlock"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncTailFlip"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncTailFlipEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncAlienDash"
+],
+[
+15,
+"AlienCrawlBlock"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncAlienDashEX"
+],
+[
+15,
+"AlienCrawlBlockEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncRekka1"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncRekka1EX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncPounce"
+],
+[
+15,
+"PounceBlock"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncPounceEX"
+],
+[
+14,
+"PounceBlock"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncTailFlip"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncTailFlipEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncMultiSlice"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncMultiSliceEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncTarkatanSpin"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncTarkatanSpinEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncLowTailGrab"
+],
+[
+15,
+"LowTailGrabHit"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncLowTailGrabEX"
+],
+[
+15,
+"LowTailGrabHitEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncMultiSlice"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncMultiSliceEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncTarkatanSpin"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncTarkatanSpinEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncLowTailGrab"
+],
+[
+15,
+"LowTailGrabHit"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncLowTailGrabEX"
+],
+[
+15,
+"LowTailGrabHitEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncMultiSlice"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncMultiSliceEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncTarkatanSpin"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncTarkatanSpinEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncLowTailGrab"
+],
+[
+15,
+"LowTailGrabHit"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncLowTailGrabEX"
+],
+[
+15,
+"LowTailGrabHitEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"d,u,3": [
+[
+1,
+"attack3hopup"
+]
+],
+"d,u,3+bl": [
+[
+1,
+"attack3hopup"
+]
+]
+},
+"air": {
+"b,f,4": [
+[
+1,
+"pFuncTailFlipAir"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncTailFlipAirEX"
+]
+]
+},
+"follow": {}
+},
+"char_liukang_a:3": {
+"trait": "trait_liukang3",
+"name": "char_liukang_a",
+"ground": {
+"d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncSolarFlare"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncSolarFlareEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+22,
+"FlyingSidekickBlock"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"d,d,1": [
+[
+1,
+"pFuncDarkMetamorphosis"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncSolarFlare"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncSolarFlareEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+18,
+"FlyingSidekickBlock"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncSolarFlare"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncSolarFlareEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncFlyingSidekick"
+],
+[
+22,
+"FlyingSidekickBlock"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncFlyingSidekickEX"
+],
+[
+15,
+"FlyingSidekickBlock"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncSolarFlareLow"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncDragonsRoar"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncDragonsRoarEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncSolarEnergy"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"d,u,4": [
+[
+1,
+"attack4hopup"
+]
+],
+"d,u,4+bl": [
+[
+1,
+"attack4hopup"
+]
+]
+},
+"air": {
+"b,f,1": [
+[
+1,
+"pFuncSolarFlareAir"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncSolarFlareAir"
+]
+]
+},
+"follow": {}
+},
+"char_kenshi_a:2": {
+"trait": "trait_kenshi2",
+"name": "char_kenshi_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncSickleLift"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncSickleLiftEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncDemonsBeam"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncDemonsBeamEX"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncDemonsDrop"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncDemonsDropEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncBladePush"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncBladePushEX"
+],
+[
+17,
+"hitBladePushEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncBladeFury"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncBladeFuryEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncDemonsOverhead"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncDemonsOverheadEX"
+]
+],
+"d,f,4": [
+[
+1,
+"pFuncDemonsOverhead"
+]
+],
+"d,f,4+bl": [
+[
+1,
+"pFuncDemonsOverheadEX"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncBladePush"
+]
+],
+"d,b,f,2+bl": [
+[
+1,
+"pFuncBladePushEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncBladeFury"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncBladeFuryEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncDemonsOverhead"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncDemonsOverheadEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncBladePush"
+]
+],
+"f,b,f,2+bl": [
+[
+1,
+"pFuncBladePushEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncBladeFury"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncBladeFuryEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncDemonsOverhead"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncDemonsOverheadEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncSickleLift"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncSickleLiftEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncDemonsBeam"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncDemonsBeamEX"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncDemonsDrop"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncDemonsDropEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncSickleLift"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncSickleLiftEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncDemonsBeam"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncDemonsBeamEX"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncDemonsDrop"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncDemonsDropEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncSickleLift"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncSickleLiftEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncDemonsBeam"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncDemonsBeamEX"
+],
+[
+49,
+"AirTeleportLand"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncDemonsDrop"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncDemonsDropEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_nomad_a:1": {
+"trait": "trait_nomad1",
+"name": "char_nomad_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncCaltrops"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncSandBurst"
+]
+],
+"d,b,4+bl": [
+[
+1,
+"pFuncSandBurstEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncCoinToss"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncCoinTossEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncGrenade"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncGrenadeEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+18,
+"SlideHitNormal"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+20,
+"SlideHit"
+]
+],
+"d,f,1": [
+[
+1,
+"pFuncCoinToss"
+]
+],
+"d,f,1+bl": [
+[
+1,
+"pFuncCoinTossEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncCoinToss"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncCoinTossEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncGrenade"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncGrenadeEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+18,
+"SlideHitNormal"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+20,
+"SlideHit"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncCoinToss"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncCoinTossEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncGrenade"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncGrenadeEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncSlide"
+],
+[
+18,
+"SlideHitNormal"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncSlideEX"
+],
+[
+20,
+"SlideHit"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncCaltrops"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncSandBurst"
+]
+],
+"f,d,b,4+bl": [
+[
+1,
+"pFuncSandBurstEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncCaltrops"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncSandBurst"
+]
+],
+"d,f,b,4+bl": [
+[
+1,
+"pFuncSandBurstEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncStandOffStance"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncCaltrops"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncSandBurst"
+]
+],
+"f,b,4+bl": [
+[
+1,
+"pFuncSandBurstEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+36,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+37,
+"PadUpAfterLand"
+]
+]
+},
+"air": {},
+"follow": {}
+},
+"char_shinnok_a:1": {
+"trait": "trait_shinnok1",
+"name": "char_shinnok_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncRapidBlast"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncRapidBlastEX"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncAmuletProjectile"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncAmuletProjectileEX"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncShoulderCharge"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncShoulderChargeEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncAmuletProjectile"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncAmuletProjectileEX"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncShoulderCharge"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncShoulderChargeEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncAmuletProjectile"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncAmuletProjectileEX"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncShoulderCharge"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncShoulderChargeEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncRapidBlast"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncRapidBlastEX"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncRapidBlast"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncRapidBlastEX"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncStealMove"
+],
+[
+21,
+"StealMove_Block"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncStealMove"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncRapidBlast"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncRapidBlastEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+40,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,u": [
+[
+1,
+"pFuncAirTeleport"
+],
+[
+46,
+"AirTeleportLand"
+]
+]
+},
+"follow": {}
+},
+"char_scorpion_a:2": {
+"trait": "trait_scorpion2",
+"name": "char_scorpion_a",
+"ground": {
+"d,b,1": [
+[
+1,
+"pFuncFireball"
+]
+],
+"d,b,1+bl": [
+[
+1,
+"pFuncFireballEX"
+]
+],
+"d,b,2": [
+[
+1,
+"pFuncHellFire"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"d,b,2+bl": [
+[
+1,
+"pFuncHellFireEX"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"d,b,3": [
+[
+1,
+"pFuncTeleport"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncTeleportEX"
+]
+],
+"d,b,4": [
+[
+1,
+"pFuncBurner"
+]
+],
+"b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+24,
+"SpearBlock"
+]
+],
+"b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+21,
+"SpearEXBlock"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncTakedown"
+],
+[
+12,
+"TakedownHit"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncTakedownEX"
+],
+[
+12,
+"TakedownHitEX"
+]
+],
+"d,b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+29,
+"SpearBlock"
+]
+],
+"d,b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+25,
+"SpearEXBlock"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncTakedown"
+],
+[
+12,
+"TakedownHit"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncTakedownEX"
+],
+[
+12,
+"TakedownHitEX"
+]
+],
+"f,b,f,1": [
+[
+1,
+"pFuncSpear"
+],
+[
+23,
+"SpearBlock"
+]
+],
+"f,b,f,1+bl": [
+[
+1,
+"pFuncSpearEX"
+],
+[
+19,
+"SpearEXBlock"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncTakedown"
+],
+[
+12,
+"TakedownHit"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncTakedownEX"
+],
+[
+12,
+"TakedownHitEX"
+]
+],
+"f,d,b,1": [
+[
+1,
+"pFuncFireball"
+]
+],
+"f,d,b,1+bl": [
+[
+1,
+"pFuncFireballEX"
+]
+],
+"f,d,b,2": [
+[
+1,
+"pFuncHellFire"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"f,d,b,2+bl": [
+[
+1,
+"pFuncHellFireEX"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncTeleport"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncTeleportEX"
+]
+],
+"f,d,b,4": [
+[
+1,
+"pFuncBurner"
+]
+],
+"d,f,b,1": [
+[
+1,
+"pFuncFireball"
+]
+],
+"d,f,b,1+bl": [
+[
+1,
+"pFuncFireballEX"
+]
+],
+"d,f,b,2": [
+[
+1,
+"pFuncHellFire"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"d,f,b,2+bl": [
+[
+1,
+"pFuncHellFireEX"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncTeleport"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncTeleportEX"
+]
+],
+"d,f,b,4": [
+[
+1,
+"pFuncBurner"
+]
+],
+"f,b,1": [
+[
+1,
+"pFuncFireball"
+]
+],
+"f,b,1+bl": [
+[
+1,
+"pFuncFireballEX"
+]
+],
+"f,b,2": [
+[
+1,
+"pFuncHellFire"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"f,b,2+bl": [
+[
+1,
+"pFuncHellFireEX"
+],
+[
+27,
+"HellFireHit"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncTeleport"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncTeleportEX"
+]
+],
+"f,b,4": [
+[
+1,
+"pFuncBurner"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+38,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"d,b,3": [
+[
+1,
+"pFuncTeleportAir"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncTeleportAirEX"
+]
+]
+},
+"follow": {}
+},
+"char_predator_a:3": {
+"trait": "trait_predator3",
+"name": "char_predator_a",
+"ground": {
+"d,b,3": [
+[
+1,
+"pFuncPlasmaShotLow"
+]
+],
+"d,b,3+bl": [
+[
+1,
+"pFuncPlasmaShotLowEX"
+]
+],
+"b,f,2": [
+[
+1,
+"pFuncDiscThrow"
+]
+],
+"b,f,3": [
+[
+1,
+"pFuncPlasmaAimShot"
+]
+],
+"b,f,3+bl": [
+[
+1,
+"pFuncPlasmaShotEX"
+]
+],
+"b,f,4": [
+[
+1,
+"pFuncClawStab"
+]
+],
+"b,f,4+bl": [
+[
+1,
+"pFuncClawStabEX"
+]
+],
+"d,f,3": [
+[
+1,
+"pFuncPlasmaShotUp"
+]
+],
+"d,f,3+bl": [
+[
+1,
+"pFuncPlasmaShotUpEX"
+]
+],
+"d,d,1": [
+[
+1,
+"pFuncStealth"
+]
+],
+"d,b,f,2": [
+[
+1,
+"pFuncDiscThrow"
+]
+],
+"d,b,f,3": [
+[
+1,
+"pFuncPlasmaAimShot"
+]
+],
+"d,b,f,3+bl": [
+[
+1,
+"pFuncPlasmaShotEX"
+]
+],
+"d,b,f,4": [
+[
+1,
+"pFuncClawStab"
+]
+],
+"d,b,f,4+bl": [
+[
+1,
+"pFuncClawStabEX"
+]
+],
+"f,b,f,2": [
+[
+1,
+"pFuncDiscThrow"
+]
+],
+"f,b,f,3": [
+[
+1,
+"pFuncPlasmaAimShot"
+]
+],
+"f,b,f,3+bl": [
+[
+1,
+"pFuncPlasmaShotEX"
+]
+],
+"f,b,f,4": [
+[
+1,
+"pFuncClawStab"
+]
+],
+"f,b,f,4+bl": [
+[
+1,
+"pFuncClawStabEX"
+]
+],
+"f,d,b,3": [
+[
+1,
+"pFuncPlasmaShotLow"
+]
+],
+"f,d,b,3+bl": [
+[
+1,
+"pFuncPlasmaShotLowEX"
+]
+],
+"d,f,b,3": [
+[
+1,
+"pFuncPlasmaShotLow"
+]
+],
+"d,f,b,3+bl": [
+[
+1,
+"pFuncPlasmaShotLowEX"
+]
+],
+"f,b,3": [
+[
+1,
+"pFuncPlasmaShotLow"
+]
+],
+"f,b,3+bl": [
+[
+1,
+"pFuncPlasmaShotLowEX"
+]
+],
+"u,d,1": [
+[
+1,
+"attack1jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,1+bl": [
+[
+1,
+"attack1jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,2": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,2+bl": [
+[
+1,
+"attack2jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,3+bl": [
+[
+1,
+"attack3jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+],
+"u,d,4+bl": [
+[
+1,
+"attack4jumpup"
+],
+[
+39,
+"PadUpAfterLand"
+]
+]
+},
+"air": {
+"b,f,2": [
+[
+1,
+"pFuncDiscThrowAir"
+]
+],
+"b,f,2+bl": [
+[
+1,
+"pFuncDiscThrowAirEX"
+]
+]
+},
+"follow": {}
+}
+}

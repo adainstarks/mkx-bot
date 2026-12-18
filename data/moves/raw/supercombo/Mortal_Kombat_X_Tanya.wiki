@@ -1,0 +1,65 @@
+<!-- Mortal Kombat X/Tanya | revision 2026-01-01T11:02:21Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Tanya
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+Like Kitana and Rain, Tanya is an Edenian, a native of a realm konquered by Shao Kahn and merged with Outworld millennia ago. The Edenians have been fighting for independence ever since. Though she's a skilled kombatant, Tanya prefers more subtle means of achieving her goals. Most recently she and Rain have allied with the ousted former Outworld empress, Mileena. Tanya and Rain will help Mileena regain her throne in exchange for the creation of a new Edenia. What will become of Tanya's relationship with Mileena thereafter, none can say…
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====Pyromancer====
+Gains Dark Shroud, Low Fireball, and High Fireball
+
+
+
+====Kobu Jutsu====
+Gains Tonfa Toss, Blade Dive, and attacks utilizing her Tonfas
+
+
+
+====Dragon Naginata====
+Gains Staff Stance, Swing Kick, and attacks utilizing her Staff
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}

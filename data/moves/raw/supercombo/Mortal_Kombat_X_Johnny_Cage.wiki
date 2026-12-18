@@ -1,0 +1,64 @@
+<!-- Mortal Kombat X/Johnny Cage | revision 2026-01-01T10:58:02Z -->
+{{MKXHeader}}
+
+{{Infobox Character MKX
+|name=Johnny Cage
+|Walk Speed=
+|F-Dash Length=
+|F-Dash Speed=
+|B-Dash Length=
+|B-Dash Speed=
+|WIP 1=
+|WIP 2=
+}}
+
+==Biography==
+
+
+
+==Move List==
+
+
+
+===Basic===
+
+
+
+===Kombo===
+
+
+
+===Special===
+
+
+
+===Variations===
+
+
+
+====A-list====
+Can charge Normal and Special Attacks for increased damage
+
+
+
+====Fisticuffs====
+Gains Fist Bump, Flashy Kombos, and Normal Attacks
+
+
+
+====Stunt Double====
+Gains the ability to create Stunt Double Mimics
+
+
+
+===Finishing Moves===
+
+
+
+=====Fatalities=====
+
+
+=====Brutalities=====
+
+
+{{MKXFooter}}
